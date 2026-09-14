@@ -5,7 +5,7 @@
 ### Standard Playing Card Size
 - Width: 2.5 inches (63.5 mm)
 - Height: 3.5 inches (88.9 mm)
-- Aspect ratio: 5:7 (0.714). Note: the rendered faces are 2:3 (1024 x 1536), so they must never be stretched or cropped to the card; the Game Crafter prep uses a frame fit (face scaled uniformly into the true safe zone, 675 x 975 px, centered on a navy mat at cut size, bleed extended in the same navy to 825 x 1125).
+- Aspect ratio: 5:7 (0.714). Note: the rendered faces are 2:3 (1024 x 1536), so they must never be stretched or cropped to the card. The Game Crafter prep uses a frame fit: the face is scaled uniformly so its outermost printed content (number, type pill, rarity chip, series footer - 44 px in from the sides and 16 px in from the top and bottom of the face) lands 1/16" inside the cut, centered on a mat of its own border navy that runs out through the bleed to 825 x 1125. The face's own navy frame is the border; only it may meet the cut line. An earlier fit scaled the whole face into the 1/8" safe zone instead, which double-bordered the printed deck (its frame plus up to 1/6" of mat) and printed every card about 6% smaller.
 
 ### Resolution Requirements
 

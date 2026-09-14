@@ -147,11 +147,23 @@ def crop_to_fill(
     return resized.crop((left, top, right, bottom))
 
 
-# Cut size and true safe zone (1/8" inside the cut) at 300 DPI. SAFE_WIDTH /
-# SAFE_HEIGHT above are historically the CUT size; the frame fit below uses
-# the real safe zone so no header or footer content ever nears the trim.
+# Cut size and the nominal 1/8" safe zone at 300 DPI. SAFE_WIDTH / SAFE_HEIGHT
+# above are historically the CUT size.
 CUT_WIDTH, CUT_HEIGHT = 750, 1050
 INNER_WIDTH, INNER_HEIGHT = 675, 975
+
+# A face is not all content. Its outer navy frame is decoration a cut can pass
+# through; only the printing inside it has to survive. Across the set the
+# outermost text - the number, the type pill, the rarity chip, the series footer -
+# sits 44px in from the sides and 16px in from the top and bottom of a 1024x1536
+# face, so THAT box is what gets kept inside the cut, with 1/16" of tolerance for
+# how far a real cut drifts.
+#
+# The first frame fit scaled the whole face into the 1/8" safe zone instead, which
+# double-bordered every card - its own navy frame, plus 50px of mat at the sides
+# and 38px top and bottom - and printed everything 6% smaller than it needed to be.
+CUT_TOLERANCE_PX = 19                   # 1/16" at 300 DPI
+CONTENT_INSET = (44 / 1024, 16 / 1536)  # outermost printed content, as a fraction of the face
 
 
 def _frame_color(image: Image.Image) -> tuple:
@@ -165,15 +177,19 @@ def _frame_color(image: Image.Image) -> tuple:
 def frame_fit(image: Image.Image, fill_color: tuple | None = None) -> Image.Image:
     """Fit a 2:3 Hypertext face onto the TGC poker card without distortion.
 
-    The face is scaled uniformly into the true safe zone, centered on a mat of
-    its own border navy at cut size, and the mat is extended for bleed. The
-    result is exactly PRINT_WIDTH x PRINT_HEIGHT with no stretch, no crop, and
-    all printed content at least 1/8" inside the cut line.
+    The face is scaled uniformly so its printed content lands 1/16" inside the
+    cut, centered on a mat of its own border navy that runs out through the bleed.
+    The result is exactly PRINT_WIDTH x PRINT_HEIGHT with no stretch and no crop;
+    only the face's decorative outer frame may meet the cut line.
     """
     if image.mode != "RGB":
         image = image.convert("RGB")
     fill = fill_color or _frame_color(image)
-    scale = min(INNER_WIDTH / image.width, INNER_HEIGHT / image.height)
+    ix, iy = CONTENT_INSET
+    content_w = image.width * (1 - 2 * ix)
+    content_h = image.height * (1 - 2 * iy)
+    scale = min((CUT_WIDTH - 2 * CUT_TOLERANCE_PX) / content_w,
+                (CUT_HEIGHT - 2 * CUT_TOLERANCE_PX) / content_h)
     new_w, new_h = int(round(image.width * scale)), int(round(image.height * scale))
     face = image.resize((new_w, new_h), Image.Resampling.LANCZOS)
     canvas = Image.new("RGB", (PRINT_WIDTH, PRINT_HEIGHT), fill)
@@ -192,9 +208,9 @@ def prepare_for_print(
 
     Args:
         image: Source card image (any size)
-        mode: "frame" (default: uniform fit into the true safe zone on a
-              navy mat with bleed - the only mode that neither stretches
-              nor crops a 2:3 face), "resize" (stretch to exact dimensions),
+        mode: "frame" (default: uniform fit keeping the face's printed content
+              1/16" inside the cut, on a navy mat through the bleed - the
+              only mode that neither stretches nor crops a 2:3 face), "resize" (stretch to exact dimensions),
               "fill" (crop to fill), or "fit" (letterbox into the cut area)
         border: If True, shrink image and add border for cut lines
         border_percent: Border size as percentage (0.10 = 10%)
