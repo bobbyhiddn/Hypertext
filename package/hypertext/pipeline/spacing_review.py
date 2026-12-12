@@ -376,4 +376,3 @@ def proof(folder, ticket):
     check_inputs(row, gain, folder)
     write(folder / "source-receipt.json", json_text(result))
     return result
-

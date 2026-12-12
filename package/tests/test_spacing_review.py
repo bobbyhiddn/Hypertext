@@ -173,4 +173,3 @@ def test_replay_full_gate_and_reject_drift(k, deck, tmp_path, monkeypatch):
     sr.check_inputs(row, 15, out)
     with pytest.raises(FileExistsError):
         sr.proof(out, p)
-
