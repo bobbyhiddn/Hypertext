@@ -79,7 +79,7 @@ text, placeholder leaks and a 3-vote style match by vision. **Set audits** run a
 ninety: no duplicate ability shape, no shared lemma, word-weight floors, mechanic-axis
 coverage, art-motif caps, rarity census. Everything fails closed.
 
-Models: **`gemini-3.1-flash-image`** for faces, **`gemini-3.7-flash`** for text and review.
+Models: **`gemini-nano-banana-3`** for faces, **`gemini-3.7-flash`** for text and review.
 
 ## Repository structure
 

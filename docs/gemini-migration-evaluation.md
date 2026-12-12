@@ -1,5 +1,7 @@
 # Gemini image migration and consistency evaluation
 
+**December 2026 update.** New images use [Gemini Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) through the same generateContent API. Google’s [image size table](https://ai.google.dev/gemini-api/docs/image-generation#aspect-ratios-and-image-size) lists 1664 × 2496 for 2K at 2:3. Hypertext skips interim images flagged as thoughts and normalizes the final portrait to a 1024 × 1536 card. Earlier results below apply only to the models named in them. Regenerating a card requires a new review.
+
 Status: pre-evaluation implementation complete, 2026-08-21. Scheduled generation is disabled and **must stay disabled until every exit gate in this document passes**. Evaluation runs are manual only.
 
 ## Decision and official basis

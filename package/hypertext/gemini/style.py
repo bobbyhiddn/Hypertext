@@ -337,7 +337,9 @@ AVOID:
     image_bytes = None
     mime_type = ""
     for part in parts:
-        if part.inline_data:
+        if getattr(part, "thought", False):
+            continue
+        if getattr(part, "inline_data", None):
             mime_type = getattr(part.inline_data, "mime_type", "")
             image_bytes = part.inline_data.data
             break
@@ -402,6 +404,7 @@ def main() -> int:
         help="Validated JSON reference pack; required for Hypertext full-card pipeline requests",
     )
     parser.add_argument("--out", required=True, help="Output PNG path")
+    parser.add_argument("--lot", action="store_true", help="Use the Lot badge and recipe icons")
     parser.add_argument("--model", default=image_model(), help="Gemini model ID")
     parser.add_argument("--rarity-label", action="append", help="Rarity label for style image at position (format: POS:RARITY e.g. 2:COMMON)")
     parser.add_argument("--target-rarity", help="Target rarity for this card (highlights matching reference)")
@@ -409,8 +412,8 @@ def main() -> int:
 
     args = parser.parse_args()
 
-    if args.reference_pack and (args.style or args.rarity_label or args.target_rarity or args.fix_mode):
-        parser.error("--reference-pack cannot be combined with independent style/rarity/mode flags")
+    if args.reference_pack and (args.lot or args.style or args.rarity_label or args.target_rarity or args.fix_mode):
+        parser.error("--reference-pack cannot be combined with independent style/rarity/mode flags or --lot")
     if not args.reference_pack and not args.style:
         parser.error("provide --reference-pack or at least one --style")
 
@@ -449,6 +452,7 @@ def main() -> int:
             style_image_paths=reference_pack.paths if reference_pack else args.style,
             out_path=args.out,
             model=args.model,
+            include_type_icon=not args.lot,
             rarity_labels=rarity_labels,
             target_rarity=args.target_rarity,
             fix_mode=args.fix_mode,

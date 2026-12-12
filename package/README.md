@@ -239,16 +239,17 @@ python -m hypertext.gemini.style \
 **Environment Variables:**
 ```bash
 GEMINI_API_KEY=your_api_key
-GEMINI_IMAGE_MODEL=gemini-3.1-flash-image  # optional; this is the default
-
-Generated card images must be PNG files at exactly 1024x1536 pixels (the
-documented Hypertext interpretation of Gemini `2:3` `2K`). The generator
-validates MIME type, decoding, format, and dimensions before atomically
-publishing the image. It also writes `outputs/generation.json` with the model,
-MIME type, dimensions, attempts, and reference count; failures replace that
-file atomically with a non-secret category and optional HTTP status.
-GEMINI_TEXT_MODEL=gemini-3.7-flash              # optional override (default: gemini-3.7-flash, also the review model)
+GEMINI_IMAGE_MODEL=gemini-nano-banana-3
+GEMINI_TEXT_MODEL=gemini-3.7-flash
+GEMINI_REVIEW_MODEL=gemini-3.7-flash
 ```
+
+The three model variables are optional overrides. For new images the package
+requests a 2K portrait at 2:3. Google’s [size table](https://ai.google.dev/gemini-api/docs/image-generation#aspect-ratios-and-image-size)
+lists 1664 × 2496 for Nano Banana 3. The generator skips interim images, checks
+the final MIME type, bytes and dimensions, then saves a 1024 × 1536 PNG.
+The generation record includes the model, MIME type, dimensions, attempts and
+reference count. A failure records its category and any HTTP status.
 
 ---
 

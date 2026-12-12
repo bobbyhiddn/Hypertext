@@ -13,8 +13,8 @@ Card Layout:
   |     Italic flavor subtitle          |  <- Smaller italic
   |                                     |
   | +----------------------------------+ |
-  | |      REWARD: X Points           | |  <- Navy banner
-  | |   Wreath Bonus: +2 Points       | |
+  | |     CHAPTER VALUE: X POINTS     | |  <- Navy banner
+  | |   PORTION VALUE: V/O LETTERS    | |
   | +----------------------------------+ |
   |                                     |
   | +----------------------------------+ |
@@ -37,7 +37,7 @@ import subprocess
 import sys
 from pathlib import Path
 from typing import Any, Optional
-from hypertext.lots.rules import (IMAGE_DIMENSIONS, IMAGE_MIME, composition_label,
+from hypertext.lots.rules import (IMAGE_DIMENSIONS, IMAGE_MIME, reward_lines,
                                   subtype_reference, validate_phase)
 from hypertext.cards.visual_descriptors import serialize_lot_prompt
 
@@ -187,21 +187,20 @@ def _build_lot_prompt(card_data: dict[str, Any], style_refs: list[str] | None = 
     series = card_data.get("series", "2026-Q1")
     verse = card_data.get("verse", "")  # e.g., "(Genesis 11:4)"
 
-    letters = canonical["opponent_letters"]
-    letters_display = f"{letters} Letter" if letters == 1 else f"{letters} Letters"
-
-    # Verse display for title (if provided)
-    verse_display = f" {verse}" if verse else ""
-
-    # Build composition WITHOUT brackets (brackets are wrong)
-    comp_display = composition_label(composition) if composition else display
+    chapter_line, portion_line = reward_lines(cards)
+    verse_line = f'Verse below the ribbon: "{verse}"' if verse else (
+        "Preserve the original verse." if card_data.get("revision")
+        else "Leave the verse line blank. No placeholders or invented text.")
+    comp_display = canonical["composition_label"]
 
     # Build image role labels (refs are ordered: template first, then examples)
     image_roles = []
     if style_refs:
         for i, ref_path in enumerate(style_refs, 1):
             ref_name = Path(ref_path).stem  # filename without extension
-            if "template" in ref_name.lower():
+            if i == 1 and card_data.get("revision"):
+                image_roles.append(f"[1] {ref_name}: Original Lot to correct")
+            elif "template" in ref_name.lower():
                 image_roles.append(f"[{i}] {ref_name}: Card template showing structure, borders, and text zones")
             else:
                 image_roles.append(f"[{i}] {ref_name}: Completed example card showing target style and finish")
@@ -216,14 +215,15 @@ Generate a new LOT card using the structural layout from the template image.
 Apply the visual style, coloring, shading, and artistic finish from the example cards.
 
 CARD CONTENT:
-- Title: "{name}"{verse_display}
+- Title: "{name}"
 - Subtitle (italic): "{flavor}"
 - Top left badge: "LOT"
 - Top right: "CARD COUNT" label (small) above "{cards}-CARD" value (larger)
 - Reward section (two lines):
-  - "Chapter Value: {points} Points"
-  - "Page Value: {letters_display}"
-- Wreath bonus: "Wreath Bonus: +2 Points (First to record)"
+  - "{chapter_line}"
+  - "{portion_line}"
+- Preserve exactly these two lines in this order, visitor before owner. No other reward text.
+- {verse_line}
 - Composition: {comp_display}
 - Context header: "CONTEXT"
 - Context body: "{context}"
@@ -255,7 +255,9 @@ AVOID:
 
     descriptor_content = {
         "id": pid, "name": name, "cards": cards, "points": points,
-        "opponent_letters": letters, "display": display,
+        "opponent_letters": canonical["owner_letters"], "display": display,
+        "visitor_letters": canonical["visitor_letters"], "owner_letters": canonical["owner_letters"],
+        "recipe": canonical["recipe"],
         "composition": composition, "flavor": flavor, "context": context,
         "series": series, "verse": verse, "constraint": canonical.get("constraint"),
     }
@@ -293,13 +295,15 @@ def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[
     """
     # Get style references first (needed for prompt building)
     if style_refs is None:
-        # Try to infer series_dir from out_path
-        # out_path is typically: series/2026-Q1/lots/01-remnant/outputs/lot_1024x1536.png
-        try:
-            series_dir = out_path.parent.parent.parent.parent
-            style_refs = _build_lot_style_refs(series_dir)
-        except Exception:
-            style_refs = []
+        series_dir = out_path.parent.parent.parent.parent
+        style_refs = _build_lot_style_refs(series_dir, card_data["cards"])
+    if not style_refs:
+        raise ValueError("Lot generation needs a layout reference")
+
+    revision = bool(str(card_data.get("revision", "")).strip())
+    if revision and (len(style_refs) < 2 or
+                     Path(style_refs[0]).resolve() == subtype_reference(card_data["cards"]).resolve()):
+        raise ValueError("Lot revision requires the current face first and layout reference second")
 
     # Build prompt with image role labels
     prompt = _build_lot_prompt(card_data, style_refs=style_refs)
@@ -313,32 +317,18 @@ def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[
     # Generate the image
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    if style_refs:
-        _log(f"  Using {len(style_refs)} style reference(s)")
-        # Use subprocess like the main card pipeline does
-        cmd = [
-            sys.executable, "-m", "hypertext.gemini.style",
-            "--prompt-file", str(prompt_path),
-        ]
-        for ref in style_refs:
-            cmd.extend(["--style", ref])
-        cmd.extend(["--out", str(out_path)])
-        subprocess.check_call(cmd)
-    else:
-        # Fall back to basic image generation without style refs
-        try:
-            from hypertext.gemini.image import generate_image
-        except ImportError:
-            sys.path.insert(0, str(TOOLS_DIR))
-            try:
-                from gemini_image import generate_image
-            except ImportError:
-                raise RuntimeError(
-                    "No style references found and gemini_image not available. "
-                    "Create a LOT template at templates/lot_template.png or generate some LOT cards first."
-                )
-        _log("  No style references found, using basic generation")
-        generate_image(prompt, str(out_path), aspect_ratio="2:3")
+    _log(f"  Using {len(style_refs)} style reference(s)")
+    # Use subprocess like the main card pipeline does
+    cmd = [
+        sys.executable, "-m", "hypertext.gemini.style", "--lot",
+        "--prompt-file", str(prompt_path),
+    ]
+    if revision:
+        cmd.append("--fix-mode")
+    for ref in style_refs:
+        cmd.extend(["--style", ref])
+    cmd.extend(["--out", str(out_path)])
+    subprocess.check_call(cmd)
 
 
 def render_lot_card_with_series(
@@ -369,13 +359,13 @@ def main() -> int:
     parser.add_argument("--series", help="Series directory for finding style refs")
     args = parser.parse_args()
 
+    from hypertext.lots.rules import load_lot_rules
     test_data = {
+        **next(phase for phase in load_lot_rules() if phase["id"] == args.id),
         "id": args.id,
         "name": args.name,
         "cards": args.cards,
         "points": args.points,
-        "display": "5 same type",
-        "composition": ["NOUN", "NOUN", "NOUN", "NOUN", "NOUN"],
         "flavor": "The faithful few who remain through trial and tribulation.",
         "context": (
             "Throughout Scripture, God preserves a remnant - a small group who "
@@ -389,7 +379,7 @@ def main() -> int:
 
     style_refs = args.style
     if args.series and not style_refs:
-        style_refs = _build_lot_style_refs(Path(args.series))
+        style_refs = _build_lot_style_refs(Path(args.series), args.cards)
 
     try:
         render_lot_card(test_data, Path(args.out), style_refs=style_refs)

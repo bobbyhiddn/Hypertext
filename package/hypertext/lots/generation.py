@@ -37,12 +37,12 @@ import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from hypertext.gemini.config import review_model
+from hypertext.gemini.config import image_model, review_model
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
 from hypertext.lots.rules import (IMAGE_DIMENSIONS, IMAGE_MIME, SCHEMA_REVISION,
-                                  load_lot_rules, validate_phase)
+                                  load_lot_rules, reward_lines, validate_phase)
 
 try:
     from google import genai
@@ -65,8 +65,8 @@ class LotDescription:
     phase_name: str
     flavor_text: str
     # Reward
-    reward_text: str  # e.g., "REWARD: 8 Points"
-    wreath_bonus_text: str  # Should be "Wreath Bonus: +2 Points (First to record)"
+    chapter_value_text: str
+    portion_value_text: str
     # Composition
     composition_has_icons: bool
     composition_has_brackets: bool  # True if [NOUN] style, False if just NOUN - should be False
@@ -144,8 +144,8 @@ Return ONLY this JSON (no other text):
   "card_count_value": "<value like '5-CARD'>",
   "phase_name": "<main title>",
   "flavor_text": "<italic subtitle>",
-  "reward_text": "<full reward line>",
-  "wreath_bonus_text": "<exact wreath bonus text>",
+  "chapter_value_text": "<exact CHAPTER VALUE line>",
+  "portion_value_text": "<exact PORTION VALUE line, including both numbers>",
   "composition_has_icons": true|false,
   "composition_has_brackets": true|false,  // ONLY true if text literally shows "[NOUN]" - decorative boxes/containers don't count
   "composition_display": "<what's shown>",
@@ -169,9 +169,8 @@ LOT_SCORE_TEMPLATE = """Score this LOT card based on what was observed vs expect
 - Phase Name: {phase_name}
 - Card Count: "{cards}-CARD" with "CARD COUNT" label above it
 - Reward section (two lines):
-  - "Chapter Value: {points} Points"
-  - "Page Value: {letters} Letter(s)"
-- Wreath Bonus: "Wreath Bonus: +2 Points (First to record)" - note lowercase "record"
+  - "{chapter_line}"
+  - "{portion_line}"
 - Composition: Icons with type labels like NOUN + VERB (NO square brackets around type names)
 - Context: Navy "CONTEXT" header bar with text below
 - Footer: "SERIES: 2026-Q1 Lots"
@@ -196,9 +195,8 @@ LOT_SCORE_TEMPLATE = """Score this LOT card based on what was observed vs expect
 - Italic flavor/subtitle present (5 pts)
 
 ### REWARD BANNER (20 pts)
-- Shows Chapter value ({points} Points) (7 pts)
-- Shows Page value ({letters} Letter) (6 pts)
-- Wreath bonus includes "(First to record)" (7 pts) - CRITICAL
+- Exact Chapter value line (10 pts) - CRITICAL
+- Exact Portion value line, visitor then owner, no extra line (10 pts) - CRITICAL
 
 ### COMPOSITION (15 pts)
 - Has icons for card types (5 pts)
@@ -492,8 +490,8 @@ def describe_lot_card(image_path: Path, style_refs: list[str] | None = None) -> 
             phase_name=data.get("phase_name", ""),
             flavor_text=data.get("flavor_text", ""),
             # Reward
-            reward_text=data.get("reward_text", ""),
-            wreath_bonus_text=data.get("wreath_bonus_text", ""),
+            chapter_value_text=data.get("chapter_value_text", ""),
+            portion_value_text=data.get("portion_value_text", ""),
             # Composition
             composition_has_icons=data.get("composition_has_icons", False),
             composition_has_brackets=data.get("composition_has_brackets", False),
@@ -544,8 +542,6 @@ def score_lot_card(
     lot_id = phase_data.get("id", 0)
     phase_name = phase_data.get("name", "UNKNOWN")
     cards = phase_data.get("cards", 5)
-    points = phase_data.get("points", 8)
-    display = phase_data.get("display", "")
 
     # Check for automatic style mismatch fail
     if not description.style_matches_reference:
@@ -559,6 +555,13 @@ def score_lot_card(
             description=description,
         )
 
+    chapter_line, portion_line = reward_lines(validate_phase(phase_data)["cards"])
+    expected = (chapter_line, portion_line)
+    observed = (description.chapter_value_text, description.portion_value_text)
+    if tuple(" ".join(str(line or "").split()) for line in observed) != expected:
+        return LotGradeResult(lot_id, phase_name, 0, False,
+                              [f"Value lines {observed!r} must match {expected!r}"], description)
+
     # Convert description to JSON for the prompt
     desc_dict = {
         # Header
@@ -571,8 +574,8 @@ def score_lot_card(
         "phase_name": description.phase_name,
         "flavor_text": description.flavor_text,
         # Reward
-        "reward_text": description.reward_text,
-        "wreath_bonus_text": description.wreath_bonus_text,
+        "chapter_value_text": description.chapter_value_text,
+        "portion_value_text": description.portion_value_text,
         # Composition
         "composition_has_icons": description.composition_has_icons,
         "composition_has_brackets": description.composition_has_brackets,
@@ -592,14 +595,11 @@ def score_lot_card(
         "style_mismatch_reason": description.style_mismatch_reason,
     }
 
-    # Canonical personal/opponent reward comes from the Lot schema.
-    letters = validate_phase(phase_data)["opponent_letters"]
-
     prompt = LOT_SCORE_TEMPLATE.format(
         phase_name=phase_name,
         cards=cards,
-        points=points,
-        letters=letters,
+        chapter_line=chapter_line,
+        portion_line=portion_line,
         description_json=json.dumps(desc_dict, indent=2),
     )
 
@@ -690,15 +690,7 @@ def phase_grade(series_dir: Path, parallel: int = 1, describe_refs: bool = True)
     phases = load_universal_phases()
     lots_dir = series_dir / "lots"
 
-    # Load style references once for all grading
     from hypertext.lots.renderer import _build_lot_style_refs
-    style_refs = _build_lot_style_refs(series_dir)
-    if style_refs:
-        _log(f"Loaded {len(style_refs)} style reference(s) for comparison:")
-        for ref in style_refs:
-            _log(f"  - {Path(ref).name}")
-    else:
-        _log("WARNING: No style references found - style matching will be less accurate")
 
     # Find rendered lots
     rendered_lots: list[tuple[dict, Path]] = []
@@ -746,7 +738,8 @@ def phase_grade(series_dir: Path, parallel: int = 1, describe_refs: bool = True)
         _log(f"[{pid:02d}] Grading {name}...")
 
         with semaphore:
-            description = describe_lot_card(image_path, style_refs=style_refs)
+            refs = _build_lot_style_refs(series_dir, phase["cards"])
+            description = describe_lot_card(image_path, style_refs=refs)
             if description is None:
                 result = LotGradeResult(
                     lot_id=pid,
@@ -952,7 +945,7 @@ def _staged_render(render_func, card_data: dict[str, Any], out_path: Path,
         revision = (prior[-1]["revision"] + 1) if prior else 1
         os.replace(staged, out_path)
         prior.append({"revision": revision, "schema_revision": SCHEMA_REVISION,
-                      "model": os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"),
+                      "model": image_model(),
                       "mime_type": IMAGE_MIME, "width": IMAGE_DIMENSIONS[0],
                       "height": IMAGE_DIMENSIONS[1], "replaced_prior": revision > 1,
                       "recorded_at": int(time.time())})
@@ -970,7 +963,7 @@ def _provenance(phase: dict[str, Any], card_data: dict[str, Any], series_dir: Pa
     revisions = json.loads(revisions_path.read_text()) if revisions_path.exists() else []
     return {"composition": canonical["composition"], "series": series_dir.name,
             "verse": card_data.get("verse", ""),
-            "model": os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"),
+            "model": revisions[-1].get("model") if revisions else None,
             "mime_type": IMAGE_MIME, "width": IMAGE_DIMENSIONS[0],
             "height": IMAGE_DIMENSIONS[1], "schema_revision": SCHEMA_REVISION,
             "revision": revisions[-1]["revision"] if revisions else 0}
@@ -1352,7 +1345,7 @@ def _render_single_lot_with_review(
                 continue
 
             result = score_lot_card(description, phase)
-            final_score = result.score
+            final_score = result.score if result.passed else 0
             last_issues = result.issues
 
             # Save grade
@@ -1486,15 +1479,8 @@ def phase_render(series_dir: Path, parallel: int = 1, batch_size: str = "full", 
     # Clamp parallel to reasonable bounds
     parallel = max(1, min(parallel, 8))
 
-    # Load style refs if review mode enabled
-    style_refs: list[str] = []
     if review:
         from hypertext.lots.renderer import _build_lot_style_refs
-        style_refs = _build_lot_style_refs(series_dir)
-        if style_refs:
-            _log(f"Review mode: loaded {len(style_refs)} style reference(s)")
-        else:
-            _log("WARNING: No style references found for review mode")
         _log(f"Rendering {len(phases_to_render)} lot cards with review (threshold: {REVIEW_PASS_THRESHOLD}%, max attempts: {REVIEW_MAX_ATTEMPTS})...")
     else:
         _log(f"Rendering {len(phases_to_render)} lot cards with {parallel} worker(s)...")
@@ -1513,7 +1499,7 @@ def phase_render(series_dir: Path, parallel: int = 1, batch_size: str = "full", 
         for phase in phases_to_render:
             pid, error, score, attempts = _render_single_lot_with_review(
                 phase, content, theme, series_dir, lots_dir, semaphore,
-                render_lot_card_with_series, style_refs
+                render_lot_card_with_series, _build_lot_style_refs(series_dir, phase["cards"])
             )
             total_attempts += attempts
             if error:
@@ -1601,13 +1587,6 @@ def phase_rebuild(series_dir: Path, batch_size: str = "full", parallel: int = 1)
     theme = get_series_theme(series_dir)
     lots_dir = series_dir / "lots"
 
-    # Load style refs for grading
-    style_refs = _build_lot_style_refs(series_dir)
-    if style_refs:
-        _log(f"Loaded {len(style_refs)} style reference(s) for grading")
-    else:
-        _log("WARNING: No style references found - grading will be less accurate")
-
     # Calculate batch limit
     batch_limits = {"single": 1, "quarter": 8, "half": 15, "full": 30}
     limit = batch_limits.get(batch_size, 30)
@@ -1635,7 +1614,7 @@ def phase_rebuild(series_dir: Path, batch_size: str = "full", parallel: int = 1)
         for phase in phases_to_rebuild:
             pid, error, score, attempts = _render_single_lot_with_review(
                 phase, content, theme, series_dir, lots_dir, semaphore,
-                render_lot_card_with_series, style_refs
+                render_lot_card_with_series, _build_lot_style_refs(series_dir, phase["cards"])
             )
             total_attempts += attempts
             scores.append(score)
@@ -1651,7 +1630,7 @@ def phase_rebuild(series_dir: Path, batch_size: str = "full", parallel: int = 1)
                 executor.submit(
                     _render_single_lot_with_review,
                     phase, content, theme, series_dir, lots_dir, semaphore,
-                    render_lot_card_with_series, style_refs
+                    render_lot_card_with_series, _build_lot_style_refs(series_dir, phase["cards"])
                 ): phase["id"]
                 for phase in phases_to_rebuild
             }

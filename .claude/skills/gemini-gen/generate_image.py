@@ -22,7 +22,7 @@ try:
 except ImportError:
     sys.exit("pip install google-genai")
 
-DEFAULT_MODEL = "gemini-3.1-flash-image"
+DEFAULT_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-nano-banana-3")
 
 
 def generate(prompt: str, refs: list[tuple[str, str]], out_dir: pathlib.Path,
@@ -55,6 +55,8 @@ def generate(prompt: str, refs: list[tuple[str, str]], out_dir: pathlib.Path,
             continue
         got = False
         for part in r.candidates[0].content.parts:
+            if getattr(part, "thought", False):
+                continue
             blob = getattr(part, "inline_data", None)
             if blob and blob.data:
                 out = out_dir / f"{stem}-{i}.png"

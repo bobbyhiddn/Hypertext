@@ -17,7 +17,7 @@ answer the plan prompts from a designs module, render in a self-heal loop, audit
   attempt print `pip fail` (the gate command fails, not the pips) while burning a render per attempt.
 - `GEMINI_API_KEY` lives in `.env` (gitignored); the scripts load it with `set -a; . ./.env; set +a`.
   Never echo it, never commit it, never pass it as an argument. Rotate the key when generation concludes.
-- Models: images on `gemini-3.1-flash-image`, text/review on `gemini-3.7-flash`
+- Models: images on `gemini-nano-banana-3`, text/review on `gemini-3.7-flash`
   ([package/hypertext/gemini/config.py](../../../package/hypertext/gemini/config.py)).
 - Scratch: a per-session directory (`$S`); keep `designs.py`, `spool/`, `batch.log`, `daemon.log`,
   `timing.txt` under `$S/batchN/`.
