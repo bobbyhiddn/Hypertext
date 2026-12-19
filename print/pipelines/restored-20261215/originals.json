@@ -1,0 +1,281 @@
+{
+  "001-025/lot_001.png": {
+    "deck": "lots",
+    "id": 1,
+    "label": "REMNANT",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_001.png",
+    "print_sha256": "ead8b3618d3b66483467081140a4c4e76c9b769612a884dd804fe24269da0f37",
+    "source": "series/2026-Q1/lots/faces/01-remnant.png",
+    "source_sha256": "ba1436c5b7503623e9d899e081dd8aefcc1b753d71b49c4697a00803d0fd51ab"
+  },
+  "001-025/lot_002.png": {
+    "deck": "lots",
+    "id": 2,
+    "label": "PENTATEUCH",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_002.png",
+    "print_sha256": "ce06e7384dffcd13d59f666dc0230f85e6e8470be6d6b3b2253542ce5f55fa69",
+    "source": "series/2026-Q1/lots/faces/02-pentateuch.png",
+    "source_sha256": "b2c7449f40606621aacfd58e0ba441168960bf96ca48c58ceb559a39a18a5fd3"
+  },
+  "001-025/lot_003.png": {
+    "deck": "lots",
+    "id": 3,
+    "label": "SCROLL",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_003.png",
+    "print_sha256": "637056b70d299c17afdf6fe962be2262b123c77046c47c774f26636b087725a8",
+    "source": "series/2026-Q1/lots/faces/03-scroll.png",
+    "source_sha256": "23202c0fdeb2ff35a41259c368f5b163b17a9e9daa6b65da3b1d33085e26280f"
+  },
+  "001-025/lot_004.png": {
+    "deck": "lots",
+    "id": 4,
+    "label": "WITNESS",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_004.png",
+    "print_sha256": "4108691be7bea6d4fcd785ca10c4b4e469e03b42563b910982c404c8789e3590",
+    "source": "series/2026-Q1/lots/faces/04-witness.png",
+    "source_sha256": "75301afe3db1af049930545fdc09739856902cbb715e65ac32baf9f14b4fe766"
+  },
+  "001-025/lot_005.png": {
+    "deck": "lots",
+    "id": 5,
+    "label": "EPISTLE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_005.png",
+    "print_sha256": "357ac49ad069eac9c6d332f7f5bde6e030194835b3c5b5e69cd1db38687caf21",
+    "source": "series/2026-Q1/lots/faces/05-epistle.png",
+    "source_sha256": "c585f5145133d46efbbbbb5d355576b08870781c460a041e796d2cc5fbac7171"
+  },
+  "001-025/lot_006.png": {
+    "deck": "lots",
+    "id": 6,
+    "label": "PSALM",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_006.png",
+    "print_sha256": "c062bdcd62b0146091062d03e33fa947006ae9ff1a72647896a13a28beb9a067",
+    "source": "series/2026-Q1/lots/faces/06-psalm.png",
+    "source_sha256": "88ca0adc0a9c7ca097db70429b004d5fb32ef9d32d555e72808b80754f401da4"
+  },
+  "001-025/lot_007.png": {
+    "deck": "lots",
+    "id": 7,
+    "label": "PARABLE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_007.png",
+    "print_sha256": "97d5958ecdb92b763e9e9b960a6a72c2350e775fd966d0bb23e5e3a63ca23e12",
+    "source": "series/2026-Q1/lots/faces/07-parable.png",
+    "source_sha256": "9a30a19a40bb2c5b75569e2d0ec4b0b7ac6dcd642deaa30fb8561ce61f81af51"
+  },
+  "001-025/lot_008.png": {
+    "deck": "lots",
+    "id": 8,
+    "label": "ORACLE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_008.png",
+    "print_sha256": "117bb2fd5c7a2b74a4331ea9ec6b04e0994fc8f40208bbef3f9ebb0237899dfa",
+    "source": "series/2026-Q1/lots/faces/08-oracle.png",
+    "source_sha256": "4b2cd23f631901026932d731d5e9328ebc9908286bdf0b24bcb960b8b618f6bc"
+  },
+  "001-025/lot_009.png": {
+    "deck": "lots",
+    "id": 9,
+    "label": "COVENANT",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_009.png",
+    "print_sha256": "de5e4f5159ba4ffc66c317e478858b2feed345a9f0dd860a26772a95e4e9730b",
+    "source": "series/2026-Q1/lots/faces/09-covenant.png",
+    "source_sha256": "8c3a30fd10392a79ad02b681ead58364c22a08d528e3430e8920985e0ac82ace"
+  },
+  "001-025/lot_010.png": {
+    "deck": "lots",
+    "id": 10,
+    "label": "BENEDICTION",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_010.png",
+    "print_sha256": "97fc13c7dd0ba4741e6dc526bff0140bc3c15e277c7d1a73e014d92899fec495",
+    "source": "series/2026-Q1/lots/faces/10-benediction.png",
+    "source_sha256": "fc17cf378e5e03d282570df8bceb64915bcc746fe6bfee1d3f3bb1cfd8a5d601"
+  },
+  "001-025/lot_011.png": {
+    "deck": "lots",
+    "id": 11,
+    "label": "ALTAR",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_011.png",
+    "print_sha256": "c7401c41555f3575a5efd06eb9e0059f0b7908fadb3dc8e446d93c221b70601c",
+    "source": "series/2026-Q1/lots/faces/11-altar.png",
+    "source_sha256": "f2fa421ac751aba22b2dfcf34327324f1b2c7bd36c7ccbc526a8b7a4d419f3f1"
+  },
+  "001-025/lot_012.png": {
+    "deck": "lots",
+    "id": 12,
+    "label": "FOUNDATION",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_012.png",
+    "print_sha256": "41abd7ab115f3edfe5ad08cb65aea16dcc58ffd9630a83acc1e017fba6772591",
+    "source": "series/2026-Q1/lots/faces/12-foundation.png",
+    "source_sha256": "b1ad8b92cbab77958c1fae9b54ec62dc0aadbd9b2b0a6ba9c08a28977234d93a"
+  },
+  "001-025/lot_013.png": {
+    "deck": "lots",
+    "id": 13,
+    "label": "PROVERB",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_013.png",
+    "print_sha256": "8f4275e026ba0c71d2de0b3ae18078b96eb579a4cbc3d9e918320f7e3d1ef3d8",
+    "source": "series/2026-Q1/lots/faces/13-proverb.png",
+    "source_sha256": "2c73b538632f0d7681cba5ee7ba565742e7b93ed80dcaca3778f2ffcf937fa48"
+  },
+  "001-025/lot_014.png": {
+    "deck": "lots",
+    "id": 14,
+    "label": "LAMENT",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_014.png",
+    "print_sha256": "ef62db51301026a1f9010ce425e5866b776c0fb4b9fc41eaa687368011f2a851",
+    "source": "series/2026-Q1/lots/faces/14-lament.png",
+    "source_sha256": "c409527b3cd05af562da2579543a093a10776153e6af37f05695e49c851cfc81"
+  },
+  "001-025/lot_015.png": {
+    "deck": "lots",
+    "id": 15,
+    "label": "CONGREGATION",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_015.png",
+    "print_sha256": "ee89a5dd9a0abeb1a63e09de4b34810ec2cabc650e8d64833a703254536aaa26",
+    "source": "series/2026-Q1/lots/faces/15-congregation.png",
+    "source_sha256": "8ffdbaee8193c99be9432baf7d665dfbd3944ad0abae02efdc1cc0c4553f0ba1"
+  },
+  "001-025/lot_016.png": {
+    "deck": "lots",
+    "id": 16,
+    "label": "ASSEMBLY",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_016.png",
+    "print_sha256": "75ce97b45bd6a5921310705435608497448ba664c0bb76d31087753b84919230",
+    "source": "series/2026-Q1/lots/faces/16-assembly.png",
+    "source_sha256": "3a91d2bdbfa635ee5c445e42a331ba35a2ae8195334e81f8e0a0614134e1e627"
+  },
+  "001-025/lot_017.png": {
+    "deck": "lots",
+    "id": 17,
+    "label": "TRINITY",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_017.png",
+    "print_sha256": "34c5068dc3dc9407c6c037e8893be95485db78ee7f366e8b93768681cb77e444",
+    "source": "series/2026-Q1/lots/faces/17-trinity.png",
+    "source_sha256": "51f20497e04019dbf3cb8be2458c535443ae3b807872272e64384731eec0fa9a"
+  },
+  "001-025/lot_018.png": {
+    "deck": "lots",
+    "id": 18,
+    "label": "TABERNACLE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_018.png",
+    "print_sha256": "fb4c3bebd48e45830a0b9c233ebc86dde13f45f748c2ac3f74429323d573749e",
+    "source": "series/2026-Q1/lots/faces/18-tabernacle.png",
+    "source_sha256": "fd058f9554f24bd54d6022137ecfde98893fa5fbc37392c3dcf73619c9d63952"
+  },
+  "001-025/lot_019.png": {
+    "deck": "lots",
+    "id": 19,
+    "label": "CHORUS",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_019.png",
+    "print_sha256": "f78938330961503d669ef1db5c3ee55d11b5dd5656f0f083f0a0b00ad9d58b04",
+    "source": "series/2026-Q1/lots/faces/19-chorus.png",
+    "source_sha256": "81e6fb5704dcd895fbab27be8edb2638fdb4640b94870f43354084c16d40dad4"
+  },
+  "001-025/lot_020.png": {
+    "deck": "lots",
+    "id": 20,
+    "label": "SANCTUARY",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_020.png",
+    "print_sha256": "27f6cb5364eedbcfb78a6f03ee246ed0e4f66d4ac62a9c5cfb4dbed854b7d050",
+    "source": "series/2026-Q1/lots/faces/20-sanctuary.png",
+    "source_sha256": "9e95756e78dedfd4edbacbaf1fb156b502e79fa5ef91298ab6ff8f49f092ed80"
+  },
+  "001-025/lot_021.png": {
+    "deck": "lots",
+    "id": 21,
+    "label": "HYMNAL",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_021.png",
+    "print_sha256": "4b52f7ad852d5d1cc1f513765084e608a95bb77be92249f532d5561bcb76818a",
+    "source": "series/2026-Q1/lots/faces/21-hymnal.png",
+    "source_sha256": "86cf859e4322b5223664eb02195958c6d8249deacc01f54cd1a8bd7373648fa9"
+  },
+  "001-025/lot_022.png": {
+    "deck": "lots",
+    "id": 22,
+    "label": "GOSPEL",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_022.png",
+    "print_sha256": "9ce2c50944b0c01cc53e8052ee1bdecb129ae333c4a3e918de31f0b9918869aa",
+    "source": "series/2026-Q1/lots/faces/22-gospel.png",
+    "source_sha256": "9f7880105dae596a16f275140ce85b7d19d8a72f94b7189856f7e61ab9acf1ca"
+  },
+  "001-025/lot_023.png": {
+    "deck": "lots",
+    "id": 23,
+    "label": "JUBILEE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_023.png",
+    "print_sha256": "30bb698d1958b66389d3c855a873cedaf68c236fffb1fa29565f1b807f7036c0",
+    "source": "series/2026-Q1/lots/faces/23-jubilee.png",
+    "source_sha256": "0e94c1a50ffd9df83769b75f3a0a7fd5346075288e07c069a8626d65cf3eebd9"
+  },
+  "001-025/lot_024.png": {
+    "deck": "lots",
+    "id": 24,
+    "label": "WISDOM",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_024.png",
+    "print_sha256": "13fe8fb7db8d3e8f3b3ef9c195792b22524c1684722d8cf4ddd7b7ce3c5f14e8",
+    "source": "series/2026-Q1/lots/faces/24-wisdom.png",
+    "source_sha256": "e7a30d09d6cabde4aab21a243efdeb32963a3be988c464e6c81a4aab534fab43"
+  },
+  "001-025/lot_025.png": {
+    "deck": "lots",
+    "id": 25,
+    "label": "PROPHECY",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_025.png",
+    "print_sha256": "1516fb163143d473fcdf21775a4a89571015073ebba33d87dd84bab50a830d31",
+    "source": "series/2026-Q1/lots/faces/25-prophecy.png",
+    "source_sha256": "e035e0771d752de96949a8eb5e004a94b7b146f033e8598e73d5bdcfe66298d5"
+  },
+  "026-030/lot_026.png": {
+    "deck": "lots",
+    "id": 26,
+    "label": "SELAH",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_026.png",
+    "print_sha256": "4278a10b3839d6121a6c912c7ff6ed0e59d906215a8058b7fa9f6e0d54fad857",
+    "source": "series/2026-Q1/lots/faces/26-selah.png",
+    "source_sha256": "dbd99649b639dd3cf2d8c22fe10e16a06756cc895cdc86b242525deb7402438b"
+  },
+  "026-030/lot_027.png": {
+    "deck": "lots",
+    "id": 27,
+    "label": "CREATION",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_027.png",
+    "print_sha256": "262c3a7150bb32710b68f31ea91cf5a2d8947ee4f7c0605bc573d8d2e1c9a829",
+    "source": "series/2026-Q1/lots/faces/27-creation.png",
+    "source_sha256": "e3799ac68c69f1cd2405e037bddd9f2f195a280b49b7e2f3297836bde5e1b4ce"
+  },
+  "026-030/lot_028.png": {
+    "deck": "lots",
+    "id": 28,
+    "label": "REVELATION",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_028.png",
+    "print_sha256": "641b17755cc5b0d931fc670763524d96ce6829754f389c5c950c3115027f6724",
+    "source": "series/2026-Q1/lots/faces/28-revelation.png",
+    "source_sha256": "3e7910df48355ac0221cb9608ca48c597a4e4ab0d7bb9a4a67cbefb4e801d668"
+  },
+  "026-030/lot_029.png": {
+    "deck": "lots",
+    "id": 29,
+    "label": "EXODUS",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_029.png",
+    "print_sha256": "e3df1c2ebd9ec2006b00f913c231357f87d84c53250b98cbde9048793ae7d24f",
+    "source": "series/2026-Q1/lots/faces/29-exodus.png",
+    "source_sha256": "a14c75f9cf028131dacbc431b3e6ad09690a97dfb27587402f284615fb546608"
+  },
+  "026-030/lot_030.png": {
+    "deck": "lots",
+    "id": 30,
+    "label": "APOCALYPSE",
+    "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_030.png",
+    "print_sha256": "4f1f2b79915df9ea1f67d4f21541b7a0ea3bb0aac2afbfd7791af3e186d881ff",
+    "source": "series/2026-Q1/lots/faces/30-apocalypse.png",
+    "source_sha256": "6b113368bb91718b5f8770b6f4681330843ce52f5c96899238bc4e885a6a6da6"
+  },
+  "Back/lot_back.png": {
+    "deck": "lots",
+    "id": 0,
+    "label": "BACK",
+    "print": "series/2026-Q1/tgc_prep/lots/back/lot_back.png",
+    "print_sha256": "8adbed05bb7a23991bf47672c9bbaf8688e2e4c84aa71ca226a2942ebc699297",
+    "source": "templates/lots/Lot_Back.png",
+    "source_sha256": "f22ee2ddb22eed471be380dde1390337f62df552b77e03d6148bd9e12d00839c"
+  }
+}

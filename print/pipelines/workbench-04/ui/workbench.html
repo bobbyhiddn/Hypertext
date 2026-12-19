@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10191c">
+<title>Layout workbench · Hypertext</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="bench.css">
+<script defer src="layouts.js"></script>
+<script defer src="bench.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <div class="brand">
+   <svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M20 34Q15 28 3 28V10Q11 10 16 15M20 34Q25 28 37 28V10Q29 10 24 15M7 16Q14 17 17 21M7 21Q14 22 17 26M33 16Q26 17 23 21M33 21Q26 22 23 26M20 21V34"/>
+    <path d="M20 2Q21 10 28 10Q21 11 20 18Q19 11 12 10Q19 10 20 2Z" fill="currentColor"/>
+   </svg>Hypertext <small>Christmas edition</small>
+  </div>
+  <details id="past">
+   <summary>Earlier studies</summary>
+   <nav aria-label="Earlier studies">
+    <a id="prints" href="prints.html#w003">September &amp; Christmas</a>
+    <a id="letters" href="lettering.html#w003">Lettering sizes</a>
+    <a href="panels.html#w003-15">Box layouts</a>
+   </nav>
+  </details>
+ </div>
+</header>
+<main class="wrap">
+ <div class="intro">
+  <h1>Layout workbench</h1>
+  <div id="words" role="group" aria-label="Choose a Word">
+   <button data-key="w003" aria-pressed="true">Mighty</button>
+   <button data-key="w004" aria-pressed="false">Scatter</button>
+   <button data-key="w020" aria-pressed="false">Ark</button>
+   <button data-key="w023" aria-pressed="false">Naked</button>
+  </div>
+ </div>
+ <div id="tabs" role="tablist" aria-label="Card layouts"></div>
+ <div id="board" role="tabpanel" aria-labelledby="t1" aria-busy="true">
+  <div id="tools">
+   <h2><span id="which">01</span><span id="name">Parallel</span></h2>
+   <div class="actions">
+    <button id="swap" hidden>Switch</button>
+    <button id="pin" aria-pressed="false" title="Keep a layout handy for quick comparisons">
+     <svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M3 2H13V16L8 12L3 16Z"/></svg>
+     <span>Pin layout</span>
+    </button>
+   </div>
+  </div>
+  <section class="trim">
+   <h3>Card at trim <span>2½ × 3½ in</span></h3>
+   <div class="sizer">
+    <div class="physical">
+     <canvas id="card" width="1500" height="2100" role="img" aria-describedby="readout">Selected card</canvas>
+     <svg id="ruler" aria-label="Two-inch calibration ruler" role="img" viewBox="0 0 192 27" preserveAspectRatio="none">
+      <path id="ticks" fill="none" stroke="currentColor" stroke-width="1"/>
+      <g fill="currentColor" font-size="11"><text x="0" y="26">0</text><text x="96" text-anchor="middle" y="26">1</text><text x="192" text-anchor="end" y="26">2 in</text></g>
+     </svg>
+    </div>
+   </div>
+   <div class="adjust">
+    <label for="scale">Screen scale <output id="value" for="scale">100%</output></label>
+    <button id="reset">Reset</button>
+    <div class="slider">
+     <button id="less" aria-label="Decrease scale">−</button>
+     <input id="scale" type="range" min="50" max="225" value="100" step=".5" aria-describedby="measure">
+     <button id="more" aria-label="Increase scale">+</button>
+    </div>
+    <p id="measure">Match the line to 2 inches (50.8 mm) on a ruler. Recheck if you change screens or zoom.</p>
+   </div>
+   <p id="paper"></p>
+  </section>
+  <section class="loupe">
+   <h3>Enlarged panel <button id="expand" aria-haspopup="dialog">Inspect <span aria-hidden="true">⤢</span></button></h3>
+   <canvas id="panel" width="929" height="598" role="img" aria-label="Enlarged middle of the selected card"></canvas>
+   <div class="legend">
+    <p id="route"></p>
+    <span>Ability +20% · Original learning text size</span>
+   </div>
+   <p class="sr" id="readout"></p>
+  </section>
+ </div>
+ <p id="notice" class="sr" role="status" aria-live="polite"></p>
+ <p id="error" role="alert" hidden></p>
+ <noscript>Enable JavaScript to compare the ten layouts.</noscript>
+ <footer><span>Layout study only · Paper test pending</span><span>For a size check, print at 100% with page scaling off.</span></footer>
+</main>
+<dialog id="inspector">
+ <div><h2 id="caption">Enlarged panel</h2><button id="close">Close ×</button></div>
+ <div class="pan"><canvas id="large" width="929" height="598" aria-hidden="true"></canvas></div>
+</dialog>
+</body></html>

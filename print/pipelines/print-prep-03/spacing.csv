@@ -1,0 +1,2807 @@
+id,scale,comparison,proof pixels,floor pixels,surplus
+w001,native,OT title,17,15,2
+w001,native,NT title,16,11,5
+w001,native,verses,60,54,6
+w001,native,ability,108,27,81
+w001,native,NT and notes,22,22,0
+w001,native,note4-1,19,10,9
+w001,native,note4-2,15,8,7
+w001,native,note4-3,22,15,7
+w001,native,note4-4,12,0,12
+w001,native,note5-1,22,5,17
+w001,native,note5-2,11,6,5
+w001,native,note5-3,20,15,5
+w001,native,note5-4,9,0,9
+w001,native,paired,14,10,4
+w001,native,verse lines 3,10,4,6
+w001,paper,OT title,11,10,1
+w001,paper,NT title,11,8,3
+w001,paper,verses,41,36,5
+w001,paper,ability,73,18,55
+w001,paper,NT and notes,15,15,0
+w001,paper,note4-1,13,6,7
+w001,paper,note4-2,10,6,4
+w001,paper,note4-3,15,10,5
+w001,paper,note4-4,8,0,8
+w001,paper,note5-1,15,3,12
+w001,paper,note5-2,7,4,3
+w001,paper,note5-3,14,10,4
+w001,paper,note5-4,6,0,6
+w001,paper,paired,9,6,3
+w001,paper,verse lines 3,6,2,4
+w002,native,OT title,10,9,1
+w002,native,NT title,14,12,2
+w002,native,verses,28,26,2
+w002,native,ability,163,29,134
+w002,native,NT and notes,55,55,0
+w002,native,note4-1,22,15,7
+w002,native,note4-2,14,7,7
+w002,native,note4-3,22,15,7
+w002,native,note4-4,12,0,12
+w002,native,note5-1,25,16,9
+w002,native,note5-2,16,9,7
+w002,native,note5-3,22,15,7
+w002,native,note5-4,12,0,12
+w002,native,paired,12,10,2
+w002,native,verse lines 1,4,4,0
+w002,native,verse lines 3,4,4,0
+w002,paper,OT title,7,6,1
+w002,paper,NT title,9,8,1
+w002,paper,verses,19,17,2
+w002,paper,ability,109,19,90
+w002,paper,NT and notes,37,37,0
+w002,paper,note4-1,15,10,5
+w002,paper,note4-2,9,5,4
+w002,paper,note4-3,15,10,5
+w002,paper,note4-4,8,0,8
+w002,paper,note5-1,17,11,6
+w002,paper,note5-2,11,6,5
+w002,paper,note5-3,15,10,5
+w002,paper,note5-4,8,0,8
+w002,paper,paired,8,6,2
+w002,paper,verse lines 1,3,2,1
+w002,paper,verse lines 3,2,2,0
+w003,native,OT title,16,12,4
+w003,native,NT title,22,20,2
+w003,native,verses,43,38,5
+w003,native,ability,92,21,71
+w003,native,NT and notes,56,51,5
+w003,native,note4-1,18,7,11
+w003,native,note4-2,12,5,7
+w003,native,note4-3,19,12,7
+w003,native,note4-4,12,0,12
+w003,native,note5-1,25,10,15
+w003,native,note5-2,11,4,7
+w003,native,note5-3,25,18,7
+w003,native,note5-4,12,0,12
+w003,native,paired,12,10,2
+w003,native,verse lines 1,13,4,9
+w003,native,verse lines 3,11,4,7
+w003,paper,OT title,10,8,2
+w003,paper,NT title,15,14,1
+w003,paper,verses,29,25,4
+w003,paper,ability,62,14,48
+w003,paper,NT and notes,38,35,3
+w003,paper,note4-1,12,4,8
+w003,paper,note4-2,8,4,4
+w003,paper,note4-3,13,8,5
+w003,paper,note4-4,8,0,8
+w003,paper,note5-1,17,7,10
+w003,paper,note5-2,8,3,5
+w003,paper,note5-3,17,12,5
+w003,paper,note5-4,8,0,8
+w003,paper,paired,8,6,2
+w003,paper,verse lines 1,9,2,7
+w003,paper,verse lines 3,7,2,5
+w004,native,OT title,15,12,3
+w004,native,NT title,19,17,2
+w004,native,verses,35,27,8
+w004,native,ability,89,23,66
+w004,native,NT and notes,57,53,4
+w004,native,note4-1,21,14,7
+w004,native,note4-2,14,7,7
+w004,native,note4-3,17,10,7
+w004,native,note4-4,12,0,12
+w004,native,note5-1,25,13,12
+w004,native,note5-2,14,7,7
+w004,native,note5-3,18,10,8
+w004,native,note5-4,12,0,12
+w004,native,paired,13,10,3
+w004,native,verse lines 1,8,7,1
+w004,native,verse lines 3,6,4,2
+w004,paper,OT title,10,8,2
+w004,paper,NT title,13,12,1
+w004,paper,verses,24,18,6
+w004,paper,ability,60,15,45
+w004,paper,NT and notes,39,36,3
+w004,paper,note4-1,14,9,5
+w004,paper,note4-2,10,5,5
+w004,paper,note4-3,11,7,4
+w004,paper,note4-4,8,0,8
+w004,paper,note5-1,17,9,8
+w004,paper,note5-2,9,5,4
+w004,paper,note5-3,12,7,5
+w004,paper,note5-4,8,0,8
+w004,paper,paired,8,6,2
+w004,paper,verse lines 1,6,5,1
+w004,paper,verse lines 3,4,2,2
+w005,native,OT title,16,9,7
+w005,native,NT title,16,9,7
+w005,native,verses,41,34,7
+w005,native,ability,84,30,54
+w005,native,NT and notes,25,25,0
+w005,native,note4-1,19,13,6
+w005,native,note4-2,9,0,9
+w005,native,note4-3,19,13,6
+w005,native,note4-4,11,0,11
+w005,native,note5-1,22,11,11
+w005,native,note5-2,10,6,4
+w005,native,note5-3,14,11,3
+w005,native,note5-4,9,0,9
+w005,native,paired,13,10,3
+w005,native,verse lines 1,11,4,7
+w005,native,verse lines 3,11,4,7
+w005,paper,OT title,10,6,4
+w005,paper,NT title,11,6,5
+w005,paper,verses,28,23,5
+w005,paper,ability,57,20,37
+w005,paper,NT and notes,17,17,0
+w005,paper,note4-1,13,9,4
+w005,paper,note4-2,6,0,6
+w005,paper,note4-3,13,9,4
+w005,paper,note4-4,7,0,7
+w005,paper,note5-1,15,8,7
+w005,paper,note5-2,7,4,3
+w005,paper,note5-3,9,7,2
+w005,paper,note5-4,6,0,6
+w005,paper,paired,8,6,2
+w005,paper,verse lines 1,7,2,5
+w005,paper,verse lines 3,8,2,6
+w006,native,OT title,13,12,1
+w006,native,NT title,16,13,3
+w006,native,verses,29,28,1
+w006,native,ability,56,23,33
+w006,native,NT and notes,26,26,0
+w006,native,note4-1,19,4,15
+w006,native,note4-2,11,4,7
+w006,native,note4-3,21,14,7
+w006,native,note4-4,12,0,12
+w006,native,note5-1,25,8,17
+w006,native,note5-2,13,6,7
+w006,native,note5-3,14,7,7
+w006,native,note5-4,12,0,12
+w006,native,paired,14,10,4
+w006,native,verse lines 1,4,4,0
+w006,native,verse lines 3,4,4,0
+w006,paper,OT title,9,8,1
+w006,paper,NT title,11,9,2
+w006,paper,verses,19,19,0
+w006,paper,ability,37,15,22
+w006,paper,NT and notes,18,17,1
+w006,paper,note4-1,13,2,11
+w006,paper,note4-2,7,3,4
+w006,paper,note4-3,14,9,5
+w006,paper,note4-4,8,0,8
+w006,paper,note5-1,17,5,12
+w006,paper,note5-2,8,4,4
+w006,paper,note5-3,9,5,4
+w006,paper,note5-4,8,0,8
+w006,paper,paired,9,6,3
+w006,paper,verse lines 1,3,2,1
+w006,paper,verse lines 3,3,2,1
+w007,native,OT title,16,12,4
+w007,native,NT title,22,20,2
+w007,native,verses,46,35,11
+w007,native,ability,71,21,50
+w007,native,NT and notes,51,51,0
+w007,native,note4-1,21,14,7
+w007,native,note4-2,15,8,7
+w007,native,note4-3,19,11,8
+w007,native,note4-4,12,0,12
+w007,native,note5-1,24,9,15
+w007,native,note5-2,20,14,6
+w007,native,note5-3,13,6,7
+w007,native,note5-4,11,0,11
+w007,native,paired,13,10,3
+w007,native,verse lines 1,13,4,9
+w007,native,verse lines 3,14,4,10
+w007,paper,OT title,10,8,2
+w007,paper,NT title,15,13,2
+w007,paper,verses,31,24,7
+w007,paper,ability,48,14,34
+w007,paper,NT and notes,35,35,0
+w007,paper,note4-1,14,9,5
+w007,paper,note4-2,10,5,5
+w007,paper,note4-3,13,8,5
+w007,paper,note4-4,8,0,8
+w007,paper,note5-1,16,6,10
+w007,paper,note5-2,13,9,4
+w007,paper,note5-3,9,4,5
+w007,paper,note5-4,7,0,7
+w007,paper,paired,8,6,2
+w007,paper,verse lines 1,9,2,7
+w007,paper,verse lines 3,9,2,7
+w008,native,OT title,16,13,3
+w008,native,NT title,21,19,2
+w008,native,verses,35,26,9
+w008,native,ability,123,32,91
+w008,native,NT and notes,50,50,0
+w008,native,note4-1,18,11,7
+w008,native,note4-2,12,5,7
+w008,native,note4-3,22,15,7
+w008,native,note4-4,12,0,12
+w008,native,note5-1,25,9,16
+w008,native,note5-2,19,11,8
+w008,native,note5-3,16,9,7
+w008,native,note5-4,12,0,12
+w008,native,paired,13,10,3
+w008,native,verse lines 1,13,4,9
+w008,native,verse lines 3,13,4,9
+w008,paper,OT title,11,9,2
+w008,paper,NT title,15,13,2
+w008,paper,verses,24,17,7
+w008,paper,ability,83,21,62
+w008,paper,NT and notes,34,34,0
+w008,paper,note4-1,12,7,5
+w008,paper,note4-2,8,3,5
+w008,paper,note4-3,15,10,5
+w008,paper,note4-4,8,0,8
+w008,paper,note5-1,17,6,11
+w008,paper,note5-2,12,8,4
+w008,paper,note5-3,10,6,4
+w008,paper,note5-4,8,0,8
+w008,paper,paired,8,6,2
+w008,paper,verse lines 1,9,2,7
+w008,paper,verse lines 3,9,2,7
+w009,native,OT title,16,11,5
+w009,native,NT title,26,24,2
+w009,native,verses,39,28,11
+w009,native,ability,93,33,60
+w009,native,NT and notes,46,46,0
+w009,native,note4-1,23,16,7
+w009,native,note4-2,10,2,8
+w009,native,note4-3,23,16,7
+w009,native,note4-4,12,0,12
+w009,native,note5-1,25,12,13
+w009,native,note5-2,12,5,7
+w009,native,note5-3,17,10,7
+w009,native,note5-4,12,0,12
+w009,native,paired,14,10,4
+w009,native,verse lines 1,14,4,10
+w009,native,verse lines 3,14,4,10
+w009,paper,OT title,11,7,4
+w009,paper,NT title,18,16,2
+w009,paper,verses,27,19,8
+w009,paper,ability,63,22,41
+w009,paper,NT and notes,31,31,0
+w009,paper,note4-1,16,10,6
+w009,paper,note4-2,7,1,6
+w009,paper,note4-3,15,11,4
+w009,paper,note4-4,8,0,8
+w009,paper,note5-1,17,8,9
+w009,paper,note5-2,8,3,5
+w009,paper,note5-3,11,7,4
+w009,paper,note5-4,8,0,8
+w009,paper,paired,9,6,3
+w009,paper,verse lines 1,10,2,8
+w009,paper,verse lines 3,9,2,7
+w010,native,OT title,16,10,6
+w010,native,NT title,16,11,5
+w010,native,verses,36,29,7
+w010,native,ability,71,26,45
+w010,native,NT and notes,23,23,0
+w010,native,note4-1,17,6,11
+w010,native,note4-2,11,5,6
+w010,native,note4-3,18,12,6
+w010,native,note4-4,11,0,11
+w010,native,note5-1,22,8,14
+w010,native,note5-2,14,10,4
+w010,native,note5-3,17,12,5
+w010,native,note5-4,9,0,9
+w010,native,paired,14,10,4
+w010,native,verse lines 1,10,4,6
+w010,native,verse lines 3,11,4,7
+w010,paper,OT title,11,7,4
+w010,paper,NT title,11,8,3
+w010,paper,verses,24,19,5
+w010,paper,ability,48,17,31
+w010,paper,NT and notes,16,16,0
+w010,paper,note4-1,11,4,7
+w010,paper,note4-2,7,3,4
+w010,paper,note4-3,12,8,4
+w010,paper,note4-4,8,0,8
+w010,paper,note5-1,15,5,10
+w010,paper,note5-2,10,6,4
+w010,paper,note5-3,11,8,3
+w010,paper,note5-4,6,0,6
+w010,paper,paired,9,6,3
+w010,paper,verse lines 1,7,2,5
+w010,paper,verse lines 3,7,2,5
+w011,native,OT title,15,11,4
+w011,native,NT title,16,11,5
+w011,native,verses,28,28,0
+w011,native,ability,105,26,79
+w011,native,NT and notes,29,29,0
+w011,native,note4-1,19,12,7
+w011,native,note4-2,13,6,7
+w011,native,note4-3,18,11,7
+w011,native,note4-4,12,0,12
+w011,native,note5-1,25,11,14
+w011,native,note5-2,16,9,7
+w011,native,note5-3,25,18,7
+w011,native,note5-4,12,0,12
+w011,native,paired,14,10,4
+w011,native,verse lines 1,5,4,1
+w011,native,verse lines 3,5,4,1
+w011,paper,OT title,10,8,2
+w011,paper,NT title,11,8,3
+w011,paper,verses,19,19,0
+w011,paper,ability,71,17,54
+w011,paper,NT and notes,20,20,0
+w011,paper,note4-1,13,8,5
+w011,paper,note4-2,9,4,5
+w011,paper,note4-3,12,7,5
+w011,paper,note4-4,8,0,8
+w011,paper,note5-1,17,7,10
+w011,paper,note5-2,11,6,5
+w011,paper,note5-3,17,12,5
+w011,paper,note5-4,8,0,8
+w011,paper,paired,9,6,3
+w011,paper,verse lines 1,3,2,1
+w011,paper,verse lines 3,3,2,1
+w012,native,OT title,20,18,2
+w012,native,NT title,18,16,2
+w012,native,verses,67,54,13
+w012,native,ability,134,30,104
+w012,native,NT and notes,50,50,0
+w012,native,note4-1,20,13,7
+w012,native,note4-2,16,8,8
+w012,native,note4-3,16,9,7
+w012,native,note4-4,12,0,12
+w012,native,note5-1,25,9,16
+w012,native,note5-2,14,6,8
+w012,native,note5-3,16,9,7
+w012,native,paired,13,10,3
+w012,native,verse lines 1,17,4,13
+w012,paper,OT title,14,12,2
+w012,paper,NT title,12,11,1
+w012,paper,verses,46,36,10
+w012,paper,ability,91,20,71
+w012,paper,NT and notes,34,34,0
+w012,paper,note4-1,13,8,5
+w012,paper,note4-2,11,6,5
+w012,paper,note4-3,11,6,5
+w012,paper,note4-4,8,0,8
+w012,paper,note5-1,17,6,11
+w012,paper,note5-2,9,5,4
+w012,paper,note5-3,11,6,5
+w012,paper,paired,8,6,2
+w012,paper,verse lines 1,12,2,10
+w013,native,OT title,10,8,2
+w013,native,NT title,13,9,4
+w013,native,verses,27,24,3
+w013,native,ability,92,25,67
+w013,native,NT and notes,53,20,33
+w013,native,note4-1,21,14,7
+w013,native,note4-2,10,0,10
+w013,native,note4-3,16,9,7
+w013,native,note4-4,12,0,12
+w013,native,note5-1,25,7,18
+w013,native,note5-2,13,6,7
+w013,native,note5-3,16,9,7
+w013,native,note5-4,12,0,12
+w013,native,paired,13,10,3
+w013,native,verse lines 1,7,6,1
+w013,native,verse lines 3,5,4,1
+w013,paper,OT title,7,5,2
+w013,paper,NT title,9,6,3
+w013,paper,verses,18,16,2
+w013,paper,ability,62,17,45
+w013,paper,NT and notes,36,13,23
+w013,paper,note4-1,14,9,5
+w013,paper,note4-2,7,0,7
+w013,paper,note4-3,11,6,5
+w013,paper,note4-4,8,0,8
+w013,paper,note5-1,17,5,12
+w013,paper,note5-2,9,4,5
+w013,paper,note5-3,11,6,5
+w013,paper,note5-4,8,0,8
+w013,paper,paired,8,6,2
+w013,paper,verse lines 1,5,4,1
+w013,paper,verse lines 3,3,2,1
+w014,native,OT title,16,10,6
+w014,native,NT title,16,10,6
+w014,native,verses,28,24,4
+w014,native,ability,36,26,10
+w014,native,NT and notes,22,21,1
+w014,native,note4-1,19,11,8
+w014,native,note4-2,10,3,7
+w014,native,note4-3,22,15,7
+w014,native,note4-4,12,0,12
+w014,native,note5-1,25,8,17
+w014,native,note5-2,13,6,7
+w014,native,note5-3,15,8,7
+w014,native,note5-4,12,0,12
+w014,native,paired,13,10,3
+w014,native,verse lines 1,9,4,5
+w014,native,verse lines 3,9,4,5
+w014,paper,OT title,10,7,3
+w014,paper,NT title,11,7,4
+w014,paper,verses,19,16,3
+w014,paper,ability,24,17,7
+w014,paper,NT and notes,15,14,1
+w014,paper,note4-1,13,7,6
+w014,paper,note4-2,7,2,5
+w014,paper,note4-3,15,10,5
+w014,paper,note4-4,8,0,8
+w014,paper,note5-1,17,5,12
+w014,paper,note5-2,8,4,4
+w014,paper,note5-3,10,5,5
+w014,paper,note5-4,8,0,8
+w014,paper,paired,8,6,2
+w014,paper,verse lines 1,6,2,4
+w014,paper,verse lines 3,6,2,4
+w015,native,OT title,23,21,2
+w015,native,NT title,12,9,3
+w015,native,verses,51,50,1
+w015,native,ability,43,23,20
+w015,native,NT and notes,58,24,34
+w015,native,note4-1,19,12,7
+w015,native,note4-2,12,3,9
+w015,native,note4-3,21,13,8
+w015,native,note4-4,12,0,12
+w015,native,note5-1,25,9,16
+w015,native,note5-2,24,17,7
+w015,native,note5-3,20,13,7
+w015,native,note5-4,12,0,12
+w015,native,paired,15,10,5
+w015,native,verse lines 3,5,4,1
+w015,paper,OT title,15,14,1
+w015,paper,NT title,8,6,2
+w015,paper,verses,34,33,1
+w015,paper,ability,29,15,14
+w015,paper,NT and notes,39,17,22
+w015,paper,note4-1,13,8,5
+w015,paper,note4-2,9,3,6
+w015,paper,note4-3,14,9,5
+w015,paper,note4-4,8,0,8
+w015,paper,note5-1,17,6,11
+w015,paper,note5-2,16,12,4
+w015,paper,note5-3,13,9,4
+w015,paper,note5-4,8,0,8
+w015,paper,paired,10,6,4
+w015,paper,verse lines 3,3,2,1
+w016,native,OT title,16,10,6
+w016,native,NT title,23,21,2
+w016,native,verses,34,25,9
+w016,native,ability,82,36,46
+w016,native,NT and notes,47,47,0
+w016,native,note4-1,18,8,10
+w016,native,note4-2,21,15,6
+w016,native,note4-3,21,15,6
+w016,native,note4-4,11,0,11
+w016,native,note5-1,24,11,13
+w016,native,note5-2,11,5,6
+w016,native,note5-3,13,8,5
+w016,native,note5-4,11,0,11
+w016,native,paired,13,10,3
+w016,native,verse lines 1,12,4,8
+w016,native,verse lines 3,12,4,8
+w016,paper,OT title,11,7,4
+w016,paper,NT title,15,14,1
+w016,paper,verses,23,16,7
+w016,paper,ability,56,24,32
+w016,paper,NT and notes,32,31,1
+w016,paper,note4-1,12,5,7
+w016,paper,note4-2,14,10,4
+w016,paper,note4-3,14,11,3
+w016,paper,note4-4,8,0,8
+w016,paper,note5-1,16,7,9
+w016,paper,note5-2,8,4,4
+w016,paper,note5-3,9,6,3
+w016,paper,note5-4,8,0,8
+w016,paper,paired,8,6,2
+w016,paper,verse lines 1,8,2,6
+w016,paper,verse lines 3,8,2,6
+w017,native,OT title,14,11,3
+w017,native,NT title,15,12,3
+w017,native,verses,30,27,3
+w017,native,ability,62,20,42
+w017,native,NT and notes,57,22,35
+w017,native,note4-1,18,9,9
+w017,native,note4-2,29,21,8
+w017,native,note4-3,17,10,7
+w017,native,note4-4,12,0,12
+w017,native,note5-1,25,15,10
+w017,native,note5-2,10,3,7
+w017,native,note5-3,23,16,7
+w017,native,note5-4,12,0,12
+w017,native,paired,13,10,3
+w017,native,verse lines 1,6,4,2
+w017,native,verse lines 3,6,4,2
+w017,paper,OT title,10,7,3
+w017,paper,NT title,10,8,2
+w017,paper,verses,20,18,2
+w017,paper,ability,42,13,29
+w017,paper,NT and notes,39,15,24
+w017,paper,note4-1,12,6,6
+w017,paper,note4-2,19,15,4
+w017,paper,note4-3,12,6,6
+w017,paper,note4-4,8,0,8
+w017,paper,note5-1,17,10,7
+w017,paper,note5-2,7,2,5
+w017,paper,note5-3,16,10,6
+w017,paper,note5-4,8,0,8
+w017,paper,paired,8,6,2
+w017,paper,verse lines 1,4,2,2
+w017,paper,verse lines 3,4,2,2
+w018,native,OT title,14,10,4
+w018,native,NT title,17,15,2
+w018,native,verses,29,26,3
+w018,native,ability,120,21,99
+w018,native,NT and notes,53,53,0
+w018,native,note4-1,18,9,9
+w018,native,note4-2,15,8,7
+w018,native,note4-3,20,13,7
+w018,native,note4-4,12,0,12
+w018,native,note5-1,25,13,12
+w018,native,note5-2,13,6,7
+w018,native,note5-3,20,13,7
+w018,native,paired,15,10,5
+w018,native,verse lines 1,7,4,3
+w018,native,verse lines 3,7,4,3
+w018,paper,OT title,9,7,2
+w018,paper,NT title,11,10,1
+w018,paper,verses,19,17,2
+w018,paper,ability,81,14,67
+w018,paper,NT and notes,36,36,0
+w018,paper,note4-1,12,6,6
+w018,paper,note4-2,10,5,5
+w018,paper,note4-3,14,8,6
+w018,paper,note4-4,8,0,8
+w018,paper,note5-1,17,9,8
+w018,paper,note5-2,9,4,5
+w018,paper,note5-3,14,8,6
+w018,paper,paired,10,6,4
+w018,paper,verse lines 1,5,2,3
+w018,paper,verse lines 3,4,2,2
+w019,native,OT title,18,16,2
+w019,native,NT title,19,17,2
+w019,native,verses,57,55,2
+w019,native,ability,143,18,125
+w019,native,NT and notes,50,50,0
+w019,native,note4-1,18,6,12
+w019,native,note4-2,13,6,7
+w019,native,note4-3,22,15,7
+w019,native,note4-4,12,0,12
+w019,native,note5-1,25,8,17
+w019,native,note5-2,12,5,7
+w019,native,note5-3,15,8,7
+w019,native,note5-4,12,0,12
+w019,native,paired,15,10,5
+w019,native,verse lines 1,7,4,3
+w019,native,verse lines 3,7,4,3
+w019,paper,OT title,12,11,1
+w019,paper,NT title,13,12,1
+w019,paper,verses,39,37,2
+w019,paper,ability,96,12,84
+w019,paper,NT and notes,34,34,0
+w019,paper,note4-1,12,4,8
+w019,paper,note4-2,9,4,5
+w019,paper,note4-3,15,10,5
+w019,paper,note4-4,8,0,8
+w019,paper,note5-1,17,5,12
+w019,paper,note5-2,8,4,4
+w019,paper,note5-3,10,5,5
+w019,paper,note5-4,8,0,8
+w019,paper,paired,10,6,4
+w019,paper,verse lines 1,5,2,3
+w019,paper,verse lines 3,5,2,3
+w020,native,OT title,13,11,2
+w020,native,NT title,21,19,2
+w020,native,verses,27,26,1
+w020,native,ability,92,22,70
+w020,native,NT and notes,49,49,0
+w020,native,note4-1,20,13,7
+w020,native,note4-2,12,5,7
+w020,native,note4-3,25,18,7
+w020,native,note4-4,12,0,12
+w020,native,note5-1,25,10,15
+w020,native,note5-2,14,7,7
+w020,native,note5-3,25,18,7
+w020,native,note5-4,12,0,12
+w020,native,paired,15,10,5
+w020,native,verse lines 1,4,4,0
+w020,native,verse lines 3,5,4,1
+w020,paper,OT title,9,7,2
+w020,paper,NT title,14,13,1
+w020,paper,verses,18,17,1
+w020,paper,ability,62,15,47
+w020,paper,NT and notes,33,33,0
+w020,paper,note4-1,13,8,5
+w020,paper,note4-2,8,3,5
+w020,paper,note4-3,17,12,5
+w020,paper,note4-4,8,0,8
+w020,paper,note5-1,17,7,10
+w020,paper,note5-2,9,5,4
+w020,paper,note5-3,17,12,5
+w020,paper,note5-4,8,0,8
+w020,paper,paired,10,6,4
+w020,paper,verse lines 1,3,2,1
+w020,paper,verse lines 3,4,2,2
+w021,native,OT title,14,12,2
+w021,native,NT title,15,12,3
+w021,native,verses,34,33,1
+w021,native,ability,67,19,48
+w021,native,NT and notes,61,30,31
+w021,native,note4-1,19,12,7
+w021,native,note4-2,12,5,7
+w021,native,note4-3,21,14,7
+w021,native,note4-4,12,0,12
+w021,native,note5-1,24,14,10
+w021,native,note5-2,16,11,5
+w021,native,note5-3,11,6,5
+w021,native,note5-4,11,0,11
+w021,native,paired,13,10,3
+w021,native,verse lines 1,7,4,3
+w021,native,verse lines 3,10,7,3
+w021,paper,OT title,9,8,1
+w021,paper,NT title,10,8,2
+w021,paper,verses,23,22,1
+w021,paper,ability,45,12,33
+w021,paper,NT and notes,41,21,20
+w021,paper,note4-1,13,8,5
+w021,paper,note4-2,8,3,5
+w021,paper,note4-3,14,10,4
+w021,paper,note4-4,8,0,8
+w021,paper,note5-1,16,9,7
+w021,paper,note5-2,11,7,4
+w021,paper,note5-3,8,4,4
+w021,paper,note5-4,7,0,7
+w021,paper,paired,8,6,2
+w021,paper,verse lines 1,4,2,2
+w021,paper,verse lines 3,6,5,1
+w022,native,OT title,16,14,2
+w022,native,NT title,20,18,2
+w022,native,verses,41,31,10
+w022,native,ability,81,31,50
+w022,native,NT and notes,53,53,0
+w022,native,note4-1,18,7,11
+w022,native,note4-2,12,6,6
+w022,native,note4-3,18,13,5
+w022,native,note4-4,11,0,11
+w022,native,note5-1,25,13,12
+w022,native,note5-2,13,5,8
+w022,native,note5-3,20,13,7
+w022,native,paired,13,10,3
+w022,native,verse lines 1,14,4,10
+w022,native,verse lines 3,13,4,9
+w022,paper,OT title,10,9,1
+w022,paper,NT title,13,12,1
+w022,paper,verses,28,21,7
+w022,paper,ability,54,21,33
+w022,paper,NT and notes,36,35,1
+w022,paper,note4-1,12,4,8
+w022,paper,note4-2,8,4,4
+w022,paper,note4-3,12,9,3
+w022,paper,note4-4,7,0,7
+w022,paper,note5-1,17,9,8
+w022,paper,note5-2,8,4,4
+w022,paper,note5-3,13,9,4
+w022,paper,paired,8,6,2
+w022,paper,verse lines 1,9,2,7
+w022,paper,verse lines 3,9,2,7
+w023,native,OT title,12,9,3
+w023,native,NT title,11,9,2
+w023,native,verses,27,27,0
+w023,native,ability,94,22,72
+w023,native,NT and notes,29,29,0
+w023,native,note4-1,17,7,10
+w023,native,note4-2,15,9,6
+w023,native,note4-3,21,16,5
+w023,native,note4-4,11,0,11
+w023,native,note5-1,24,10,14
+w023,native,note5-2,18,12,6
+w023,native,note5-3,16,9,7
+w023,native,note5-4,11,0,11
+w023,native,paired,14,10,4
+w023,native,verse lines 1,4,4,0
+w023,native,verse lines 3,4,4,0
+w023,paper,OT title,8,6,2
+w023,paper,NT title,7,6,1
+w023,paper,verses,18,18,0
+w023,paper,ability,63,15,48
+w023,paper,NT and notes,20,20,0
+w023,paper,note4-1,11,4,7
+w023,paper,note4-2,10,6,4
+w023,paper,note4-3,15,11,4
+w023,paper,note4-4,7,0,7
+w023,paper,note5-1,16,7,9
+w023,paper,note5-2,12,8,4
+w023,paper,note5-3,11,6,5
+w023,paper,note5-4,7,0,7
+w023,paper,paired,9,6,3
+w023,paper,verse lines 1,3,2,1
+w023,paper,verse lines 3,3,2,1
+w024,native,OT title,14,11,3
+w024,native,NT title,17,15,2
+w024,native,verses,35,32,3
+w024,native,ability,120,27,93
+w024,native,NT and notes,52,52,0
+w024,native,note4-1,19,12,7
+w024,native,note4-2,10,2,8
+w024,native,note4-3,21,14,7
+w024,native,note4-4,12,0,12
+w024,native,note5-1,25,9,16
+w024,native,note5-2,13,5,8
+w024,native,note5-3,20,13,7
+w024,native,note5-4,12,0,12
+w024,native,paired,14,10,4
+w024,native,verse lines 1,6,4,2
+w024,native,verse lines 3,7,4,3
+w024,paper,OT title,9,7,2
+w024,paper,NT title,12,10,2
+w024,paper,verses,24,21,3
+w024,paper,ability,81,18,63
+w024,paper,NT and notes,35,35,0
+w024,paper,note4-1,13,8,5
+w024,paper,note4-2,7,2,5
+w024,paper,note4-3,15,9,6
+w024,paper,note4-4,8,0,8
+w024,paper,note5-1,17,6,11
+w024,paper,note5-2,8,4,4
+w024,paper,note5-3,14,9,5
+w024,paper,note5-4,8,0,8
+w024,paper,paired,9,6,3
+w024,paper,verse lines 1,4,2,2
+w024,paper,verse lines 3,5,2,3
+w025,native,OT title,24,22,2
+w025,native,NT title,16,10,6
+w025,native,verses,52,47,5
+w025,native,ability,62,27,35
+w025,native,NT and notes,22,20,2
+w025,native,note4-1,17,8,9
+w025,native,note4-2,15,9,6
+w025,native,note4-3,18,13,5
+w025,native,note4-4,11,0,11
+w025,native,note5-1,25,18,7
+w025,native,note5-2,28,21,7
+w025,native,note5-3,20,13,7
+w025,native,note5-4,12,0,12
+w025,native,paired,13,10,3
+w025,native,verse lines 3,9,4,5
+w025,paper,OT title,16,15,1
+w025,paper,NT title,10,7,3
+w025,paper,verses,35,31,4
+w025,paper,ability,42,18,24
+w025,paper,NT and notes,15,14,1
+w025,paper,note4-1,11,5,6
+w025,paper,note4-2,10,6,4
+w025,paper,note4-3,12,9,3
+w025,paper,note4-4,7,0,7
+w025,paper,note5-1,17,12,5
+w025,paper,note5-2,19,14,5
+w025,paper,note5-3,13,9,4
+w025,paper,note5-4,8,0,8
+w025,paper,paired,8,6,2
+w025,paper,verse lines 3,6,2,4
+w026,native,OT title,12,11,1
+w026,native,NT title,16,12,4
+w026,native,verses,26,25,1
+w026,native,ability,106,30,76
+w026,native,NT and notes,28,27,1
+w026,native,note4-1,21,14,7
+w026,native,note4-2,13,6,7
+w026,native,note4-3,25,18,7
+w026,native,note4-4,12,0,12
+w026,native,note5-1,25,11,14
+w026,native,note5-2,11,4,7
+w026,native,note5-3,25,18,7
+w026,native,note5-4,12,0,12
+w026,native,paired,13,10,3
+w026,native,verse lines 1,5,4,1
+w026,native,verse lines 3,5,4,1
+w026,paper,OT title,8,7,1
+w026,paper,NT title,11,8,3
+w026,paper,verses,17,16,1
+w026,paper,ability,71,20,51
+w026,paper,NT and notes,19,19,0
+w026,paper,note4-1,14,9,5
+w026,paper,note4-2,9,4,5
+w026,paper,note4-3,17,12,5
+w026,paper,note4-4,8,0,8
+w026,paper,note5-1,17,7,10
+w026,paper,note5-2,7,3,4
+w026,paper,note5-3,17,12,5
+w026,paper,note5-4,8,0,8
+w026,paper,paired,8,6,2
+w026,paper,verse lines 1,3,2,1
+w026,paper,verse lines 3,3,2,1
+w027,native,OT title,16,14,2
+w027,native,NT title,12,9,3
+w027,native,verses,58,55,3
+w027,native,ability,106,36,70
+w027,native,NT and notes,23,23,0
+w027,native,note4-1,21,15,6
+w027,native,note4-2,10,1,9
+w027,native,note4-3,15,7,8
+w027,native,note4-4,11,0,11
+w027,native,note5-1,25,11,14
+w027,native,note5-2,11,4,7
+w027,native,note5-3,20,13,7
+w027,native,paired,13,10,3
+w027,native,verse lines 1,7,4,3
+w027,native,verse lines 3,6,4,2
+w027,paper,OT title,11,9,2
+w027,paper,NT title,8,6,2
+w027,paper,verses,39,37,2
+w027,paper,ability,71,24,47
+w027,paper,NT and notes,16,16,0
+w027,paper,note4-1,14,10,4
+w027,paper,note4-2,7,0,7
+w027,paper,note4-3,10,5,5
+w027,paper,note4-4,7,0,7
+w027,paper,note5-1,17,7,10
+w027,paper,note5-2,8,2,6
+w027,paper,note5-3,14,9,5
+w027,paper,paired,8,6,2
+w027,paper,verse lines 1,5,2,3
+w027,paper,verse lines 3,4,2,2
+w028,native,OT title,16,11,5
+w028,native,NT title,21,19,2
+w028,native,verses,37,27,10
+w028,native,ability,48,23,25
+w028,native,NT and notes,51,51,0
+w028,native,note4-1,21,14,7
+w028,native,note4-2,14,7,7
+w028,native,note4-3,19,12,7
+w028,native,note4-4,12,0,12
+w028,native,note5-1,26,10,16
+w028,native,note5-2,13,6,7
+w028,native,note5-3,21,14,7
+w028,native,note5-4,12,0,12
+w028,native,paired,14,10,4
+w028,native,verse lines 1,14,4,10
+w028,paper,OT title,10,7,3
+w028,paper,NT title,14,13,1
+w028,paper,verses,25,18,7
+w028,paper,ability,33,15,18
+w028,paper,NT and notes,35,34,1
+w028,paper,note4-1,14,9,5
+w028,paper,note4-2,9,5,4
+w028,paper,note4-3,13,8,5
+w028,paper,note4-4,8,0,8
+w028,paper,note5-1,17,7,10
+w028,paper,note5-2,8,4,4
+w028,paper,note5-3,14,9,5
+w028,paper,note5-4,8,0,8
+w028,paper,paired,9,6,3
+w028,paper,verse lines 1,10,2,8
+w029,native,OT title,15,11,4
+w029,native,NT title,21,19,2
+w029,native,verses,32,28,4
+w029,native,ability,93,32,61
+w029,native,NT and notes,50,50,0
+w029,native,note4-1,21,14,7
+w029,native,note4-2,10,1,9
+w029,native,note4-3,22,15,7
+w029,native,note4-4,12,0,12
+w029,native,note5-1,25,10,15
+w029,native,note5-2,10,3,7
+w029,native,note5-3,22,15,7
+w029,native,note5-4,12,0,12
+w029,native,paired,14,10,4
+w029,native,verse lines 1,11,8,3
+w029,native,verse lines 3,7,4,3
+w029,paper,OT title,10,7,3
+w029,paper,NT title,14,13,1
+w029,paper,verses,21,19,2
+w029,paper,ability,62,21,41
+w029,paper,NT and notes,34,34,0
+w029,paper,note4-1,14,9,5
+w029,paper,note4-2,7,1,6
+w029,paper,note4-3,15,10,5
+w029,paper,note4-4,8,0,8
+w029,paper,note5-1,17,7,10
+w029,paper,note5-2,7,2,5
+w029,paper,note5-3,15,10,5
+w029,paper,note5-4,8,0,8
+w029,paper,paired,9,6,3
+w029,paper,verse lines 1,7,5,2
+w029,paper,verse lines 3,5,2,3
+w030,native,OT title,16,14,2
+w030,native,NT title,18,17,1
+w030,native,verses,25,24,1
+w030,native,ability,119,33,86
+w030,native,NT and notes,51,51,0
+w030,native,note4-1,18,11,7
+w030,native,note4-2,13,6,7
+w030,native,note4-3,24,17,7
+w030,native,note4-4,12,0,12
+w030,native,note5-1,25,9,16
+w030,native,note5-2,17,10,7
+w030,native,note5-3,18,11,7
+w030,native,note5-4,12,0,12
+w030,native,paired,14,10,4
+w030,native,verse lines 1,4,4,0
+w030,native,verse lines 3,5,4,1
+w030,paper,OT title,11,9,2
+w030,paper,NT title,12,12,0
+w030,paper,verses,17,16,1
+w030,paper,ability,80,22,58
+w030,paper,NT and notes,35,35,0
+w030,paper,note4-1,12,7,5
+w030,paper,note4-2,9,4,5
+w030,paper,note4-3,17,11,6
+w030,paper,note4-4,8,0,8
+w030,paper,note5-1,17,6,11
+w030,paper,note5-2,11,7,4
+w030,paper,note5-3,13,7,6
+w030,paper,note5-4,8,0,8
+w030,paper,paired,9,6,3
+w030,paper,verse lines 1,3,2,1
+w030,paper,verse lines 3,3,2,1
+w031,native,OT title,16,11,5
+w031,native,NT title,16,12,4
+w031,native,verses,32,27,5
+w031,native,ability,147,29,118
+w031,native,NT and notes,30,30,0
+w031,native,note4-1,19,9,10
+w031,native,note4-2,10,2,8
+w031,native,note4-3,25,18,7
+w031,native,note4-4,12,0,12
+w031,native,note5-1,25,13,12
+w031,native,note5-2,24,17,7
+w031,native,note5-3,24,18,6
+w031,native,note5-4,12,0,12
+w031,native,paired,13,10,3
+w031,native,verse lines 1,8,4,4
+w031,native,verse lines 3,9,4,5
+w031,paper,OT title,11,7,4
+w031,paper,NT title,11,8,3
+w031,paper,verses,21,18,3
+w031,paper,ability,99,19,80
+w031,paper,NT and notes,20,20,0
+w031,paper,note4-1,13,6,7
+w031,paper,note4-2,7,1,6
+w031,paper,note4-3,17,12,5
+w031,paper,note4-4,8,0,8
+w031,paper,note5-1,17,9,8
+w031,paper,note5-2,16,11,5
+w031,paper,note5-3,16,12,4
+w031,paper,note5-4,8,0,8
+w031,paper,paired,8,6,2
+w031,paper,verse lines 1,6,2,4
+w031,paper,verse lines 3,6,2,4
+w032,native,OT title,18,16,2
+w032,native,NT title,17,15,2
+w032,native,verses,65,53,12
+w032,native,ability,118,25,93
+w032,native,NT and notes,50,50,0
+w032,native,note4-1,18,11,7
+w032,native,note4-2,10,5,5
+w032,native,note4-3,17,11,6
+w032,native,note4-4,11,0,11
+w032,native,note5-1,24,13,11
+w032,native,note5-2,12,7,5
+w032,native,note5-3,16,11,5
+w032,native,note5-4,11,0,11
+w032,native,paired,15,10,5
+w032,native,verse lines 1,15,4,11
+w032,paper,OT title,12,11,1
+w032,paper,NT title,11,10,1
+w032,paper,verses,44,36,8
+w032,paper,ability,79,17,62
+w032,paper,NT and notes,34,33,1
+w032,paper,note4-1,12,8,4
+w032,paper,note4-2,7,3,4
+w032,paper,note4-3,12,8,4
+w032,paper,note4-4,8,0,8
+w032,paper,note5-1,16,8,8
+w032,paper,note5-2,8,5,3
+w032,paper,note5-3,11,8,3
+w032,paper,note5-4,8,0,8
+w032,paper,paired,10,6,4
+w032,paper,verse lines 1,10,2,8
+w033,native,OT title,20,18,2
+w033,native,NT title,19,17,2
+w033,native,verses,58,48,10
+w033,native,ability,120,28,92
+w033,native,NT and notes,45,45,0
+w033,native,note4-1,20,13,7
+w033,native,note4-2,16,9,7
+w033,native,note4-3,15,7,8
+w033,native,note4-4,12,0,12
+w033,native,note5-1,24,10,14
+w033,native,note5-2,11,3,8
+w033,native,note5-3,14,7,7
+w033,native,note5-4,11,0,11
+w033,native,paired,13,10,3
+w033,native,verse lines 3,14,4,10
+w033,paper,OT title,14,12,2
+w033,paper,NT title,12,11,1
+w033,paper,verses,39,32,7
+w033,paper,ability,80,19,61
+w033,paper,NT and notes,30,30,0
+w033,paper,note4-1,14,8,6
+w033,paper,note4-2,11,6,5
+w033,paper,note4-3,10,5,5
+w033,paper,note4-4,8,0,8
+w033,paper,note5-1,16,7,9
+w033,paper,note5-2,8,3,5
+w033,paper,note5-3,10,5,5
+w033,paper,note5-4,7,0,7
+w033,paper,paired,8,6,2
+w033,paper,verse lines 3,9,2,7
+w034,native,OT title,17,15,2
+w034,native,NT title,16,15,1
+w034,native,verses,57,55,2
+w034,native,ability,172,22,150
+w034,native,NT and notes,52,52,0
+w034,native,note4-1,18,10,8
+w034,native,note4-2,15,8,7
+w034,native,note4-3,22,15,7
+w034,native,note4-4,12,0,12
+w034,native,note5-1,24,8,16
+w034,native,note5-2,16,11,5
+w034,native,note5-3,15,9,6
+w034,native,note5-4,10,0,10
+w034,native,paired,14,10,4
+w034,native,verse lines 1,4,4,0
+w034,native,verse lines 3,5,4,1
+w034,paper,OT title,11,10,1
+w034,paper,NT title,11,10,1
+w034,paper,verses,38,37,1
+w034,paper,ability,116,15,101
+w034,paper,NT and notes,35,35,0
+w034,paper,note4-1,12,6,6
+w034,paper,note4-2,10,5,5
+w034,paper,note4-3,15,10,5
+w034,paper,note4-4,8,0,8
+w034,paper,note5-1,16,6,10
+w034,paper,note5-2,11,7,4
+w034,paper,note5-3,10,6,4
+w034,paper,note5-4,6,0,6
+w034,paper,paired,9,6,3
+w034,paper,verse lines 1,3,2,1
+w034,paper,verse lines 3,4,2,2
+w035,native,OT title,11,9,2
+w035,native,NT title,16,11,5
+w035,native,verses,26,25,1
+w035,native,ability,44,27,17
+w035,native,NT and notes,58,21,37
+w035,native,note4-1,18,9,9
+w035,native,note4-2,14,7,7
+w035,native,note4-3,17,10,7
+w035,native,note4-4,12,0,12
+w035,native,note5-1,25,15,10
+w035,native,note5-2,12,4,8
+w035,native,note5-3,15,8,7
+w035,native,note5-4,12,0,12
+w035,native,paired,13,10,3
+w035,native,verse lines 1,4,4,0
+w035,native,verse lines 3,5,4,1
+w035,paper,OT title,7,6,1
+w035,paper,NT title,11,8,3
+w035,paper,verses,17,16,1
+w035,paper,ability,30,18,12
+w035,paper,NT and notes,39,15,24
+w035,paper,note4-1,12,6,6
+w035,paper,note4-2,10,5,5
+w035,paper,note4-3,12,7,5
+w035,paper,note4-4,8,0,8
+w035,paper,note5-1,17,10,7
+w035,paper,note5-2,9,3,6
+w035,paper,note5-3,11,5,6
+w035,paper,note5-4,8,0,8
+w035,paper,paired,8,6,2
+w035,paper,verse lines 1,2,2,0
+w035,paper,verse lines 3,3,2,1
+w036,native,OT title,18,16,2
+w036,native,NT title,17,15,2
+w036,native,verses,57,52,5
+w036,native,ability,103,31,72
+w036,native,NT and notes,50,50,0
+w036,native,note4-1,22,16,6
+w036,native,note4-2,10,3,7
+w036,native,note4-3,20,13,7
+w036,native,note4-4,11,0,11
+w036,native,note5-1,22,13,9
+w036,native,note5-2,17,13,4
+w036,native,note5-3,18,13,5
+w036,native,note5-4,9,0,9
+w036,native,paired,14,10,4
+w036,native,verse lines 3,9,4,5
+w036,paper,OT title,12,10,2
+w036,paper,NT title,11,10,1
+w036,paper,verses,39,35,4
+w036,paper,ability,69,21,48
+w036,paper,NT and notes,34,34,0
+w036,paper,note4-1,15,11,4
+w036,paper,note4-2,6,2,4
+w036,paper,note4-3,14,9,5
+w036,paper,note4-4,8,0,8
+w036,paper,note5-1,15,8,7
+w036,paper,note5-2,12,8,4
+w036,paper,note5-3,12,9,3
+w036,paper,note5-4,6,0,6
+w036,paper,paired,9,6,3
+w036,paper,verse lines 3,6,2,4
+w037,native,OT title,18,16,2
+w037,native,NT title,19,17,2
+w037,native,verses,56,54,2
+w037,native,ability,141,27,114
+w037,native,NT and notes,50,50,0
+w037,native,note4-1,18,11,7
+w037,native,note4-2,11,4,7
+w037,native,note4-3,19,12,7
+w037,native,note4-4,12,0,12
+w037,native,note5-1,23,7,16
+w037,native,note5-2,17,12,5
+w037,native,note5-3,15,11,4
+w037,native,note5-4,10,0,10
+w037,native,paired,13,10,3
+w037,native,verse lines 1,5,4,1
+w037,native,verse lines 3,5,4,1
+w037,paper,OT title,12,11,1
+w037,paper,NT title,12,12,0
+w037,paper,verses,37,36,1
+w037,paper,ability,95,18,77
+w037,paper,NT and notes,34,34,0
+w037,paper,note4-1,12,7,5
+w037,paper,note4-2,8,3,5
+w037,paper,note4-3,13,8,5
+w037,paper,note4-4,8,0,8
+w037,paper,note5-1,16,5,11
+w037,paper,note5-2,11,8,3
+w037,paper,note5-3,10,7,3
+w037,paper,note5-4,6,0,6
+w037,paper,paired,8,6,2
+w037,paper,verse lines 1,4,2,2
+w037,paper,verse lines 3,3,2,1
+w038,native,OT title,18,16,2
+w038,native,NT title,18,16,2
+w038,native,verses,57,54,3
+w038,native,ability,129,32,97
+w038,native,NT and notes,57,57,0
+w038,native,note4-1,18,9,9
+w038,native,note4-2,10,2,8
+w038,native,note4-3,19,12,7
+w038,native,note4-4,12,0,12
+w038,native,note5-1,25,11,14
+w038,native,note5-2,10,1,9
+w038,native,note5-3,19,12,7
+w038,native,note5-4,12,0,12
+w038,native,paired,13,10,3
+w038,native,verse lines 1,8,4,4
+w038,native,verse lines 3,7,4,3
+w038,paper,OT title,12,11,1
+w038,paper,NT title,12,11,1
+w038,paper,verses,38,36,2
+w038,paper,ability,87,21,66
+w038,paper,NT and notes,39,39,0
+w038,paper,note4-1,12,6,6
+w038,paper,note4-2,7,2,5
+w038,paper,note4-3,13,8,5
+w038,paper,note4-4,8,0,8
+w038,paper,note5-1,17,7,10
+w038,paper,note5-2,6,1,5
+w038,paper,note5-3,13,8,5
+w038,paper,note5-4,8,0,8
+w038,paper,paired,8,6,2
+w038,paper,verse lines 1,5,2,3
+w038,paper,verse lines 3,5,2,3
+w039,native,OT title,16,14,2
+w039,native,NT title,13,10,3
+w039,native,verses,56,55,1
+w039,native,ability,110,26,84
+w039,native,NT and notes,22,21,1
+w039,native,note4-1,16,4,12
+w039,native,note4-2,9,4,5
+w039,native,note4-3,21,16,5
+w039,native,note4-4,10,0,10
+w039,native,note5-1,25,15,10
+w039,native,note5-2,15,8,7
+w039,native,note5-3,22,16,6
+w039,native,note5-4,12,0,12
+w039,native,paired,14,10,4
+w039,native,verse lines 1,4,4,0
+w039,native,verse lines 3,4,4,0
+w039,paper,OT title,11,9,2
+w039,paper,NT title,9,7,2
+w039,paper,verses,37,37,0
+w039,paper,ability,74,17,57
+w039,paper,NT and notes,15,15,0
+w039,paper,note4-1,11,2,9
+w039,paper,note4-2,6,3,3
+w039,paper,note4-3,14,11,3
+w039,paper,note4-4,7,0,7
+w039,paper,note5-1,17,10,7
+w039,paper,note5-2,10,5,5
+w039,paper,note5-3,15,11,4
+w039,paper,note5-4,8,0,8
+w039,paper,paired,9,6,3
+w039,paper,verse lines 1,3,2,1
+w039,paper,verse lines 3,2,2,0
+w040,native,OT title,17,15,2
+w040,native,NT title,17,15,2
+w040,native,verses,82,55,27
+w040,native,ability,64,27,37
+w040,native,NT and notes,50,50,0
+w040,native,note4-1,18,7,11
+w040,native,note4-2,12,5,7
+w040,native,note4-3,22,14,8
+w040,native,note4-4,12,0,12
+w040,native,note5-1,25,12,13
+w040,native,note5-2,14,7,7
+w040,native,note5-3,14,7,7
+w040,native,note5-4,12,0,12
+w040,native,paired,13,10,3
+w040,paper,OT title,12,10,2
+w040,paper,NT title,12,10,2
+w040,paper,verses,55,37,18
+w040,paper,ability,43,18,25
+w040,paper,NT and notes,34,34,0
+w040,paper,note4-1,12,5,7
+w040,paper,note4-2,8,3,5
+w040,paper,note4-3,15,10,5
+w040,paper,note4-4,8,0,8
+w040,paper,note5-1,17,8,9
+w040,paper,note5-2,10,5,5
+w040,paper,note5-3,10,5,5
+w040,paper,note5-4,8,0,8
+w040,paper,paired,8,6,2
+w041,native,OT title,20,18,2
+w041,native,NT title,20,18,2
+w041,native,verses,62,52,10
+w041,native,ability,98,22,76
+w041,native,NT and notes,49,49,0
+w041,native,note4-1,18,2,16
+w041,native,note4-2,12,5,7
+w041,native,note4-3,23,16,7
+w041,native,note4-4,11,0,11
+w041,native,note5-1,24,8,16
+w041,native,note5-2,11,5,6
+w041,native,note5-3,16,10,6
+w041,native,note5-4,11,0,11
+w041,native,paired,13,10,3
+w041,native,verse lines 3,14,4,10
+w041,paper,OT title,14,12,2
+w041,paper,NT title,14,12,2
+w041,paper,verses,42,35,7
+w041,paper,ability,66,15,51
+w041,paper,NT and notes,33,33,0
+w041,paper,note4-1,12,1,11
+w041,paper,note4-2,8,4,4
+w041,paper,note4-3,16,11,5
+w041,paper,note4-4,7,0,7
+w041,paper,note5-1,16,5,11
+w041,paper,note5-2,8,4,4
+w041,paper,note5-3,11,7,4
+w041,paper,note5-4,7,0,7
+w041,paper,paired,8,6,2
+w041,paper,verse lines 3,9,2,7
+w042,native,OT title,17,15,2
+w042,native,NT title,18,16,2
+w042,native,verses,64,54,10
+w042,native,ability,151,27,124
+w042,native,NT and notes,51,51,0
+w042,native,note4-1,18,1,17
+w042,native,note4-2,8,1,7
+w042,native,note4-3,20,15,5
+w042,native,note4-4,11,0,11
+w042,native,note5-1,25,11,14
+w042,native,note5-2,12,5,7
+w042,native,note5-3,14,8,6
+w042,native,note5-4,12,0,12
+w042,native,paired,13,10,3
+w042,native,verse lines 3,14,4,10
+w042,paper,OT title,11,10,1
+w042,paper,NT title,12,11,1
+w042,paper,verses,43,36,7
+w042,paper,ability,102,18,84
+w042,paper,NT and notes,35,34,1
+w042,paper,note4-1,12,0,12
+w042,paper,note4-2,5,1,4
+w042,paper,note4-3,13,10,3
+w042,paper,note4-4,7,0,7
+w042,paper,note5-1,17,7,10
+w042,paper,note5-2,8,4,4
+w042,paper,note5-3,10,5,5
+w042,paper,note5-4,8,0,8
+w042,paper,paired,8,6,2
+w042,paper,verse lines 3,9,2,7
+w043,native,OT title,17,15,2
+w043,native,NT title,18,16,2
+w043,native,verses,63,54,9
+w043,native,ability,123,32,91
+w043,native,NT and notes,50,50,0
+w043,native,note4-1,22,15,7
+w043,native,note4-2,10,1,9
+w043,native,note4-3,27,19,8
+w043,native,note4-4,12,0,12
+w043,native,note5-1,24,13,11
+w043,native,note5-2,9,4,5
+w043,native,note5-3,17,12,5
+w043,native,note5-4,11,0,11
+w043,native,paired,12,10,2
+w043,native,verse lines 1,13,4,9
+w043,paper,OT title,12,10,2
+w043,paper,NT title,12,11,1
+w043,paper,verses,43,36,7
+w043,paper,ability,83,21,62
+w043,paper,NT and notes,34,34,0
+w043,paper,note4-1,15,10,5
+w043,paper,note4-2,6,0,6
+w043,paper,note4-3,18,13,5
+w043,paper,note4-4,8,0,8
+w043,paper,note5-1,16,9,7
+w043,paper,note5-2,6,2,4
+w043,paper,note5-3,11,8,3
+w043,paper,note5-4,8,0,8
+w043,paper,paired,8,6,2
+w043,paper,verse lines 1,8,2,6
+w044,native,OT title,17,15,2
+w044,native,NT title,18,16,2
+w044,native,verses,57,55,2
+w044,native,ability,144,27,117
+w044,native,NT and notes,51,51,0
+w044,native,note4-1,18,8,10
+w044,native,note4-2,8,2,6
+w044,native,note4-3,18,13,5
+w044,native,note4-4,11,0,11
+w044,native,note5-1,24,11,13
+w044,native,note5-2,12,7,5
+w044,native,note5-3,18,13,5
+w044,native,note5-4,11,0,11
+w044,native,paired,13,10,3
+w044,native,verse lines 1,7,4,3
+w044,native,verse lines 3,6,4,2
+w044,paper,OT title,11,10,1
+w044,paper,NT title,12,11,1
+w044,paper,verses,39,37,2
+w044,paper,ability,97,18,79
+w044,paper,NT and notes,35,34,1
+w044,paper,note4-1,12,5,7
+w044,paper,note4-2,5,1,4
+w044,paper,note4-3,12,8,4
+w044,paper,note4-4,7,0,7
+w044,paper,note5-1,16,7,9
+w044,paper,note5-2,8,5,3
+w044,paper,note5-3,12,8,4
+w044,paper,note5-4,7,0,7
+w044,paper,paired,8,6,2
+w044,paper,verse lines 1,4,2,2
+w044,paper,verse lines 3,4,2,2
+w045,native,OT title,17,15,2
+w045,native,NT title,17,15,2
+w045,native,verses,63,54,9
+w045,native,ability,126,27,99
+w045,native,NT and notes,50,50,0
+w045,native,note4-1,15,2,13
+w045,native,note4-2,7,2,5
+w045,native,note4-3,16,11,5
+w045,native,note4-4,9,0,9
+w045,native,note5-1,23,12,11
+w045,native,note5-2,9,4,5
+w045,native,note5-3,9,4,5
+w045,native,note5-4,10,0,10
+w045,native,paired,14,10,4
+w045,native,verse lines 1,14,4,10
+w045,paper,OT title,12,10,2
+w045,paper,NT title,11,10,1
+w045,paper,verses,43,36,7
+w045,paper,ability,85,18,67
+w045,paper,NT and notes,34,34,0
+w045,paper,note4-1,10,1,9
+w045,paper,note4-2,5,1,4
+w045,paper,note4-3,11,8,3
+w045,paper,note4-4,6,0,6
+w045,paper,note5-1,16,8,8
+w045,paper,note5-2,6,3,3
+w045,paper,note5-3,6,3,3
+w045,paper,note5-4,6,0,6
+w045,paper,paired,9,6,3
+w045,paper,verse lines 1,10,2,8
+w046,native,OT title,17,15,2
+w046,native,NT title,18,16,2
+w046,native,verses,71,61,10
+w046,native,ability,109,27,82
+w046,native,NT and notes,50,50,0
+w046,native,note4-1,16,4,12
+w046,native,note4-2,8,1,7
+w046,native,note4-3,15,9,6
+w046,native,note4-4,10,0,10
+w046,native,note5-1,24,8,16
+w046,native,note5-2,19,13,6
+w046,native,note5-3,15,9,6
+w046,native,note5-4,11,0,11
+w046,native,paired,13,10,3
+w046,native,verse lines 3,14,4,10
+w046,paper,OT title,11,10,1
+w046,paper,NT title,12,11,1
+w046,paper,verses,48,41,7
+w046,paper,ability,73,18,55
+w046,paper,NT and notes,34,34,0
+w046,paper,note4-1,11,2,9
+w046,paper,note4-2,6,1,5
+w046,paper,note4-3,10,6,4
+w046,paper,note4-4,7,0,7
+w046,paper,note5-1,16,5,11
+w046,paper,note5-2,13,9,4
+w046,paper,note5-3,10,6,4
+w046,paper,note5-4,8,0,8
+w046,paper,paired,8,6,2
+w046,paper,verse lines 3,9,2,7
+w047,native,OT title,17,15,2
+w047,native,NT title,17,15,2
+w047,native,verses,80,54,26
+w047,native,ability,66,28,38
+w047,native,NT and notes,51,51,0
+w047,native,note4-1,16,2,14
+w047,native,note4-2,10,6,4
+w047,native,note4-3,13,10,3
+w047,native,note4-4,9,0,9
+w047,native,note5-1,24,13,11
+w047,native,note5-2,10,3,7
+w047,native,note5-3,17,10,7
+w047,native,note5-4,11,0,11
+w047,native,paired,12,10,2
+w047,paper,OT title,11,10,1
+w047,paper,NT title,11,10,1
+w047,paper,verses,53,36,17
+w047,paper,ability,45,19,26
+w047,paper,NT and notes,35,34,1
+w047,paper,note4-1,11,1,10
+w047,paper,note4-2,6,4,2
+w047,paper,note4-3,9,7,2
+w047,paper,note4-4,6,0,6
+w047,paper,note5-1,16,9,7
+w047,paper,note5-2,7,2,5
+w047,paper,note5-3,11,7,4
+w047,paper,note5-4,7,0,7
+w047,paper,paired,8,6,2
+w048,native,OT title,17,15,2
+w048,native,NT title,18,16,2
+w048,native,verses,72,62,10
+w048,native,ability,162,26,136
+w048,native,NT and notes,50,50,0
+w048,native,note4-1,14,2,12
+w048,native,note4-2,6,1,5
+w048,native,note4-3,16,11,5
+w048,native,note4-4,8,0,8
+w048,native,note5-1,24,15,9
+w048,native,note5-2,13,6,7
+w048,native,note5-3,18,11,7
+w048,native,note5-4,11,0,11
+w048,native,paired,14,10,4
+w048,native,verse lines 3,14,4,10
+w048,paper,OT title,11,10,1
+w048,paper,NT title,12,11,1
+w048,paper,verses,48,42,6
+w048,paper,ability,109,17,92
+w048,paper,NT and notes,34,34,0
+w048,paper,note4-1,9,1,8
+w048,paper,note4-2,4,0,4
+w048,paper,note4-3,11,8,3
+w048,paper,note4-4,6,0,6
+w048,paper,note5-1,16,10,6
+w048,paper,note5-2,9,4,5
+w048,paper,note5-3,12,8,4
+w048,paper,note5-4,7,0,7
+w048,paper,paired,9,6,3
+w048,paper,verse lines 3,10,2,8
+w049,native,OT title,17,15,2
+w049,native,NT title,17,15,2
+w049,native,verses,59,55,4
+w049,native,ability,146,22,124
+w049,native,NT and notes,51,51,0
+w049,native,note4-1,18,11,7
+w049,native,note4-2,12,4,8
+w049,native,note4-3,15,8,7
+w049,native,note4-4,12,0,12
+w049,native,note5-1,25,9,16
+w049,native,note5-2,14,7,7
+w049,native,note5-3,15,8,7
+w049,native,note5-4,12,0,12
+w049,native,paired,15,10,5
+w049,native,verse lines 1,7,4,3
+w049,native,verse lines 3,7,4,3
+w049,paper,OT title,11,10,1
+w049,paper,NT title,12,10,2
+w049,paper,verses,40,37,3
+w049,paper,ability,98,15,83
+w049,paper,NT and notes,35,34,1
+w049,paper,note4-1,12,7,5
+w049,paper,note4-2,8,3,5
+w049,paper,note4-3,10,5,5
+w049,paper,note4-4,8,0,8
+w049,paper,note5-1,17,6,11
+w049,paper,note5-2,9,5,4
+w049,paper,note5-3,10,5,5
+w049,paper,note5-4,8,0,8
+w049,paper,paired,10,6,4
+w049,paper,verse lines 1,5,2,3
+w049,paper,verse lines 3,5,2,3
+w050,native,OT title,16,7,9
+w050,native,NT title,19,17,2
+w050,native,verses,42,33,9
+w050,native,ability,81,29,52
+w050,native,NT and notes,51,51,0
+w050,native,note4-1,16,6,10
+w050,native,note4-2,13,8,5
+w050,native,note4-3,16,10,6
+w050,native,note4-4,10,0,10
+w050,native,note5-1,22,12,10
+w050,native,note5-2,13,8,5
+w050,native,note5-3,15,10,5
+w050,native,note5-4,9,0,9
+w050,native,paired,15,10,5
+w050,native,verse lines 1,12,4,8
+w050,native,verse lines 3,12,4,8
+w050,paper,OT title,11,4,7
+w050,paper,NT title,13,11,2
+w050,paper,verses,28,23,5
+w050,paper,ability,54,19,35
+w050,paper,NT and notes,35,34,1
+w050,paper,note4-1,11,4,7
+w050,paper,note4-2,9,5,4
+w050,paper,note4-3,11,7,4
+w050,paper,note4-4,6,0,6
+w050,paper,note5-1,15,8,7
+w050,paper,note5-2,9,5,4
+w050,paper,note5-3,10,7,3
+w050,paper,note5-4,6,0,6
+w050,paper,paired,10,6,4
+w050,paper,verse lines 1,8,2,6
+w050,paper,verse lines 3,8,2,6
+w051,native,OT title,19,17,2
+w051,native,NT title,17,15,2
+w051,native,verses,58,55,3
+w051,native,ability,126,31,95
+w051,native,NT and notes,50,50,0
+w051,native,note4-1,22,15,7
+w051,native,note4-2,13,6,7
+w051,native,note4-3,23,16,7
+w051,native,note4-4,12,0,12
+w051,native,note5-1,25,13,12
+w051,native,note5-2,13,6,7
+w051,native,note5-3,22,15,7
+w051,native,note5-4,12,0,12
+w051,native,paired,14,10,4
+w051,native,verse lines 1,7,4,3
+w051,native,verse lines 3,7,4,3
+w051,paper,OT title,13,11,2
+w051,paper,NT title,11,10,1
+w051,paper,verses,39,37,2
+w051,paper,ability,85,21,64
+w051,paper,NT and notes,34,34,0
+w051,paper,note4-1,15,10,5
+w051,paper,note4-2,9,4,5
+w051,paper,note4-3,15,11,4
+w051,paper,note4-4,8,0,8
+w051,paper,note5-1,17,9,8
+w051,paper,note5-2,8,4,4
+w051,paper,note5-3,15,10,5
+w051,paper,note5-4,8,0,8
+w051,paper,paired,9,6,3
+w051,paper,verse lines 1,4,2,2
+w051,paper,verse lines 3,5,2,3
+w052,native,OT title,22,20,2
+w052,native,NT title,22,20,2
+w052,native,verses,57,54,3
+w052,native,ability,146,27,119
+w052,native,NT and notes,50,50,0
+w052,native,note4-1,18,10,8
+w052,native,note4-2,11,4,7
+w052,native,note4-3,18,11,7
+w052,native,note4-4,12,0,12
+w052,native,note5-1,23,7,16
+w052,native,note5-2,11,6,5
+w052,native,note5-3,17,11,6
+w052,native,note5-4,10,0,10
+w052,native,paired,14,10,4
+w052,native,verse lines 1,8,4,4
+w052,native,verse lines 3,7,4,3
+w052,paper,OT title,15,13,2
+w052,paper,NT title,14,14,0
+w052,paper,verses,38,36,2
+w052,paper,ability,98,18,80
+w052,paper,NT and notes,34,34,0
+w052,paper,note4-1,12,6,6
+w052,paper,note4-2,7,3,4
+w052,paper,note4-3,13,7,6
+w052,paper,note4-4,8,0,8
+w052,paper,note5-1,16,5,11
+w052,paper,note5-2,8,4,4
+w052,paper,note5-3,12,7,5
+w052,paper,note5-4,7,0,7
+w052,paper,paired,9,6,3
+w052,paper,verse lines 1,6,2,4
+w052,paper,verse lines 3,4,2,2
+w053,native,OT title,21,19,2
+w053,native,NT title,22,20,2
+w053,native,verses,54,53,1
+w053,native,ability,144,35,109
+w053,native,NT and notes,48,48,0
+w053,native,note4-1,17,4,13
+w053,native,note4-2,12,5,7
+w053,native,note4-3,21,14,7
+w053,native,note4-4,12,0,12
+w053,native,note5-1,24,7,17
+w053,native,note5-2,14,7,7
+w053,native,note5-3,21,14,7
+w053,native,note5-4,11,0,11
+w053,native,paired,13,10,3
+w053,native,verse lines 1,6,4,2
+w053,native,verse lines 3,6,4,2
+w053,paper,OT title,14,13,1
+w053,paper,NT title,14,13,1
+w053,paper,verses,36,36,0
+w053,paper,ability,96,23,73
+w053,paper,NT and notes,33,32,1
+w053,paper,note4-1,11,3,8
+w053,paper,note4-2,8,3,5
+w053,paper,note4-3,15,10,5
+w053,paper,note4-4,8,0,8
+w053,paper,note5-1,16,5,11
+w053,paper,note5-2,9,5,4
+w053,paper,note5-3,15,10,5
+w053,paper,note5-4,7,0,7
+w053,paper,paired,8,6,2
+w053,paper,verse lines 1,4,2,2
+w053,paper,verse lines 3,4,2,2
+w054,native,OT title,20,18,2
+w054,native,NT title,20,18,2
+w054,native,verses,58,55,3
+w054,native,ability,102,20,82
+w054,native,NT and notes,51,51,0
+w054,native,note4-1,17,6,11
+w054,native,note4-2,13,6,7
+w054,native,note4-3,25,18,7
+w054,native,note4-4,12,0,12
+w054,native,note5-1,25,15,10
+w054,native,note5-2,13,6,7
+w054,native,note5-3,25,18,7
+w054,native,paired,14,10,4
+w054,native,verse lines 1,6,4,2
+w054,native,verse lines 3,7,4,3
+w054,paper,OT title,13,12,1
+w054,paper,NT title,13,12,1
+w054,paper,verses,39,37,2
+w054,paper,ability,69,13,56
+w054,paper,NT and notes,35,34,1
+w054,paper,note4-1,11,4,7
+w054,paper,note4-2,9,4,5
+w054,paper,note4-3,17,12,5
+w054,paper,note4-4,8,0,8
+w054,paper,note5-1,17,10,7
+w054,paper,note5-2,9,4,5
+w054,paper,note5-3,17,12,5
+w054,paper,paired,9,6,3
+w054,paper,verse lines 1,4,2,2
+w054,paper,verse lines 3,5,2,3
+w055,native,OT title,17,15,2
+w055,native,NT title,18,16,2
+w055,native,verses,64,54,10
+w055,native,ability,117,28,89
+w055,native,NT and notes,51,51,0
+w055,native,note4-1,19,7,12
+w055,native,note4-2,10,2,8
+w055,native,note4-3,21,14,7
+w055,native,note4-4,12,0,12
+w055,native,note5-1,24,10,14
+w055,native,note5-2,14,7,7
+w055,native,note5-3,14,7,7
+w055,native,note5-4,11,0,11
+w055,native,paired,13,10,3
+w055,native,verse lines 1,13,4,9
+w055,paper,OT title,12,10,2
+w055,paper,NT title,12,11,1
+w055,paper,verses,44,36,8
+w055,paper,ability,79,19,60
+w055,paper,NT and notes,35,34,1
+w055,paper,note4-1,13,4,9
+w055,paper,note4-2,6,1,5
+w055,paper,note4-3,14,9,5
+w055,paper,note4-4,8,0,8
+w055,paper,note5-1,16,7,9
+w055,paper,note5-2,9,5,4
+w055,paper,note5-3,9,5,4
+w055,paper,note5-4,7,0,7
+w055,paper,paired,8,6,2
+w055,paper,verse lines 1,9,2,7
+w056,native,OT title,16,14,2
+w056,native,NT title,16,13,3
+w056,native,verses,38,30,8
+w056,native,ability,78,19,59
+w056,native,NT and notes,28,27,1
+w056,native,note4-1,18,4,14
+w056,native,note4-2,11,4,7
+w056,native,note4-3,25,18,7
+w056,native,note4-4,12,0,12
+w056,native,note5-1,24,11,13
+w056,native,note5-2,15,9,6
+w056,native,note5-3,24,18,6
+w056,native,note5-4,11,0,11
+w056,native,paired,14,10,4
+w056,native,verse lines 1,10,4,6
+w056,native,verse lines 3,9,4,5
+w056,paper,OT title,11,10,1
+w056,paper,NT title,11,9,2
+w056,paper,verses,26,20,6
+w056,paper,ability,52,12,40
+w056,paper,NT and notes,19,19,0
+w056,paper,note4-1,12,2,10
+w056,paper,note4-2,7,3,4
+w056,paper,note4-3,17,12,5
+w056,paper,note4-4,8,0,8
+w056,paper,note5-1,16,7,9
+w056,paper,note5-2,10,6,4
+w056,paper,note5-3,17,12,5
+w056,paper,note5-4,7,0,7
+w056,paper,paired,9,6,3
+w056,paper,verse lines 1,7,2,5
+w056,paper,verse lines 3,6,2,4
+w057,native,OT title,15,14,1
+w057,native,NT title,17,15,2
+w057,native,verses,28,26,2
+w057,native,ability,46,26,20
+w057,native,NT and notes,22,19,3
+w057,native,note4-1,17,6,11
+w057,native,note4-2,9,1,8
+w057,native,note4-3,16,10,6
+w057,native,note4-4,11,0,11
+w057,native,note5-1,24,11,13
+w057,native,note5-2,12,6,6
+w057,native,note5-3,16,10,6
+w057,native,note5-4,11,0,11
+w057,native,paired,14,10,4
+w057,native,verse lines 1,4,4,0
+w057,native,verse lines 3,4,4,0
+w057,paper,OT title,10,9,1
+w057,paper,NT title,12,10,2
+w057,paper,verses,18,17,1
+w057,paper,ability,31,17,14
+w057,paper,NT and notes,15,13,2
+w057,paper,note4-1,11,4,7
+w057,paper,note4-2,6,1,5
+w057,paper,note4-3,10,7,3
+w057,paper,note4-4,7,0,7
+w057,paper,note5-1,16,7,9
+w057,paper,note5-2,8,4,4
+w057,paper,note5-3,11,7,4
+w057,paper,note5-4,7,0,7
+w057,paper,paired,9,6,3
+w057,paper,verse lines 1,3,2,1
+w057,paper,verse lines 3,2,2,0
+w058,native,OT title,20,18,2
+w058,native,NT title,18,16,2
+w058,native,verses,65,54,11
+w058,native,ability,76,28,48
+w058,native,NT and notes,50,50,0
+w058,native,note4-1,20,13,7
+w058,native,note4-2,16,9,7
+w058,native,note4-3,24,17,7
+w058,native,note4-4,12,0,12
+w058,native,note5-1,24,11,13
+w058,native,note5-2,11,5,6
+w058,native,note5-3,22,17,5
+w058,native,note5-4,11,0,11
+w058,native,paired,15,10,5
+w058,native,verse lines 3,15,4,11
+w058,paper,OT title,13,12,1
+w058,paper,NT title,12,10,2
+w058,paper,verses,44,36,8
+w058,paper,ability,52,19,33
+w058,paper,NT and notes,34,34,0
+w058,paper,note4-1,13,8,5
+w058,paper,note4-2,11,6,5
+w058,paper,note4-3,16,11,5
+w058,paper,note4-4,8,0,8
+w058,paper,note5-1,16,8,8
+w058,paper,note5-2,7,4,3
+w058,paper,note5-3,15,11,4
+w058,paper,note5-4,8,0,8
+w058,paper,paired,10,6,4
+w058,paper,verse lines 3,10,2,8
+w059,native,OT title,17,15,2
+w059,native,NT title,19,17,2
+w059,native,verses,55,55,0
+w059,native,ability,109,27,82
+w059,native,NT and notes,50,50,0
+w059,native,note4-1,19,12,7
+w059,native,note4-2,18,11,7
+w059,native,note4-3,19,12,7
+w059,native,note4-4,12,0,12
+w059,native,note5-1,24,5,19
+w059,native,note5-2,9,4,5
+w059,native,note5-3,12,7,5
+w059,native,note5-4,11,0,11
+w059,native,paired,14,10,4
+w059,native,verse lines 1,4,4,0
+w059,native,verse lines 3,4,4,0
+w059,paper,OT title,12,10,2
+w059,paper,NT title,13,12,1
+w059,paper,verses,37,37,0
+w059,paper,ability,74,18,56
+w059,paper,NT and notes,34,34,0
+w059,paper,note4-1,13,8,5
+w059,paper,note4-2,12,7,5
+w059,paper,note4-3,13,8,5
+w059,paper,note4-4,8,0,8
+w059,paper,note5-1,16,3,13
+w059,paper,note5-2,6,3,3
+w059,paper,note5-3,8,5,3
+w059,paper,note5-4,8,0,8
+w059,paper,paired,9,6,3
+w059,paper,verse lines 1,2,2,0
+w059,paper,verse lines 3,3,2,1
+w060,native,OT title,19,17,2
+w060,native,NT title,16,11,5
+w060,native,verses,62,54,8
+w060,native,ability,144,38,106
+w060,native,NT and notes,23,23,0
+w060,native,note4-1,20,13,7
+w060,native,note4-2,16,8,8
+w060,native,note4-3,26,19,7
+w060,native,note4-4,12,0,12
+w060,native,note5-1,25,12,13
+w060,native,note5-2,19,11,8
+w060,native,note5-3,20,13,7
+w060,native,note5-4,12,0,12
+w060,native,paired,14,10,4
+w060,native,verse lines 1,13,4,9
+w060,native,verse lines 3,13,4,9
+w060,paper,OT title,12,11,1
+w060,paper,NT title,10,7,3
+w060,paper,verses,42,36,6
+w060,paper,ability,97,25,72
+w060,paper,NT and notes,16,16,0
+w060,paper,note4-1,13,8,5
+w060,paper,note4-2,11,6,5
+w060,paper,note4-3,18,12,6
+w060,paper,note4-4,8,0,8
+w060,paper,note5-1,17,8,9
+w060,paper,note5-2,13,8,5
+w060,paper,note5-3,14,8,6
+w060,paper,note5-4,8,0,8
+w060,paper,paired,9,6,3
+w060,paper,verse lines 1,9,2,7
+w060,paper,verse lines 3,9,2,7
+w061,native,OT title,16,9,7
+w061,native,NT title,19,17,2
+w061,native,verses,52,33,19
+w061,native,ability,118,28,90
+w061,native,NT and notes,50,50,0
+w061,native,note4-1,17,7,10
+w061,native,note4-2,9,3,6
+w061,native,note4-3,19,12,7
+w061,native,note4-4,11,0,11
+w061,native,note5-1,24,12,12
+w061,native,note5-2,13,7,6
+w061,native,note5-3,13,6,7
+w061,native,note5-4,11,0,11
+w061,native,paired,14,10,4
+w061,native,verse lines 1,24,4,20
+w061,paper,OT title,10,6,4
+w061,paper,NT title,13,12,1
+w061,paper,verses,35,22,13
+w061,paper,ability,79,19,60
+w061,paper,NT and notes,34,34,0
+w061,paper,note4-1,11,4,7
+w061,paper,note4-2,6,2,4
+w061,paper,note4-3,13,8,5
+w061,paper,note4-4,7,0,7
+w061,paper,note5-1,16,8,8
+w061,paper,note5-2,9,5,4
+w061,paper,note5-3,9,4,5
+w061,paper,note5-4,7,0,7
+w061,paper,paired,9,6,3
+w061,paper,verse lines 1,16,2,14
+w062,native,OT title,17,15,2
+w062,native,NT title,18,16,2
+w062,native,verses,56,55,1
+w062,native,ability,115,26,89
+w062,native,NT and notes,51,51,0
+w062,native,note4-1,19,6,13
+w062,native,note4-2,10,1,9
+w062,native,note4-3,20,13,7
+w062,native,note4-4,12,0,12
+w062,native,note5-1,24,7,17
+w062,native,note5-2,19,12,7
+w062,native,note5-3,14,7,7
+w062,native,note5-4,11,0,11
+w062,native,paired,14,10,4
+w062,native,verse lines 1,6,4,2
+w062,native,verse lines 3,6,4,2
+w062,paper,OT title,11,10,1
+w062,paper,NT title,13,11,2
+w062,paper,verses,38,37,1
+w062,paper,ability,78,17,61
+w062,paper,NT and notes,35,34,1
+w062,paper,note4-1,13,4,9
+w062,paper,note4-2,7,0,7
+w062,paper,note4-3,14,8,6
+w062,paper,note4-4,8,0,8
+w062,paper,note5-1,16,5,11
+w062,paper,note5-2,13,8,5
+w062,paper,note5-3,10,4,6
+w062,paper,note5-4,7,0,7
+w062,paper,paired,9,6,3
+w062,paper,verse lines 1,4,2,2
+w062,paper,verse lines 3,4,2,2
+w063,native,OT title,24,22,2
+w063,native,NT title,23,21,2
+w063,native,verses,55,52,3
+w063,native,ability,91,25,66
+w063,native,NT and notes,54,45,9
+w063,native,note4-1,19,12,7
+w063,native,note4-2,13,5,8
+w063,native,note4-3,18,11,7
+w063,native,note4-4,12,0,12
+w063,native,note5-1,25,11,14
+w063,native,note5-2,25,18,7
+w063,native,note5-3,18,11,7
+w063,native,note5-4,12,0,12
+w063,native,paired,13,10,3
+w063,native,verse lines 1,6,4,2
+w063,native,verse lines 3,6,4,2
+w063,paper,OT title,16,15,1
+w063,paper,NT title,16,14,2
+w063,paper,verses,37,35,2
+w063,paper,ability,61,17,44
+w063,paper,NT and notes,37,30,7
+w063,paper,note4-1,13,8,5
+w063,paper,note4-2,9,4,5
+w063,paper,note4-3,13,7,6
+w063,paper,note4-4,8,0,8
+w063,paper,note5-1,17,7,10
+w063,paper,note5-2,17,12,5
+w063,paper,note5-3,12,7,5
+w063,paper,note5-4,8,0,8
+w063,paper,paired,8,6,2
+w063,paper,verse lines 1,4,2,2
+w063,paper,verse lines 3,4,2,2
+w064,native,OT title,21,19,2
+w064,native,NT title,21,19,2
+w064,native,verses,55,53,2
+w064,native,ability,133,30,103
+w064,native,NT and notes,49,49,0
+w064,native,note4-1,18,1,17
+w064,native,note4-2,12,7,5
+w064,native,note4-3,20,15,5
+w064,native,note4-4,11,0,11
+w064,native,note5-1,25,14,11
+w064,native,note5-2,10,2,8
+w064,native,note5-3,16,9,7
+w064,native,note5-4,12,0,12
+w064,native,paired,13,10,3
+w064,native,verse lines 1,7,4,3
+w064,native,verse lines 3,7,4,3
+w064,paper,OT title,14,13,1
+w064,paper,NT title,14,13,1
+w064,paper,verses,37,35,2
+w064,paper,ability,90,20,70
+w064,paper,NT and notes,33,33,0
+w064,paper,note4-1,12,0,12
+w064,paper,note4-2,8,5,3
+w064,paper,note4-3,14,10,4
+w064,paper,note4-4,7,0,7
+w064,paper,note5-1,17,9,8
+w064,paper,note5-2,7,2,5
+w064,paper,note5-3,11,6,5
+w064,paper,note5-4,8,0,8
+w064,paper,paired,8,6,2
+w064,paper,verse lines 1,5,2,3
+w064,paper,verse lines 3,5,2,3
+w065,native,OT title,16,9,7
+w065,native,NT title,23,18,5
+w065,native,verses,43,25,18
+w065,native,ability,71,23,48
+w065,native,NT and notes,59,56,3
+w065,native,note4-1,17,4,13
+w065,native,note4-2,12,5,7
+w065,native,note4-3,13,6,7
+w065,native,note4-4,11,0,11
+w065,native,note5-1,25,13,12
+w065,native,note5-2,26,19,7
+w065,native,note5-3,19,12,7
+w065,native,paired,14,10,4
+w065,native,verse lines 1,23,4,19
+w065,paper,OT title,11,6,5
+w065,paper,NT title,15,12,3
+w065,paper,verses,29,16,13
+w065,paper,ability,48,15,33
+w065,paper,NT and notes,40,38,2
+w065,paper,note4-1,11,2,9
+w065,paper,note4-2,8,3,5
+w065,paper,note4-3,8,4,4
+w065,paper,note4-4,7,0,7
+w065,paper,note5-1,17,9,8
+w065,paper,note5-2,17,13,4
+w065,paper,note5-3,13,8,5
+w065,paper,paired,9,6,3
+w065,paper,verse lines 1,16,2,14
+w066,native,OT title,17,15,2
+w066,native,NT title,17,15,2
+w066,native,verses,74,61,13
+w066,native,ability,124,30,94
+w066,native,NT and notes,57,57,0
+w066,native,note4-1,18,8,10
+w066,native,note4-2,10,3,7
+w066,native,note4-3,15,8,7
+w066,native,note4-4,12,0,12
+w066,native,note5-1,24,15,9
+w066,native,note5-2,13,6,7
+w066,native,note5-3,20,13,7
+w066,native,note5-4,11,0,11
+w066,native,paired,13,10,3
+w066,native,verse lines 3,16,4,12
+w066,paper,OT title,11,10,1
+w066,paper,NT title,12,10,2
+w066,paper,verses,50,41,9
+w066,paper,ability,84,20,64
+w066,paper,NT and notes,39,39,0
+w066,paper,note4-1,12,5,7
+w066,paper,note4-2,6,2,4
+w066,paper,note4-3,10,5,5
+w066,paper,note4-4,8,0,8
+w066,paper,note5-1,16,10,6
+w066,paper,note5-2,9,4,5
+w066,paper,note5-3,13,8,5
+w066,paper,note5-4,8,0,8
+w066,paper,paired,8,6,2
+w066,paper,verse lines 3,11,2,9
+w067,native,OT title,17,15,2
+w067,native,NT title,19,17,2
+w067,native,verses,73,62,11
+w067,native,ability,85,28,57
+w067,native,NT and notes,50,50,0
+w067,native,note4-1,18,5,13
+w067,native,note4-2,14,7,7
+w067,native,note4-3,22,15,7
+w067,native,note4-4,12,0,12
+w067,native,note5-1,24,11,13
+w067,native,note5-2,18,11,7
+w067,native,note5-3,16,9,7
+w067,native,note5-4,11,0,11
+w067,native,paired,13,10,3
+w067,native,verse lines 3,15,4,11
+w067,paper,OT title,12,10,2
+w067,paper,NT title,13,12,1
+w067,paper,verses,49,41,8
+w067,paper,ability,58,19,39
+w067,paper,NT and notes,34,34,0
+w067,paper,note4-1,12,3,9
+w067,paper,note4-2,9,5,4
+w067,paper,note4-3,15,10,5
+w067,paper,note4-4,8,0,8
+w067,paper,note5-1,16,7,9
+w067,paper,note5-2,12,7,5
+w067,paper,note5-3,11,6,5
+w067,paper,note5-4,8,0,8
+w067,paper,paired,8,6,2
+w067,paper,verse lines 3,10,2,8
+w068,native,OT title,16,9,7
+w068,native,NT title,19,17,2
+w068,native,verses,45,26,19
+w068,native,ability,126,33,93
+w068,native,NT and notes,50,50,0
+w068,native,note4-1,15,3,12
+w068,native,note4-2,10,6,4
+w068,native,note4-3,11,6,5
+w068,native,note4-4,9,0,9
+w068,native,note5-1,22,12,10
+w068,native,note5-2,13,9,4
+w068,native,note5-3,19,14,5
+w068,native,note5-4,9,0,9
+w068,native,paired,14,10,4
+w068,native,verse lines 1,23,4,19
+w068,paper,OT title,10,6,4
+w068,paper,NT title,13,11,2
+w068,paper,verses,30,17,13
+w068,paper,ability,85,22,63
+w068,paper,NT and notes,34,34,0
+w068,paper,note4-1,10,2,8
+w068,paper,note4-2,7,4,3
+w068,paper,note4-3,7,4,3
+w068,paper,note4-4,6,0,6
+w068,paper,note5-1,15,8,7
+w068,paper,note5-2,9,6,3
+w068,paper,note5-3,13,10,3
+w068,paper,note5-4,6,0,6
+w068,paper,paired,9,6,3
+w068,paper,verse lines 1,15,2,13
+w069,native,OT title,18,16,2
+w069,native,NT title,16,11,5
+w069,native,verses,60,55,5
+w069,native,ability,73,32,41
+w069,native,NT and notes,52,23,29
+w069,native,note4-1,20,13,7
+w069,native,note4-2,12,5,7
+w069,native,note4-3,15,8,7
+w069,native,note4-4,12,0,12
+w069,native,note5-1,25,10,15
+w069,native,note5-2,13,6,7
+w069,native,note5-3,21,14,7
+w069,native,note5-4,12,0,12
+w069,native,paired,13,10,3
+w069,native,verse lines 1,8,4,4
+w069,native,verse lines 3,12,7,5
+w069,paper,OT title,12,11,1
+w069,paper,NT title,11,8,3
+w069,paper,verses,41,37,4
+w069,paper,ability,49,21,28
+w069,paper,NT and notes,35,16,19
+w069,paper,note4-1,13,8,5
+w069,paper,note4-2,8,3,5
+w069,paper,note4-3,11,5,6
+w069,paper,note4-4,8,0,8
+w069,paper,note5-1,17,7,10
+w069,paper,note5-2,9,4,5
+w069,paper,note5-3,14,9,5
+w069,paper,note5-4,8,0,8
+w069,paper,paired,8,6,2
+w069,paper,verse lines 1,5,2,3
+w069,paper,verse lines 3,8,5,3
+w070,native,OT title,16,10,6
+w070,native,NT title,19,17,2
+w070,native,verses,34,25,9
+w070,native,ability,72,27,45
+w070,native,NT and notes,58,58,0
+w070,native,note4-1,18,3,15
+w070,native,note4-2,9,3,6
+w070,native,note4-3,23,16,7
+w070,native,note4-4,11,0,11
+w070,native,note5-1,25,16,9
+w070,native,note5-2,26,19,7
+w070,native,note5-3,24,16,8
+w070,native,paired,12,10,2
+w070,native,verse lines 1,13,4,9
+w070,native,verse lines 3,13,4,9
+w070,paper,OT title,10,7,3
+w070,paper,NT title,12,12,0
+w070,paper,verses,23,16,7
+w070,paper,ability,48,18,30
+w070,paper,NT and notes,39,39,0
+w070,paper,note4-1,12,2,10
+w070,paper,note4-2,6,2,4
+w070,paper,note4-3,15,11,4
+w070,paper,note4-4,7,0,7
+w070,paper,note5-1,17,11,6
+w070,paper,note5-2,18,13,5
+w070,paper,note5-3,16,11,5
+w070,paper,paired,8,6,2
+w070,paper,verse lines 1,9,2,7
+w070,paper,verse lines 3,9,2,7
+w071,native,OT title,18,16,2
+w071,native,NT title,18,16,2
+w071,native,verses,66,55,11
+w071,native,ability,74,27,47
+w071,native,NT and notes,50,50,0
+w071,native,note4-1,18,11,7
+w071,native,note4-2,10,2,8
+w071,native,note4-3,22,15,7
+w071,native,note4-4,12,0,12
+w071,native,note5-1,22,7,15
+w071,native,note5-2,19,14,5
+w071,native,note5-3,14,9,5
+w071,native,note5-4,9,0,9
+w071,native,paired,12,10,2
+w071,native,verse lines 3,15,4,11
+w071,paper,OT title,12,11,1
+w071,paper,NT title,12,11,1
+w071,paper,verses,44,37,7
+w071,paper,ability,50,18,32
+w071,paper,NT and notes,34,34,0
+w071,paper,note4-1,12,7,5
+w071,paper,note4-2,7,1,6
+w071,paper,note4-3,15,10,5
+w071,paper,note4-4,8,0,8
+w071,paper,note5-1,15,5,10
+w071,paper,note5-2,12,10,2
+w071,paper,note5-3,10,6,4
+w071,paper,note5-4,6,0,6
+w071,paper,paired,8,6,2
+w071,paper,verse lines 3,10,2,8
+w072,native,OT title,14,11,3
+w072,native,NT title,21,19,2
+w072,native,verses,30,27,3
+w072,native,ability,84,26,58
+w072,native,NT and notes,48,48,0
+w072,native,note4-1,17,8,9
+w072,native,note4-2,11,4,7
+w072,native,note4-3,17,10,7
+w072,native,note4-4,11,0,11
+w072,native,note5-1,24,8,16
+w072,native,note5-2,12,7,5
+w072,native,note5-3,16,11,5
+w072,native,note5-4,11,0,11
+w072,native,paired,13,10,3
+w072,native,verse lines 1,5,4,1
+w072,native,verse lines 3,6,4,2
+w072,paper,OT title,10,7,3
+w072,paper,NT title,14,13,1
+w072,paper,verses,20,18,2
+w072,paper,ability,56,17,39
+w072,paper,NT and notes,33,33,0
+w072,paper,note4-1,11,5,6
+w072,paper,note4-2,8,3,5
+w072,paper,note4-3,11,6,5
+w072,paper,note4-4,8,0,8
+w072,paper,note5-1,16,5,11
+w072,paper,note5-2,8,5,3
+w072,paper,note5-3,11,7,4
+w072,paper,note5-4,8,0,8
+w072,paper,paired,8,6,2
+w072,paper,verse lines 1,4,2,2
+w072,paper,verse lines 3,4,2,2
+w073,native,OT title,19,17,2
+w073,native,NT title,14,11,3
+w073,native,verses,59,55,4
+w073,native,ability,74,29,45
+w073,native,NT and notes,56,23,33
+w073,native,note4-1,16,4,12
+w073,native,note4-2,8,1,7
+w073,native,note4-3,13,9,4
+w073,native,note4-4,10,0,10
+w073,native,note5-1,23,8,15
+w073,native,note5-2,17,12,5
+w073,native,note5-3,15,9,6
+w073,native,note5-4,10,0,10
+w073,native,paired,14,10,4
+w073,native,verse lines 1,7,4,3
+w073,native,verse lines 3,8,4,4
+w073,paper,OT title,12,11,1
+w073,paper,NT title,9,7,2
+w073,paper,verses,40,37,3
+w073,paper,ability,49,19,30
+w073,paper,NT and notes,38,16,22
+w073,paper,note4-1,11,2,9
+w073,paper,note4-2,5,1,4
+w073,paper,note4-3,9,6,3
+w073,paper,note4-4,6,0,6
+w073,paper,note5-1,16,5,11
+w073,paper,note5-2,11,8,3
+w073,paper,note5-3,10,6,4
+w073,paper,note5-4,6,0,6
+w073,paper,paired,9,6,3
+w073,paper,verse lines 1,5,2,3
+w073,paper,verse lines 3,5,2,3
+w074,native,OT title,18,16,2
+w074,native,NT title,19,17,2
+w074,native,verses,68,55,13
+w074,native,ability,128,34,94
+w074,native,NT and notes,56,56,0
+w074,native,note4-1,18,10,8
+w074,native,note4-2,11,3,8
+w074,native,note4-3,21,14,7
+w074,native,note4-4,12,0,12
+w074,native,note5-1,25,11,14
+w074,native,note5-2,14,6,8
+w074,native,note5-3,21,14,7
+w074,native,paired,14,10,4
+w074,native,verse lines 1,17,4,13
+w074,paper,OT title,12,11,1
+w074,paper,NT title,13,12,1
+w074,paper,verses,46,37,9
+w074,paper,ability,87,23,64
+w074,paper,NT and notes,38,38,0
+w074,paper,note4-1,12,6,6
+w074,paper,note4-2,8,3,5
+w074,paper,note4-3,14,9,5
+w074,paper,note4-4,8,0,8
+w074,paper,note5-1,17,7,10
+w074,paper,note5-2,10,5,5
+w074,paper,note5-3,14,9,5
+w074,paper,paired,9,6,3
+w074,paper,verse lines 1,12,2,10
+w075,native,OT title,13,10,3
+w075,native,NT title,14,11,3
+w075,native,verses,34,32,2
+w075,native,ability,118,27,91
+w075,native,NT and notes,22,21,1
+w075,native,note4-1,19,8,11
+w075,native,note4-2,12,5,7
+w075,native,note4-3,19,11,8
+w075,native,note4-4,12,0,12
+w075,native,note5-1,25,13,12
+w075,native,note5-2,18,11,7
+w075,native,note5-3,25,18,7
+w075,native,note5-4,12,0,12
+w075,native,paired,13,10,3
+w075,native,verse lines 1,8,7,1
+w075,native,verse lines 3,5,4,1
+w075,paper,OT title,9,7,2
+w075,paper,NT title,10,8,2
+w075,paper,verses,23,21,2
+w075,paper,ability,80,18,62
+w075,paper,NT and notes,15,14,1
+w075,paper,note4-1,13,5,8
+w075,paper,note4-2,8,3,5
+w075,paper,note4-3,13,8,5
+w075,paper,note4-4,8,0,8
+w075,paper,note5-1,17,9,8
+w075,paper,note5-2,12,7,5
+w075,paper,note5-3,17,12,5
+w075,paper,note5-4,8,0,8
+w075,paper,paired,8,6,2
+w075,paper,verse lines 1,6,5,1
+w075,paper,verse lines 3,3,2,1
+w076,native,OT title,24,22,2
+w076,native,NT title,24,22,2
+w076,native,verses,61,51,10
+w076,native,ability,173,21,152
+w076,native,NT and notes,48,48,0
+w076,native,note4-1,23,17,6
+w076,native,note4-2,15,8,7
+w076,native,note4-3,22,14,8
+w076,native,note4-4,11,0,11
+w076,native,note5-1,20,10,10
+w076,native,note5-2,12,9,3
+w076,native,note5-3,18,15,3
+w076,native,note5-4,7,0,7
+w076,native,paired,13,10,3
+w076,native,verse lines 1,13,4,9
+w076,paper,OT title,16,14,2
+w076,paper,NT title,16,15,1
+w076,paper,verses,42,34,8
+w076,paper,ability,116,14,102
+w076,paper,NT and notes,33,33,0
+w076,paper,note4-1,16,11,5
+w076,paper,note4-2,10,5,5
+w076,paper,note4-3,15,10,5
+w076,paper,note4-4,7,0,7
+w076,paper,note5-1,14,7,7
+w076,paper,note5-2,8,6,2
+w076,paper,note5-3,12,10,2
+w076,paper,note5-4,5,0,5
+w076,paper,paired,9,6,3
+w076,paper,verse lines 1,9,2,7
+w077,native,OT title,16,16,0
+w077,native,NT title,14,12,2
+w077,native,verses,56,55,1
+w077,native,ability,104,27,77
+w077,native,NT and notes,22,22,0
+w077,native,note4-1,22,15,7
+w077,native,note4-2,14,7,7
+w077,native,note4-3,22,15,7
+w077,native,note4-4,12,0,12
+w077,native,note5-1,25,8,17
+w077,native,note5-2,13,5,8
+w077,native,note5-3,15,8,7
+w077,native,note5-4,12,0,12
+w077,native,paired,14,10,4
+w077,native,verse lines 1,5,4,1
+w077,native,verse lines 3,4,4,0
+w077,paper,OT title,11,11,0
+w077,paper,NT title,9,8,1
+w077,paper,verses,38,37,1
+w077,paper,ability,70,18,52
+w077,paper,NT and notes,15,15,0
+w077,paper,note4-1,15,10,5
+w077,paper,note4-2,10,5,5
+w077,paper,note4-3,15,10,5
+w077,paper,note4-4,8,0,8
+w077,paper,note5-1,17,6,11
+w077,paper,note5-2,8,4,4
+w077,paper,note5-3,11,5,6
+w077,paper,note5-4,8,0,8
+w077,paper,paired,9,6,3
+w077,paper,verse lines 1,3,2,1
+w077,paper,verse lines 3,3,2,1
+w078,native,OT title,20,18,2
+w078,native,NT title,20,18,2
+w078,native,verses,64,52,12
+w078,native,ability,54,28,26
+w078,native,NT and notes,49,49,0
+w078,native,note4-1,18,4,14
+w078,native,note4-2,10,3,7
+w078,native,note4-3,14,7,7
+w078,native,note4-4,12,0,12
+w078,native,note5-1,25,8,17
+w078,native,note5-2,21,14,7
+w078,native,note5-3,20,13,7
+w078,native,note5-4,12,0,12
+w078,native,paired,13,10,3
+w078,native,verse lines 3,15,4,11
+w078,paper,OT title,13,12,1
+w078,paper,NT title,13,12,1
+w078,paper,verses,43,35,8
+w078,paper,ability,37,18,19
+w078,paper,NT and notes,33,33,0
+w078,paper,note4-1,12,2,10
+w078,paper,note4-2,7,2,5
+w078,paper,note4-3,10,5,5
+w078,paper,note4-4,8,0,8
+w078,paper,note5-1,17,5,12
+w078,paper,note5-2,14,10,4
+w078,paper,note5-3,14,9,5
+w078,paper,note5-4,8,0,8
+w078,paper,paired,8,6,2
+w078,paper,verse lines 3,10,2,8
+w079,native,OT title,18,16,2
+w079,native,NT title,18,16,2
+w079,native,verses,54,53,1
+w079,native,ability,123,29,94
+w079,native,NT and notes,51,51,0
+w079,native,note4-1,21,14,7
+w079,native,note4-2,18,11,7
+w079,native,note4-3,16,9,7
+w079,native,note4-4,12,0,12
+w079,native,note5-1,24,11,13
+w079,native,note5-2,13,6,7
+w079,native,note5-3,17,10,7
+w079,native,note5-4,11,0,11
+w079,native,paired,13,10,3
+w079,native,verse lines 1,6,4,2
+w079,native,verse lines 3,6,4,2
+w079,paper,OT title,12,11,1
+w079,paper,NT title,12,11,1
+w079,paper,verses,37,35,2
+w079,paper,ability,83,19,64
+w079,paper,NT and notes,35,35,0
+w079,paper,note4-1,14,9,5
+w079,paper,note4-2,12,8,4
+w079,paper,note4-3,11,6,5
+w079,paper,note4-4,8,0,8
+w079,paper,note5-1,16,7,9
+w079,paper,note5-2,9,4,5
+w079,paper,note5-3,12,7,5
+w079,paper,note5-4,8,0,8
+w079,paper,paired,8,6,2
+w079,paper,verse lines 1,4,2,2
+w079,paper,verse lines 3,4,2,2
+w080,native,OT title,18,16,2
+w080,native,NT title,14,11,3
+w080,native,verses,57,55,2
+w080,native,ability,117,31,86
+w080,native,NT and notes,24,24,0
+w080,native,note4-1,19,9,10
+w080,native,note4-2,13,6,7
+w080,native,note4-3,18,10,8
+w080,native,note4-4,12,0,12
+w080,native,note5-1,25,9,16
+w080,native,note5-2,14,7,7
+w080,native,note5-3,16,10,6
+w080,native,note5-4,12,0,12
+w080,native,paired,13,10,3
+w080,native,verse lines 1,5,4,1
+w080,native,verse lines 3,5,4,1
+w080,paper,OT title,12,11,1
+w080,paper,NT title,10,8,2
+w080,paper,verses,38,37,1
+w080,paper,ability,79,21,58
+w080,paper,NT and notes,16,16,0
+w080,paper,note4-1,13,6,7
+w080,paper,note4-2,8,4,4
+w080,paper,note4-3,12,7,5
+w080,paper,note4-4,8,0,8
+w080,paper,note5-1,17,6,11
+w080,paper,note5-2,9,5,4
+w080,paper,note5-3,11,7,4
+w080,paper,note5-4,8,0,8
+w080,paper,paired,8,6,2
+w080,paper,verse lines 1,3,2,1
+w080,paper,verse lines 3,4,2,2
+w081,native,OT title,16,11,5
+w081,native,NT title,19,17,2
+w081,native,verses,35,25,10
+w081,native,ability,48,26,22
+w081,native,NT and notes,57,57,0
+w081,native,note4-1,14,4,10
+w081,native,note4-2,7,4,3
+w081,native,note4-3,14,11,3
+w081,native,note4-4,8,0,8
+w081,native,note4-5,8,5,3
+w081,native,note5-1,25,11,14
+w081,native,note5-2,12,5,7
+w081,native,note5-3,22,15,7
+w081,native,paired,13,10,3
+w081,native,verse lines 1,15,4,11
+w081,native,verse lines 3,15,4,11
+w081,paper,OT title,10,7,3
+w081,paper,NT title,13,12,1
+w081,paper,verses,24,16,8
+w081,paper,ability,33,17,16
+w081,paper,NT and notes,39,39,0
+w081,paper,note4-1,9,2,7
+w081,paper,note4-2,5,3,2
+w081,paper,note4-3,9,7,2
+w081,paper,note4-4,5,0,5
+w081,paper,note4-5,6,3,3
+w081,paper,note5-1,17,7,10
+w081,paper,note5-2,8,4,4
+w081,paper,note5-3,15,10,5
+w081,paper,paired,8,6,2
+w081,paper,verse lines 1,10,2,8
+w081,paper,verse lines 3,10,2,8
+w082,native,OT title,16,9,7
+w082,native,NT title,20,18,2
+w082,native,verses,45,24,21
+w082,native,ability,82,29,53
+w082,native,NT and notes,56,55,1
+w082,native,note4-1,22,15,7
+w082,native,note4-2,10,3,7
+w082,native,note4-3,21,14,7
+w082,native,note4-4,12,0,12
+w082,native,note5-1,25,14,11
+w082,native,note5-2,10,3,7
+w082,native,note5-3,22,15,7
+w082,native,paired,13,10,3
+w082,native,verse lines 1,29,8,21
+w082,paper,OT title,11,6,5
+w082,paper,NT title,13,12,1
+w082,paper,verses,30,16,14
+w082,paper,ability,55,19,36
+w082,paper,NT and notes,38,38,0
+w082,paper,note4-1,15,10,5
+w082,paper,note4-2,6,2,4
+w082,paper,note4-3,14,9,5
+w082,paper,note4-4,8,0,8
+w082,paper,note5-1,17,9,8
+w082,paper,note5-2,7,2,5
+w082,paper,note5-3,15,10,5
+w082,paper,paired,8,6,2
+w082,paper,verse lines 1,20,6,14
+w083,native,OT title,18,16,2
+w083,native,NT title,19,17,2
+w083,native,verses,58,55,3
+w083,native,ability,142,32,110
+w083,native,NT and notes,52,52,0
+w083,native,note4-1,25,18,7
+w083,native,note4-2,22,15,7
+w083,native,note4-3,21,15,6
+w083,native,note4-4,12,0,12
+w083,native,note5-1,22,14,8
+w083,native,note5-2,17,13,4
+w083,native,note5-3,13,8,5
+w083,native,note5-4,9,0,9
+w083,native,paired,13,10,3
+w083,native,verse lines 1,7,4,3
+w083,native,verse lines 3,7,4,3
+w083,paper,OT title,12,11,1
+w083,paper,NT title,12,12,0
+w083,paper,verses,39,37,2
+w083,paper,ability,96,21,75
+w083,paper,NT and notes,35,35,0
+w083,paper,note4-1,17,12,5
+w083,paper,note4-2,15,10,5
+w083,paper,note4-3,14,10,4
+w083,paper,note4-4,8,0,8
+w083,paper,note5-1,15,9,6
+w083,paper,note5-2,12,8,4
+w083,paper,note5-3,9,5,4
+w083,paper,note5-4,6,0,6
+w083,paper,paired,8,6,2
+w083,paper,verse lines 1,4,2,2
+w083,paper,verse lines 3,5,2,3
+w084,native,OT title,16,10,6
+w084,native,NT title,16,10,6
+w084,native,verses,31,25,6
+w084,native,ability,121,27,94
+w084,native,NT and notes,29,29,0
+w084,native,note4-1,23,16,7
+w084,native,note4-2,21,14,7
+w084,native,note4-3,19,12,7
+w084,native,note4-4,12,0,12
+w084,native,note5-1,23,12,11
+w084,native,note5-2,14,9,5
+w084,native,note5-3,18,12,6
+w084,native,note5-4,10,0,10
+w084,native,paired,14,10,4
+w084,native,verse lines 1,10,4,6
+w084,native,verse lines 3,10,4,6
+w084,paper,OT title,11,7,4
+w084,paper,NT title,11,7,4
+w084,paper,verses,21,16,5
+w084,paper,ability,81,18,63
+w084,paper,NT and notes,20,19,1
+w084,paper,note4-1,16,10,6
+w084,paper,note4-2,14,9,5
+w084,paper,note4-3,13,8,5
+w084,paper,note4-4,8,0,8
+w084,paper,note5-1,16,8,8
+w084,paper,note5-2,10,6,4
+w084,paper,note5-3,12,8,4
+w084,paper,note5-4,7,0,7
+w084,paper,paired,9,6,3
+w084,paper,verse lines 1,6,2,4
+w084,paper,verse lines 3,7,2,5
+w085,native,OT title,16,10,6
+w085,native,NT title,16,10,6
+w085,native,verses,40,32,8
+w085,native,ability,71,27,44
+w085,native,NT and notes,51,22,29
+w085,native,note4-1,22,15,7
+w085,native,note4-2,22,14,8
+w085,native,note4-3,19,12,7
+w085,native,note4-4,12,0,12
+w085,native,note5-1,23,10,13
+w085,native,note5-2,8,3,5
+w085,native,note5-3,16,12,4
+w085,native,note5-4,10,0,10
+w085,native,paired,13,10,3
+w085,native,verse lines 1,11,4,7
+w085,native,verse lines 3,11,4,7
+w085,paper,OT title,11,7,4
+w085,paper,NT title,11,7,4
+w085,paper,verses,27,21,6
+w085,paper,ability,48,18,30
+w085,paper,NT and notes,35,15,20
+w085,paper,note4-1,15,10,5
+w085,paper,note4-2,15,10,5
+w085,paper,note4-3,13,8,5
+w085,paper,note4-4,8,0,8
+w085,paper,note5-1,16,7,9
+w085,paper,note5-2,6,2,4
+w085,paper,note5-3,11,8,3
+w085,paper,note5-4,7,0,7
+w085,paper,paired,8,6,2
+w085,paper,verse lines 1,7,2,5
+w085,paper,verse lines 3,7,2,5
+w086,native,OT title,20,18,2
+w086,native,NT title,21,19,2
+w086,native,verses,58,55,3
+w086,native,ability,143,35,108
+w086,native,NT and notes,51,51,0
+w086,native,note4-1,18,9,9
+w086,native,note4-2,10,2,8
+w086,native,note4-3,21,14,7
+w086,native,note4-4,12,0,12
+w086,native,note5-1,25,13,12
+w086,native,note5-2,10,3,7
+w086,native,note5-3,20,14,6
+w086,native,note5-4,12,0,12
+w086,native,paired,13,10,3
+w086,native,verse lines 1,7,4,3
+w086,native,verse lines 3,7,4,3
+w086,paper,OT title,14,12,2
+w086,paper,NT title,14,13,1
+w086,paper,verses,39,37,2
+w086,paper,ability,96,23,73
+w086,paper,NT and notes,35,35,0
+w086,paper,note4-1,12,6,6
+w086,paper,note4-2,7,1,6
+w086,paper,note4-3,14,9,5
+w086,paper,note4-4,8,0,8
+w086,paper,note5-1,17,9,8
+w086,paper,note5-2,7,2,5
+w086,paper,note5-3,14,9,5
+w086,paper,note5-4,8,0,8
+w086,paper,paired,8,6,2
+w086,paper,verse lines 1,5,2,3
+w086,paper,verse lines 3,5,2,3
+w087,native,OT title,13,10,3
+w087,native,NT title,14,11,3
+w087,native,verses,27,26,1
+w087,native,ability,102,20,82
+w087,native,NT and notes,23,23,0
+w087,native,note4-1,20,13,7
+w087,native,note4-2,12,4,8
+w087,native,note4-3,13,6,7
+w087,native,note4-4,12,0,12
+w087,native,note5-1,25,10,15
+w087,native,note5-2,14,7,7
+w087,native,note5-3,13,6,7
+w087,native,note5-4,12,0,12
+w087,native,paired,13,10,3
+w087,native,verse lines 1,5,4,1
+w087,native,verse lines 3,5,4,1
+w087,paper,OT title,9,7,2
+w087,paper,NT title,9,8,1
+w087,paper,verses,18,17,1
+w087,paper,ability,68,13,55
+w087,paper,NT and notes,16,16,0
+w087,paper,note4-1,13,8,5
+w087,paper,note4-2,9,3,6
+w087,paper,note4-3,9,4,5
+w087,paper,note4-4,8,0,8
+w087,paper,note5-1,17,7,10
+w087,paper,note5-2,9,5,4
+w087,paper,note5-3,9,4,5
+w087,paper,note5-4,8,0,8
+w087,paper,paired,8,6,2
+w087,paper,verse lines 1,3,2,1
+w087,paper,verse lines 3,4,2,2
+w088,native,OT title,19,17,2
+w088,native,NT title,15,12,3
+w088,native,verses,56,55,1
+w088,native,ability,54,21,33
+w088,native,NT and notes,25,25,0
+w088,native,note4-1,20,13,7
+w088,native,note4-2,11,4,7
+w088,native,note4-3,24,16,8
+w088,native,note4-4,12,0,12
+w088,native,note5-1,25,10,15
+w088,native,note5-2,16,9,7
+w088,native,note5-3,24,16,8
+w088,native,note5-4,12,0,12
+w088,native,paired,13,10,3
+w088,native,verse lines 1,5,4,1
+w088,native,verse lines 3,5,4,1
+w088,paper,OT title,13,11,2
+w088,paper,NT title,10,8,2
+w088,paper,verses,38,37,1
+w088,paper,ability,37,14,23
+w088,paper,NT and notes,17,17,0
+w088,paper,note4-1,14,8,6
+w088,paper,note4-2,7,3,4
+w088,paper,note4-3,16,11,5
+w088,paper,note4-4,8,0,8
+w088,paper,note5-1,17,7,10
+w088,paper,note5-2,11,6,5
+w088,paper,note5-3,16,11,5
+w088,paper,note5-4,8,0,8
+w088,paper,paired,8,6,2
+w088,paper,verse lines 1,3,2,1
+w088,paper,verse lines 3,3,2,1
+w089,native,OT title,11,9,2
+w089,native,NT title,14,11,3
+w089,native,verses,26,25,1
+w089,native,ability,62,27,35
+w089,native,NT and notes,57,21,36
+w089,native,note4-1,18,5,13
+w089,native,note4-2,16,9,7
+w089,native,note4-3,24,17,7
+w089,native,note4-4,12,0,12
+w089,native,note5-1,25,10,15
+w089,native,note5-2,16,8,8
+w089,native,note5-3,24,17,7
+w089,native,note5-4,12,0,12
+w089,native,paired,13,10,3
+w089,native,verse lines 1,5,4,1
+w089,native,verse lines 3,5,4,1
+w089,paper,OT title,7,6,1
+w089,paper,NT title,9,8,1
+w089,paper,verses,17,16,1
+w089,paper,ability,42,18,24
+w089,paper,NT and notes,39,15,24
+w089,paper,note4-1,12,3,9
+w089,paper,note4-2,11,6,5
+w089,paper,note4-3,16,11,5
+w089,paper,note4-4,8,0,8
+w089,paper,note5-1,17,7,10
+w089,paper,note5-2,11,6,5
+w089,paper,note5-3,16,11,5
+w089,paper,note5-4,8,0,8
+w089,paper,paired,8,6,2
+w089,paper,verse lines 1,3,2,1
+w089,paper,verse lines 3,3,2,1
+w090,native,OT title,19,17,2
+w090,native,NT title,17,15,2
+w090,native,verses,59,56,3
+w090,native,ability,126,21,105
+w090,native,NT and notes,53,53,0
+w090,native,note4-1,13,2,11
+w090,native,note4-2,5,2,3
+w090,native,note4-3,10,7,3
+w090,native,note4-4,7,0,7
+w090,native,note4-5,8,5,3
+w090,native,note5-1,20,12,8
+w090,native,note5-2,5,0,5
+w090,native,note5-3,7,1,6
+w090,native,note5-4,7,0,7
+w090,native,note5-5,7,4,3
+w090,native,paired,12,10,2
+w090,native,verse lines 1,6,4,2
+w090,native,verse lines 3,6,4,2
+w090,paper,OT title,13,11,2
+w090,paper,NT title,11,10,1
+w090,paper,verses,40,38,2
+w090,paper,ability,85,14,71
+w090,paper,NT and notes,36,36,0
+w090,paper,note4-1,9,1,8
+w090,paper,note4-2,3,2,1
+w090,paper,note4-3,6,5,1
+w090,paper,note4-4,4,0,4
+w090,paper,note4-5,5,4,1
+w090,paper,note5-1,14,8,6
+w090,paper,note5-2,3,0,3
+w090,paper,note5-3,4,1,3
+w090,paper,note5-4,4,0,4
+w090,paper,note5-5,4,3,1
+w090,paper,paired,8,6,2
+w090,paper,verse lines 1,4,2,2
+w090,paper,verse lines 3,4,2,2

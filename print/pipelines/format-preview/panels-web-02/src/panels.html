@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypertext · Box studies</title><link rel="icon" href="data:,"><link rel="stylesheet" href="lettering.css">
+<style>
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vw;margin:16px auto 24px}
+#grid b{font-size:18px}
+#mode,summary{color:var(--gold)}#mode{font-size:13px}
+#toggle{display:none}span{white-space:nowrap}input{max-width:100%;font:inherit;margin:10px 0}
+input::file-selector-button{color:#101a2b;background:#f4ddaf;border:0;border-radius:5px;padding:10px 14px;cursor:pointer}
+.detail #grid{grid-template-columns:1fr;max-width:810px}
+#grid figcaption{flex-wrap:wrap}
+@media(min-width:1190px){.detail #grid{grid-template-columns:repeat(2,1fr);max-width:1430px}}
+@media(max-width:1030px){#grid{grid-template-columns:1fr 1fr;gap:18px}}
+@media(max-width:740px){#toggle{display:flex;margin:10px auto}#grid{grid-template-columns:1fr;max-width:440px}header{gap:10px}#brand{font-size:14px}.name{justify-content:center}.group button{padding:3px}.detail #grid{gap:20px}.detail #toggle{display:none}}
+</style>
+<header><a id="brand" href="./">Hypertext</a><span>Box studies</span><a id="prints">Prints</a><a id="study">Lettering</a></header>
+<main><div class="tools">
+<div class="name"><label><small id="series">Reading study</small><select aria-label="Card" id="card"></select></label></div>
+<div class="group" id="gain"><button>+15%</button><button>+20%</button></div>
+<div class="group" id="view"><button>Full card</button><button>Play text</button><button>Learning</button></div></div>
+<div class="group" id="toggle"><button>Original</button><button>D</button><button>E</button><button>F</button></div>
+<div id="grid" aria-busy="true"></div>
+<aside><div><h1 id="what">Opening the comparison…</h1><p id="how"></p><p id="mode" role="status"></p></div></aside><button id="current" hidden>Current studies</button>
+<details id="open"><summary>Compare the exact print images</summary>
+<p>Choose the PDF from chat for the cards you want. Boxes includes Scatter, Mighty, Stone and Pentateuch. Fit includes Remember, Naked, Chorus and Creation. The older Panels study has tighter spacing.</p>
+<input id="file" type="file" accept=".pdf" aria-label="Open proof"><p id="message" role="status">The file stays on your device. Use the ruler in the PDF for print size.</p>
+</details>
+<footer>Design proofs · No layout selected</footer></main><script src="deck.js"></script><script src="panels.js"></script></html>

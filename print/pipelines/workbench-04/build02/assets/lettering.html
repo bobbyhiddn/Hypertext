@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101a2b">
+<title>Original lettering · Hypertext</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lettering.css">
+<script defer src="deck.js"></script>
+<script defer src="placement.js"></script>
+<script defer src="lettering.js"></script>
+</head>
+<body>
+<header><a href="./" id="brand">Hypertext</a><span>Original lettering</span><a href="prints.html#w003" id="prints">Print history ↗</a></header>
+<main>
+<div class="tools">
+ <div class="name">
+  <button id="prev" aria-label="Previous card">‹</button>
+  <label><small id="kind">Word</small><select id="card" aria-label="Choose a card"></select></label>
+  <button id="next" aria-label="Next card">›</button>
+ </div>
+ <div id="modes" class="group"><button id="whole" aria-pressed="true">Full card</button><button id="ink" aria-pressed="false">Play text</button></div>
+ <div id="examples" aria-label="Examples"><button data-example="w003">Mighty</button><button data-example="w004">Scatter</button><button data-example="l002">Pentateuch</button><button data-example="w002">Build</button></div>
+</div>
+<div class="group" id="sizes" aria-label="Compare at the same size"><button aria-pressed="true">Christmas</button><button aria-pressed="false">+15%</button><button aria-pressed="false">+20%</button></div>
+<div id="alert" role="alert"></div>
+<section id="triptych" aria-label="Same trim, three sizes" aria-busy="true">
+ <figure class="chosen"><figcaption><b>Christmas</b><span>Original</span></figcaption><canvas width="1500" height="2100"></canvas></figure>
+ <figure><figcaption><b>+15%</b><span></span></figcaption><canvas width="1500" height="2100"></canvas></figure>
+ <figure><figcaption><b>+20%</b><span></span></figcaption><canvas width="1500" height="2100"></canvas></figure>
+</section>
+<aside>
+ <div aria-live="polite"><h1 id="result">Reading the original print…</h1><p id="detail"></p></div>
+ <div><small id="measure"></small><div id="values"></div></div>
+</aside>
+<details><summary>How the measurements work</summary>
+ <p>All three cards use a 2½ × 3½ inch cut. We enlarged ink from each Christmas print in both directions. Only spacing and line breaks change. A strip that crosses the frame shows the exact requested scale where the layout failed. No smaller type is hidden in the hard cases.</p>
+ <p>Heights are estimates from the print raster. The study measures the usual lowercase height for abilities and capital heights for Lot rewards and captions. Even when the ink fits, an actual-size paper test is still needed. Use the four-page sheet supplied with this study at 100% and check the 2-inch line.</p>
+ <p id="tallies"></p><div id="more"></div>
+</details>
+<footer>Print study · 90 Words and 30 Lots · Christmas deck unchanged</footer>
+</main>
+</body>
+</html>

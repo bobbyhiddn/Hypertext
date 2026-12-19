@@ -1,0 +1,2855 @@
+{
+ "ability": [
+  [
+   {
+    "index": null,
+    "mask": "a4238cb5f90b2bc94861e83a40cde77f3772f0c89960d92c1f2b35257562cb84",
+    "original": [
+     453,
+     658,
+     584,
+     683
+    ],
+    "placed": [
+     200,
+     653,
+     357,
+     683
+    ],
+    "scale": 1.2,
+    "word": "ABILITY",
+    "xy": [
+     199.9,
+     653.0
+    ]
+   }
+  ],
+  [
+   {
+    "index": 0,
+    "mask": "b1c2bf526315c12963951fcb8183abd5a9ce8ef5b446870e2f577863f86ad397",
+    "original": [
+     86,
+     687,
+     175,
+     711
+    ],
+    "placed": [
+     83,
+     717,
+     189,
+     745
+    ],
+    "scale": 1.2,
+    "word": "Choose",
+    "xy": [
+     82,
+     716.2
+    ]
+   },
+   {
+    "index": 1,
+    "mask": "a50df41c58198249ccad29de76339e5a246fb61b41d2f4536846a73418c5c903",
+    "original": [
+     182,
+     694,
+     213,
+     717
+    ],
+    "placed": [
+     198,
+     725,
+     235,
+     752
+    ],
+    "scale": 1.2,
+    "word": "up",
+    "xy": [
+     197.8,
+     724.6
+    ]
+   },
+   {
+    "index": 2,
+    "mask": "b92ec27f673a8f336426f4bd0938f3b0fa4d06dbce7201ae3724ec087f6637a0",
+    "original": [
+     220,
+     691,
+     245,
+     711
+    ],
+    "placed": [
+     244,
+     721,
+     274,
+     745
+    ],
+    "scale": 1.2,
+    "word": "to",
+    "xy": [
+     244.0,
+     721.0
+    ]
+   },
+   {
+    "index": 3,
+    "mask": "61a592b82a4a88f3c67ad2ecadfe60b36dbc3509e0b63d1f75f416146ebe9482",
+    "original": [
+     252,
+     687,
+     315,
+     711
+    ],
+    "placed": [
+     283,
+     717,
+     359,
+     745
+    ],
+    "scale": 1.2,
+    "word": "three",
+    "xy": [
+     283.0,
+     716.2
+    ]
+   },
+   {
+    "index": 4,
+    "mask": "154697c9639e750795e9c9cc6c2cf468df5c9f90fd6ad49f1b05f1dc87b09b51",
+    "original": [
+     323,
+     688,
+     387,
+     711
+    ],
+    "placed": [
+     368,
+     717,
+     444,
+     745
+    ],
+    "scale": 1.2,
+    "word": "cards",
+    "xy": [
+     367.6,
+     717.4
+    ]
+   }
+  ],
+  [
+   {
+    "index": 5,
+    "mask": "946764a96efb35e48f44bfc57a1de800f686e054b125570ccd5cb40ef0daecfb",
+    "original": [
+     395,
+     688,
+     418,
+     711
+    ],
+    "placed": [
+     82,
+     775,
+     110,
+     803
+    ],
+    "scale": 1.2,
+    "word": "in",
+    "xy": [
+     82,
+     775.4
+    ]
+   },
+   {
+    "index": 6,
+    "mask": "952a37df45be30ba249f5ff6333478bea927211b7dcf8d1d42d739513b23d708",
+    "original": [
+     426,
+     687,
+     493,
+     711
+    ],
+    "placed": [
+     119,
+     775,
+     199,
+     803
+    ],
+    "scale": 1.2,
+    "word": "Sheol",
+    "xy": [
+     118.6,
+     774.2
+    ]
+   },
+   {
+    "index": 7,
+    "mask": "2902a0e4d9cad3b6454cc19ef82cc656fe5019693b01d1ededffe48597199a2b",
+    "original": [
+     499,
+     687,
+     576,
+     711
+    ],
+    "placed": [
+     208,
+     775,
+     301,
+     803
+    ],
+    "scale": 1.2,
+    "word": "whose",
+    "xy": [
+     208.0,
+     774.2
+    ]
+   },
+   {
+    "index": 8,
+    "mask": "1f41306d17f82675bb3432019bb120ad550fc63126980c9b3a5b74c0c9958df2",
+    "original": [
+     584,
+     687,
+     636,
+     711
+    ],
+    "placed": [
+     310,
+     775,
+     372,
+     803
+    ],
+    "scale": 1.2,
+    "word": "card",
+    "xy": [
+     309.4,
+     774.2
+    ]
+   },
+   {
+    "index": 9,
+    "mask": "938b4d5d7e9f94cad921514a533cd5e15ce0662ad8e49647aca3d059d020e1fc",
+    "original": [
+     643,
+     691,
+     696,
+     717
+    ],
+    "placed": [
+     381,
+     779,
+     444,
+     810
+    ],
+    "scale": 1.2,
+    "word": "type",
+    "xy": [
+     380.8,
+     779.0
+    ]
+   }
+  ],
+  [
+   {
+    "index": 10,
+    "mask": "3c45a4f95165279321e998f589fd928f2c3d9edb4ad89be306cfe38c5e0c3620",
+    "original": [
+     704,
+     688,
+     722,
+     711
+    ],
+    "placed": [
+     82,
+     833,
+     104,
+     861
+    ],
+    "scale": 1.2,
+    "word": "is",
+    "xy": [
+     82,
+     833.4
+    ]
+   },
+   {
+    "index": 11,
+    "mask": "f6365e70166a53c1b8b10810e613c07ef3e9e7bbe923166fa684ba55388e3819",
+    "original": [
+     731,
+     688,
+     754,
+     711
+    ],
+    "placed": [
+     112,
+     833,
+     141,
+     861
+    ],
+    "scale": 1.2,
+    "word": "in",
+    "xy": [
+     112.6,
+     833.4
+    ]
+   },
+   {
+    "index": 12,
+    "mask": "9e8032b9046729f33502132da18e580bdc656d93ae4b6fb700be534f6c88d277",
+    "original": [
+     761,
+     687,
+     800,
+     711
+    ],
+    "placed": [
+     149,
+     833,
+     196,
+     861
+    ],
+    "scale": 1.2,
+    "word": "the",
+    "xy": [
+     149.2,
+     832.2
+    ]
+   },
+   {
+    "index": 13,
+    "mask": "2ef9ca25d0e58201bea83bfad2d2fe5662abdd91c4bbd6edbc888a4ff3fc61e8",
+    "original": [
+     808,
+     687,
+     905,
+     717
+    ],
+    "placed": [
+     206,
+     833,
+     322,
+     868
+    ],
+    "scale": 1.2,
+    "word": "Chapter",
+    "xy": [
+     205.0,
+     832.2
+    ]
+   },
+   {
+    "index": 14,
+    "mask": "c93305856b8418065e99d3139cef186539dd8341b47c4ac5e2f1c2614e4af0dc",
+    "original": [
+     912,
+     689,
+     952,
+     711
+    ],
+    "placed": [
+     330,
+     834,
+     378,
+     861
+    ],
+    "scale": 1.2,
+    "word": "Lot",
+    "xy": [
+     330.4,
+     834.6
+    ]
+   },
+   {
+    "index": 15,
+    "mask": "70aac5776cb4db4875a495120add4dd26fb1d480a2d58536a96711380f6dad83",
+    "original": [
+     119,
+     714,
+     164,
+     738
+    ],
+    "placed": [
+     387,
+     833,
+     441,
+     861
+    ],
+    "scale": 1.2,
+    "word": "and",
+    "xy": [
+     387.4,
+     832.2
+    ]
+   }
+  ],
+  [
+   {
+    "index": 16,
+    "mask": "00a91a8a90d8d3a7da955bab270aa8b975546db3ef92ab27028680211e71f108",
+    "original": [
+     171,
+     714,
+     215,
+     738
+    ],
+    "placed": [
+     82,
+     892,
+     135,
+     920
+    ],
+    "scale": 1.2,
+    "word": "add",
+    "xy": [
+     82,
+     891.2
+    ]
+   },
+   {
+    "index": 17,
+    "mask": "bdafb48695fcfbe6a8ef368a03953a14b7ad9110125bc6dc5a9b1f4ebda0587b",
+    "original": [
+     222,
+     714,
+     288,
+     738
+    ],
+    "placed": [
+     144,
+     891,
+     223,
+     920
+    ],
+    "scale": 1.2,
+    "word": "those",
+    "xy": [
+     143.8,
+     891.2
+    ]
+   },
+   {
+    "index": 18,
+    "mask": "4af5ece9c55460542d005eecfad0cc38a8c4f5b8833acfe32fe9976a8c38f7d4",
+    "original": [
+     297,
+     714,
+     382,
+     738
+    ],
+    "placed": [
+     231,
+     891,
+     334,
+     920
+    ],
+    "scale": 1.2,
+    "word": "chosen",
+    "xy": [
+     232.0,
+     891.2
+    ]
+   },
+   {
+    "index": 19,
+    "mask": "6be4a8fd90c2cff91cf83ab9de8add5962bcb25c77cc94d998d03f16f926eb97",
+    "original": [
+     390,
+     714,
+     453,
+     738
+    ],
+    "placed": [
+     342,
+     892,
+     418,
+     920
+    ],
+    "scale": 1.2,
+    "word": "cards",
+    "xy": [
+     343.0,
+     891.2
+    ]
+   }
+  ],
+  [
+   {
+    "index": 20,
+    "mask": "d84fed86c7ddfed2ce4ad3cdf12629b4e123ffa3faf2760e57a727762a3b6d39",
+    "original": [
+     460,
+     718,
+     485,
+     738
+    ],
+    "placed": [
+     82,
+     950,
+     112,
+     974
+    ],
+    "scale": 1.2,
+    "word": "to",
+    "xy": [
+     82,
+     950.0
+    ]
+   },
+   {
+    "index": 21,
+    "mask": "ac630d0e5be0cb61d91ba3c97793b0cc35ae90da1c3c3a5ba2bf087330283706",
+    "original": [
+     491,
+     721,
+     548,
+     744
+    ],
+    "placed": [
+     121,
+     954,
+     189,
+     981
+    ],
+    "scale": 1.2,
+    "word": "your",
+    "xy": [
+     121.0,
+     953.6
+    ]
+   },
+   {
+    "index": 22,
+    "mask": "6fe4a6c60729e90fcda93b9ca5124961ce75f0c995a3f3d54075515216e04e09",
+    "original": [
+     554,
+     714,
+     622,
+     738
+    ],
+    "placed": [
+     198,
+     946,
+     279,
+     974
+    ],
+    "scale": 1.2,
+    "word": "hand.",
+    "xy": [
+     198.4,
+     945.2
+    ]
+   },
+   {
+    "index": 23,
+    "mask": "5ad8111975d7735ed35472e1ad25d53f42d6044491b16b46928d053734398e2d",
+    "original": [
+     629,
+     714,
+     650,
+     738
+    ],
+    "placed": [
+     290,
+     945,
+     314,
+     973
+    ],
+    "scale": 1.2,
+    "word": "If",
+    "xy": [
+     289.0,
+     945.2
+    ]
+   },
+   {
+    "index": 24,
+    "mask": "a80ffe2029a66eca4058709eea7f8973b514885133dac2f755832535f682c107",
+    "original": [
+     655,
+     721,
+     699,
+     738
+    ],
+    "placed": [
+     324,
+     954,
+     376,
+     974
+    ],
+    "scale": 1.2,
+    "word": "one",
+    "xy": [
+     323.2,
+     953.6
+    ]
+   },
+   {
+    "index": 25,
+    "mask": "d3adee2c17600f5341a4f3ae28191f79a8995b288693787138c33f6ae088a543",
+    "original": [
+     707,
+     714,
+     733,
+     738
+    ],
+    "placed": [
+     385,
+     946,
+     417,
+     974
+    ],
+    "scale": 1.2,
+    "word": "of",
+    "xy": [
+     385.0,
+     945.2
+    ]
+   }
+  ],
+  [
+   {
+    "index": 26,
+    "mask": "07548edf44eff83f782c524a9c16e9997e8a0f4365226178165ece80a1d91535",
+    "original": [
+     737,
+     721,
+     793,
+     743
+    ],
+    "placed": [
+     82,
+     1012,
+     150,
+     1039
+    ],
+    "scale": 1.2,
+    "word": "your",
+    "xy": [
+     82,
+     1011.6
+    ]
+   },
+   {
+    "index": 27,
+    "mask": "f485950ce9d26da8148a87e1441e6440e4872111169b03b242d5e4a6002d182a",
+    "original": [
+     800,
+     716,
+     870,
+     744
+    ],
+    "placed": [
+     158,
+     1005,
+     242,
+     1039
+    ],
+    "scale": 1.2,
+    "word": "Pages",
+    "xy": [
+     158.2,
+     1005.6
+    ]
+   },
+   {
+    "index": 28,
+    "mask": "37f43a49baa94a92edb6dc9e815530af0e4164fb04b38d5f91941f01cecf21c8",
+    "original": [
+     877,
+     714,
+     918,
+     738
+    ],
+    "placed": [
+     251,
+     1004,
+     301,
+     1032
+    ],
+    "scale": 1.2,
+    "word": "has",
+    "xy": [
+     251.2,
+     1003.2
+    ]
+   },
+   {
+    "index": 29,
+    "mask": "8f9737e4a7d59262db185b4faa27ae550c7c1c1178ac02483290f81f28c6c79a",
+    "original": [
+     134,
+     741,
+     190,
+     764
+    ],
+    "placed": [
+     309,
+     1004,
+     377,
+     1032
+    ],
+    "scale": 1.2,
+    "word": "total",
+    "xy": [
+     309.4,
+     1004.4
+    ]
+   }
+  ],
+  [
+   {
+    "index": 30,
+    "mask": "2d1d576c12837dfa4b71292fe8988ef739c06496ecf68ec02ca06bf6fe6ce74e",
+    "original": [
+     198,
+     742,
+     266,
+     764
+    ],
+    "placed": [
+     82,
+     1063,
+     163,
+     1090
+    ],
+    "scale": 1.2,
+    "word": "LORE",
+    "xy": [
+     82,
+     1063.6
+    ]
+   },
+   {
+    "index": 31,
+    "mask": "6de73d8e54771827ff588287083e7fff88e30cdde1dc627c377ffd395eefdf45",
+    "original": [
+     273,
+     744,
+     414,
+     770
+    ],
+    "placed": [
+     172,
+     1066,
+     341,
+     1098
+    ],
+    "scale": 1.2,
+    "word": "twenty-two",
+    "xy": [
+     172.6,
+     1066.0
+    ]
+   },
+   {
+    "index": 32,
+    "mask": "05aa501078a70b32b599b3fc9eee03e04b04aab5608428fa4d87b7acd92b4cd3",
+    "original": [
+     422,
+     748,
+     447,
+     764
+    ],
+    "placed": [
+     350,
+     1070,
+     381,
+     1090
+    ],
+    "scale": 1.2,
+    "word": "or",
+    "xy": [
+     350.8,
+     1070.8
+    ]
+   },
+   {
+    "index": 33,
+    "mask": "db6e8f531b4e08c04754192f6d69da3c5e705cdbba0f51d064ce34c29db6dca0",
+    "original": [
+     454,
+     748,
+     523,
+     769
+    ],
+    "placed": [
+     389,
+     1070,
+     473,
+     1096
+    ],
+    "scale": 1.2,
+    "word": "more,",
+    "xy": [
+     389.8,
+     1070.8
+    ]
+   }
+  ],
+  [
+   {
+    "index": 34,
+    "mask": "1ad4fb15352151d65741d1706af433ede3c2819e78575205c28d27867da0f049",
+    "original": [
+     531,
+     741,
+     591,
+     764
+    ],
+    "placed": [
+     82,
+     1121,
+     154,
+     1149
+    ],
+    "scale": 1.2,
+    "word": "draw",
+    "xy": [
+     82,
+     1121.4
+    ]
+   },
+   {
+    "index": 35,
+    "mask": "8e6f5684ca3827ef4ec271db80977d5723bb54b32d8b2dcfdf2af8c7fc6e56d2",
+    "original": [
+     598,
+     748,
+     642,
+     764
+    ],
+    "placed": [
+     163,
+     1129,
+     216,
+     1149
+    ],
+    "scale": 1.2,
+    "word": "one",
+    "xy": [
+     163.0,
+     1129.8
+    ]
+   },
+   {
+    "index": 36,
+    "mask": "8aa6124f5c29dd4195dddaf15ce2f23c48d8c45d78bfb905ade75f0bacba04f6",
+    "original": [
+     650,
+     741,
+     702,
+     764
+    ],
+    "placed": [
+     225,
+     1121,
+     287,
+     1149
+    ],
+    "scale": 1.2,
+    "word": "card",
+    "xy": [
+     224.8,
+     1121.4
+    ]
+   }
+  ],
+  [
+   {
+    "index": 37,
+    "mask": "0196b2349cda72237b2e150ad6e98bc78d155a40c2eb6b070bc7ddd0d16ad389",
+    "original": [
+     709,
+     741,
+     767,
+     764
+    ],
+    "placed": [
+     82,
+     1174,
+     152,
+     1202
+    ],
+    "scale": 1.2,
+    "word": "from",
+    "xy": [
+     82,
+     1174.4
+    ]
+   },
+   {
+    "index": 38,
+    "mask": "080fab1bd1932caeb8ecd52bd920619ffc3ab24a3dc5672a1b2e8f639b445667",
+    "original": [
+     774,
+     740,
+     813,
+     764
+    ],
+    "placed": [
+     160,
+     1174,
+     208,
+     1202
+    ],
+    "scale": 1.2,
+    "word": "the",
+    "xy": [
+     160.6,
+     1173.2
+    ]
+   },
+   {
+    "index": 39,
+    "mask": "3c4a700c9c507ec2dded39b7ff8b801f50fed15c68c8ca5ccc04a811b48a37e4",
+    "original": [
+     821,
+     742,
+     902,
+     764
+    ],
+    "placed": [
+     217,
+     1175,
+     314,
+     1202
+    ],
+    "scale": 1.2,
+    "word": "Tower.",
+    "xy": [
+     216.4,
+     1175.6
+    ]
+   }
+  ]
+ ],
+ "approved": false,
+ "card": {
+  "ABILITY_TEXT": "Choose up to three cards in Sheol whose card type is in the Chapter Lot and add those chosen cards to your hand. If one of your Pages has total LORE twenty-two or more, draw one card from the Tower.",
+  "ART_PROMPT": "A vast hull of gopher wood ribs rising on a bare hillside, pitch smoking in an iron cauldron, curls of shaved wood trodden into the mud, no people, luminous cinematic oil painting with impressionistic brushwork, saturated full colour, a strong symbolic subject, no engraving or line art, overcast grey-blue daylight, soft and shadowless, wet colours saturated",
+  "CARD_TYPE": "NOUN",
+  "GLOSS": "The vessel built to carry life through the flood",
+  "GREEK": "κιβωτός",
+  "GREEK_TRANSLIT": "kibotos",
+  "HEBREW": "תֵּבָה",
+  "HEBREW_TRANSLIT": "tebah",
+  "NT_REFS": "Heb 11:7 • 1 Pet 3:20 • Matt 24:38",
+  "NT_VERSE_LINE": "Hebrews 11:7 — “prepared an ark to the saving of his house”",
+  "NT_VERSE_REF": "Hebrews 11:7",
+  "NT_VERSE_SNIPPET": "prepared an ark to the saving of his house",
+  "NUMBER": "020",
+  "OT_REFS": "Gen 6:14 • Gen 7:1 • Gen 8:4",
+  "OT_VERSE_LINE": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”",
+  "OT_VERSE_REF": "Genesis 6:14",
+  "OT_VERSE_SNIPPET": "Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch",
+  "RARITY_ICON": "RARE",
+  "RARITY_TEXT": "RARE",
+  "SERIES": "2026-Q1 Babel",
+  "STAT_COMPLEXITY": 4,
+  "STAT_CONTEXT": 2,
+  "STAT_LORE": 5,
+  "TRIVIA_BULLETS": [
+   "The same word carries Moses down the Nile in a basket of bulrushes daubed with pitch - two rescues by water in one vocabulary.",
+   "The ark has no rudder, no sail and no oars; it is described as a floating chest, and the LORD shuts the door.",
+   "Greek uses kibotos for Noah's ark and for the ark of the covenant alike; Hebrew keeps them apart as tebah and aron."
+  ],
+  "WORD": "ARK"
+ },
+ "checks": [
+  {
+   "missed": 0,
+   "native": [
+    229,
+    238
+   ],
+   "print": [
+    230,
+    243
+   ],
+   "role": "v1.0.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    225
+   ],
+   "print": [
+    222,
+    230
+   ],
+   "role": "v1.0.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    224
+   ],
+   "print": [
+    223,
+    227
+   ],
+   "role": "v1.1.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    226
+   ],
+   "print": [
+    226,
+    232
+   ],
+   "role": "v1.1.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    230
+   ],
+   "print": [
+    226,
+    235
+   ],
+   "role": "v1.1.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    228
+   ],
+   "print": [
+    226,
+    232
+   ],
+   "role": "v1.1.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    227
+   ],
+   "print": [
+    223,
+    235
+   ],
+   "role": "v1.1.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    227
+   ],
+   "print": [
+    226,
+    232
+   ],
+   "role": "v1.2.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    228
+   ],
+   "print": [
+    225,
+    233
+   ],
+   "role": "v1.2.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    224
+   ],
+   "print": [
+    217,
+    228
+   ],
+   "role": "v1.2.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    227
+   ],
+   "print": [
+    224,
+    232
+   ],
+   "role": "v1.2.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    224
+   ],
+   "print": [
+    222,
+    231
+   ],
+   "role": "v1.2.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    228
+   ],
+   "print": [
+    223,
+    232
+   ],
+   "role": "v1.2.5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    224,
+    228
+   ],
+   "print": [
+    226,
+    236
+   ],
+   "role": "v1.2.6"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    226
+   ],
+   "print": [
+    224,
+    231
+   ],
+   "role": "v1.3.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    233
+   ],
+   "print": [
+    226,
+    237
+   ],
+   "role": "v1.3.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    230
+   ],
+   "print": [
+    224,
+    235
+   ],
+   "role": "v1.3.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    226
+   ],
+   "print": [
+    225,
+    231
+   ],
+   "role": "v1.3.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    224
+   ],
+   "print": [
+    222,
+    229
+   ],
+   "role": "v1.3.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    218
+   ],
+   "print": [
+    215,
+    223
+   ],
+   "role": "v3.0.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    222
+   ],
+   "print": [
+    221,
+    227
+   ],
+   "role": "v3.0.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    220
+   ],
+   "print": [
+    219,
+    224
+   ],
+   "role": "v3.1.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    226,
+    235
+   ],
+   "print": [
+    224,
+    236
+   ],
+   "role": "v3.1.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    232
+   ],
+   "print": [
+    225,
+    235
+   ],
+   "role": "v3.1.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    224,
+    232
+   ],
+   "print": [
+    227,
+    237
+   ],
+   "role": "v3.1.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    225
+   ],
+   "print": [
+    223,
+    231
+   ],
+   "role": "v3.1.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    225
+   ],
+   "print": [
+    223,
+    230
+   ],
+   "role": "v3.1.5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    224,
+    232
+   ],
+   "print": [
+    224,
+    236
+   ],
+   "role": "v3.2.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    232
+   ],
+   "print": [
+    224,
+    238
+   ],
+   "role": "v3.2.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    225
+   ],
+   "print": [
+    222,
+    230
+   ],
+   "role": "v3.2.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    228
+   ],
+   "print": [
+    223,
+    234
+   ],
+   "role": "heading01"
+  },
+  {
+   "missed": 0,
+   "native": [
+    224,
+    233
+   ],
+   "print": [
+    226,
+    238
+   ],
+   "role": "heading2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    218,
+    221
+   ],
+   "print": [
+    220,
+    225
+   ],
+   "role": "HEBREW"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    221
+   ],
+   "print": [
+    222,
+    224
+   ],
+   "role": "GREEK"
+  },
+  {
+   "missed": 0,
+   "native": [
+    226,
+    234
+   ],
+   "print": [
+    228,
+    239
+   ],
+   "role": "HEBREW_TRANSLIT"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    229
+   ],
+   "print": [
+    227,
+    236
+   ],
+   "role": "GREEK_TRANSLIT"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    229
+   ],
+   "print": [
+    224,
+    233
+   ],
+   "role": "OT0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    230
+   ],
+   "print": [
+    225,
+    233
+   ],
+   "role": "NT0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    229
+   ],
+   "print": [
+    224,
+    235
+   ],
+   "role": "OT1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    227
+   ],
+   "print": [
+    223,
+    229
+   ],
+   "role": "NT1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    231
+   ],
+   "print": [
+    224,
+    236
+   ],
+   "role": "OT2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    225
+   ],
+   "print": [
+    223,
+    230
+   ],
+   "role": "NT2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    228,
+    235
+   ],
+   "print": [
+    230,
+    239
+   ],
+   "role": "p0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    220
+   ],
+   "print": [
+    221,
+    224
+   ],
+   "role": "p1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    222
+   ],
+   "print": [
+    221,
+    225
+   ],
+   "role": "p2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    220
+   ],
+   "print": [
+    221,
+    224
+   ],
+   "role": "p3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    221
+   ],
+   "print": [
+    221,
+    226
+   ],
+   "role": "p4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    219
+   ],
+   "print": [
+    221,
+    224
+   ],
+   "role": "p5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    221
+   ],
+   "print": [
+    221,
+    226
+   ],
+   "role": "p6"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    221
+   ],
+   "print": [
+    221,
+    225
+   ],
+   "role": "p7"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    219
+   ],
+   "print": [
+    221,
+    223
+   ],
+   "role": "p8"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    219
+   ],
+   "print": [
+    221,
+    223
+   ],
+   "role": "p9"
+  }
+ ],
+ "contacts": [
+  {
+   "contact": [
+    185,
+    694,
+    213,
+    738
+   ],
+   "coverage": 0.9558,
+   "matches": [
+    {
+     "area": 168,
+     "card": "w020",
+     "fraction": 0.8988,
+     "from_word": "Chapter",
+     "glyph": "p",
+     "offset": [
+      -657,
+      0
+     ],
+     "origin": 13,
+     "source": [
+      856,
+      694,
+      870,
+      717
+     ],
+     "to_word": "up",
+     "token": 1
+    },
+    {
+     "area": 155,
+     "card": "w020",
+     "fraction": 0.9806,
+     "from_word": "and",
+     "glyph": "d",
+     "offset": [
+      36,
+      0
+     ],
+     "origin": 15,
+     "source": [
+      149,
+      714,
+      164,
+      738
+     ],
+     "to_word": "add",
+     "token": 16
+    }
+   ],
+   "overlap": 0.9469
+  },
+  {
+   "contact": [
+    821,
+    721,
+    845,
+    764
+   ],
+   "coverage": 0.8940809968847352,
+   "matches": [
+    {
+     "area": 152,
+     "card": "w088",
+     "colors": [
+      [
+       4,
+       0,
+       0
+      ],
+      [
+       24,
+       11,
+       6
+      ]
+     ],
+     "delta": [
+      2,
+      1
+     ],
+     "fraction": 0.973684,
+     "from_word": "Pages",
+     "glyph": "g",
+     "mask": "e94f9e4f49dcfeedf059d24be368cada50e758897ddd616b0d1abfb9bc357810",
+     "offset": [
+      -30,
+      -1
+     ],
+     "origin": 31,
+     "sha": "c41e1c79e00145d14884b4df4f8f3a001e553768747698d3c6593e10d8808a20",
+     "size": 1,
+     "source": [
+      861,
+      723,
+      875,
+      745
+     ],
+     "to_word": "Pages",
+     "token": 27
+    },
+    {
+     "area": 149,
+     "card": "w016",
+     "colors": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       33,
+       22,
+       14
+      ]
+     ],
+     "delta": [
+      6,
+      12
+     ],
+     "fraction": 0.966443,
+     "from_word": "Tower.",
+     "glyph": "T",
+     "mask": "2494ac68291bc874dc90bb0d2b39d144b360c61215d52f0cfd3417106e971bfc",
+     "offset": [
+      -55,
+      14
+     ],
+     "origin": 33,
+     "sha": "1e7bfe5362a53697e93f14d02b9215e1ce8a1c2dbc4351cde9d373f69062de71",
+     "size": 1,
+     "source": [
+      876,
+      728,
+      892,
+      750
+     ],
+     "to_word": "Tower.",
+     "token": 39
+    }
+   ],
+   "overlap": 0.9303079416531604,
+   "role": "ability",
+   "target_colors": [
+    [
+     6,
+     0,
+     0
+    ],
+    [
+     24,
+     10,
+     7
+    ]
+   ],
+   "weight": 0.9221183800623053
+  }
+ ],
+ "fields": [
+  {
+   "count": 1756,
+   "dst": [
+    568,
+    650,
+    721,
+    675
+   ],
+   "group": 0,
+   "mask": "983f010ee7ff00cf79719e280c1072be8eb665237b694c689c87045c75dbf8e6",
+   "role": "v1.0.0",
+   "scale": 1,
+   "src": [
+    442,
+    792,
+    595,
+    817
+   ],
+   "text": "OT VERSE"
+  },
+  {
+   "count": 1425,
+   "dst": [
+    742,
+    650,
+    910,
+    676
+   ],
+   "group": 1,
+   "mask": "07a098c56d317194510aee1593cb46c7475f0dfc2ba9e86e2ead4cf8b8819ad2",
+   "role": "v1.0.1",
+   "scale": 1,
+   "src": [
+    105,
+    831,
+    273,
+    857
+   ],
+   "text": "Genesis 6:14"
+  },
+  {
+   "count": 932,
+   "dst": [
+    583,
+    689,
+    700,
+    718
+   ],
+   "group": 1,
+   "mask": "3367734169042ccbd8f8cc479c097f556ddb3765b9c030368ce6f388ea09038e",
+   "role": "v1.1.0",
+   "scale": 1,
+   "src": [
+    281,
+    828,
+    398,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 576,
+   "dst": [
+    708,
+    691,
+    767,
+    718
+   ],
+   "group": 1,
+   "mask": "0ad41c1be1da6f8ddad5c8bbe53765563d3b639af05a9777418875acedc23a22",
+   "role": "v1.1.1",
+   "scale": 1,
+   "src": [
+    406,
+    830,
+    465,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 310,
+   "dst": [
+    775,
+    699,
+    808,
+    718
+   ],
+   "group": 1,
+   "mask": "3aa10a0ff8919d3b4779fdbc6b930b985d2eecbb389cfc0d025c06f139927283",
+   "role": "v1.1.2",
+   "scale": 1,
+   "src": [
+    473,
+    838,
+    506,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 429,
+   "dst": [
+    816,
+    691,
+    858,
+    718
+   ],
+   "group": 1,
+   "mask": "3205b3cfa8e3a7c46de65b3299b04c698dcf14208d6063322fda4ab7a63e740c",
+   "role": "v1.1.3",
+   "scale": 1,
+   "src": [
+    514,
+    830,
+    556,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 273,
+   "dst": [
+    866,
+    691,
+    894,
+    718
+   ],
+   "group": 1,
+   "mask": "d16642a2a08a38142414ad415e1e1eb5e9f26d894bba485e6c590074cb571868",
+   "role": "v1.1.4",
+   "scale": 1,
+   "src": [
+    564,
+    830,
+    592,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 948,
+   "dst": [
+    519,
+    722,
+    613,
+    755
+   ],
+   "group": 1,
+   "mask": "212bd9ee2467d411e246de0ccff8e7e4069d953bf486e2e758f37a38559517df",
+   "role": "v1.2.0",
+   "scale": 1,
+   "src": [
+    598,
+    830,
+    692,
+    863
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 667,
+   "dst": [
+    619,
+    722,
+    692,
+    749
+   ],
+   "group": 1,
+   "mask": "60605a8e8ea26e5af9273e31811e89a137cd8b71a9abcd66fe86f7920439d154",
+   "role": "v1.2.1",
+   "scale": 1,
+   "src": [
+    698,
+    830,
+    771,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 63,
+   "dst": [
+    701,
+    743,
+    723,
+    749
+   ],
+   "group": 1,
+   "mask": "0a557cb12a116eee02760cfe7e20e090ea4f07ac0e0f5589bc8550fc6d6a2f98",
+   "role": "v1.2.2",
+   "scale": 1,
+   "src": [
+    780,
+    851,
+    802,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 501,
+   "dst": [
+    732,
+    722,
+    781,
+    749
+   ],
+   "group": 1,
+   "mask": "5781025174e7efbe7a018c21f075331340c6078b01f55126ade6cdf18e28fd4f",
+   "role": "v1.2.3",
+   "scale": 1,
+   "src": [
+    811,
+    830,
+    860,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 672,
+   "dst": [
+    789,
+    722,
+    855,
+    749
+   ],
+   "group": 1,
+   "mask": "5c7ef0b24e1de94a1bf8fcb65df4a2263cb341cd04cbbfb5e72fd610d5fe51db",
+   "role": "v1.2.4",
+   "scale": 1,
+   "src": [
+    868,
+    830,
+    934,
+    857
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 698,
+   "dst": [
+    863,
+    723,
+    931,
+    756
+   ],
+   "group": 1,
+   "mask": "7fda7036678ff6fa04ef5060a1570e193382d3f400034ce4f1986c4c1e3ce502",
+   "role": "v1.2.5",
+   "scale": 1,
+   "src": [
+    258,
+    864,
+    326,
+    897
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 209,
+   "dst": [
+    939,
+    724,
+    959,
+    749
+   ],
+   "group": 1,
+   "mask": "34a2ed2aef6e7e80b31e22d6716194236f6c044986c161023d6e9786ebb80c83",
+   "role": "v1.2.6",
+   "scale": 1,
+   "src": [
+    334,
+    865,
+    354,
+    890
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 830,
+   "dst": [
+    531,
+    760,
+    619,
+    786
+   ],
+   "group": 1,
+   "mask": "73ed4dbc6f82edf10dc8fd9bb8970903f144dba3934dcdf8b81f7cec25807f45",
+   "role": "v1.3.0",
+   "scale": 1,
+   "src": [
+    360,
+    864,
+    448,
+    890
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 493,
+   "dst": [
+    627,
+    760,
+    676,
+    786
+   ],
+   "group": 1,
+   "mask": "7ee159638b2cd899d81e8129f1e49ccdaf89d347867c421f818731d6714af196",
+   "role": "v1.3.1",
+   "scale": 1,
+   "src": [
+    456,
+    864,
+    505,
+    890
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 1020,
+   "dst": [
+    683,
+    760,
+    789,
+    786
+   ],
+   "group": 1,
+   "mask": "6af0ec3b6c364e1b7f6a0a07e88698c00552545b0b5224f2a67ec35eede2825d",
+   "role": "v1.3.2",
+   "scale": 1,
+   "src": [
+    512,
+    864,
+    618,
+    890
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 611,
+   "dst": [
+    796,
+    760,
+    856,
+    786
+   ],
+   "group": 1,
+   "mask": "2a3e6ba4b17c2b56a90223b68dc83c9b81c52f259ae707bc457013a6d6fc8930",
+   "role": "v1.3.3",
+   "scale": 1,
+   "src": [
+    625,
+    864,
+    685,
+    890
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 763,
+   "dst": [
+    864,
+    760,
+    946,
+    793
+   ],
+   "group": 1,
+   "mask": "5e781ca0e4432852f61d8f2ce629937e82c097ba893a0e0a761aa2d22cb2d725",
+   "role": "v1.3.4",
+   "scale": 1,
+   "src": [
+    693,
+    864,
+    775,
+    897
+   ],
+   "text": "Genesis 6:14 — “Make thee an ark of gopher wood ... and shalt pitch it within and without with pitch”"
+  },
+  {
+   "count": 1666,
+   "dst": [
+    562,
+    821,
+    714,
+    846
+   ],
+   "group": 2,
+   "mask": "4bdfaa5cba698d674a1781ea05cfe5c90d06d301e28615eecbec6dd7c5ffda0a",
+   "role": "v3.0.0",
+   "scale": 1,
+   "src": [
+    442,
+    923,
+    594,
+    948
+   ],
+   "text": "NT VERSE"
+  },
+  {
+   "count": 1536,
+   "dst": [
+    736,
+    821,
+    916,
+    847
+   ],
+   "group": 3,
+   "mask": "596409db705c5e00fb297431e9a8866d0d7b071289e9391d6c0725c386e2e1a3",
+   "role": "v3.0.1",
+   "scale": 1,
+   "src": [
+    115,
+    969,
+    295,
+    995
+   ],
+   "text": "Hebrews 11:7"
+  },
+  {
+   "count": 1387,
+   "dst": [
+    521,
+    868,
+    685,
+    903
+   ],
+   "group": 3,
+   "mask": "5b112a1ddc0f142de02ee3fbda2880cac9c7576e8aa66f96e0a6e89740d9ed5f",
+   "role": "v3.1.0",
+   "scale": 1,
+   "src": [
+    304,
+    967,
+    468,
+    1002
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 306,
+   "dst": [
+    694,
+    878,
+    726,
+    896
+   ],
+   "group": 3,
+   "mask": "770f388b3e09b9b62b91e9f3be29dfea1a8846150bf3eb6cee3f5e56cecf10ac",
+   "role": "v3.1.1",
+   "scale": 1,
+   "src": [
+    477,
+    977,
+    509,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 429,
+   "dst": [
+    734,
+    870,
+    776,
+    896
+   ],
+   "group": 3,
+   "mask": "36bfc0bd5111f6d617fdb939c99cd7eb60d81a13b8f64e5d752bb033e7468bc7",
+   "role": "v3.1.2",
+   "scale": 1,
+   "src": [
+    517,
+    969,
+    559,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 262,
+   "dst": [
+    783,
+    874,
+    811,
+    896
+   ],
+   "group": 3,
+   "mask": "ee28ac6dbd1f2cdeecbfab77840625894f442ba9ba7cc7e04b155ca04858ca98",
+   "role": "v3.1.3",
+   "scale": 1,
+   "src": [
+    566,
+    973,
+    594,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 460,
+   "dst": [
+    819,
+    870,
+    862,
+    896
+   ],
+   "group": 3,
+   "mask": "3a652763ef392964db928e0d7bf906fc3dd54b1d6dd7c4505569e192f0b46177",
+   "role": "v3.1.4",
+   "scale": 1,
+   "src": [
+    602,
+    969,
+    645,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 856,
+   "dst": [
+    871,
+    871,
+    957,
+    903
+   ],
+   "group": 3,
+   "mask": "0b57e1a365bfb05b8ce06018d6024983cb9ff24988a87ad5354b40cb2241e0f8",
+   "role": "v3.1.5",
+   "scale": 1,
+   "src": [
+    654,
+    970,
+    740,
+    1002
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 286,
+   "dst": [
+    652,
+    907,
+    680,
+    933
+   ],
+   "group": 3,
+   "mask": "a0bf894fbb3a0ba6f96597960068a4af6cad5acc18ce7b81f12c25b46fa9ac4a",
+   "role": "v3.2.0",
+   "scale": 1,
+   "src": [
+    748,
+    969,
+    776,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 394,
+   "dst": [
+    686,
+    907,
+    724,
+    933
+   ],
+   "group": 3,
+   "mask": "fe28ec3fac6a56ac9795527639c5b639a1fb42695cf08d29007795804f9002bb",
+   "role": "v3.2.1",
+   "scale": 1,
+   "src": [
+    782,
+    969,
+    820,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 838,
+   "dst": [
+    733,
+    907,
+    826,
+    933
+   ],
+   "group": 3,
+   "mask": "43fa60b59355a74a52f8a795562d4eefd5a67b2a29ca83bddb2e35cb60ffc87d",
+   "role": "v3.2.2",
+   "scale": 1,
+   "src": [
+    829,
+    969,
+    922,
+    995
+   ],
+   "text": "Hebrews 11:7 — “prepared an ark to the saving of his house”"
+  },
+  {
+   "count": 3602,
+   "dst": [
+    518,
+    985,
+    825,
+    1018
+   ],
+   "group": 4,
+   "mask": "89e1e560614f74f19e58ee149cae8d69d9ba7df527248e37be6cc7b2e80264b9",
+   "role": "heading01",
+   "scale": 1,
+   "src": [
+    136,
+    1051,
+    443,
+    1084
+   ],
+   "text": "HEBREW/ARAMAIC"
+  },
+  {
+   "count": 1371,
+   "dst": [
+    840,
+    988,
+    947,
+    1014
+   ],
+   "group": 5,
+   "mask": "c442e4d217cd4577c60e69861c1cb014f5a586803f916a9302dbd9c40a469027",
+   "role": "heading2",
+   "scale": 1,
+   "src": [
+    695,
+    1054,
+    802,
+    1080
+   ],
+   "text": "GREEK"
+  },
+  {
+   "count": 1455,
+   "dst": [
+    582,
+    1036,
+    674,
+    1087
+   ],
+   "group": 4,
+   "mask": "01335595afca70111241c6b8374547b7883661fd267c98216fefe9d07effb414",
+   "role": "HEBREW",
+   "scale": 1,
+   "src": [
+    243,
+    1097,
+    335,
+    1148
+   ],
+   "text": "תֵּבָה"
+  },
+  {
+   "count": 2486,
+   "dst": [
+    757,
+    1034,
+    943,
+    1090
+   ],
+   "group": 5,
+   "mask": "998dd4f2b500c333f21bffe3bc7182224d6d3be4ce6b505269ab8ffea4d28cc2",
+   "role": "GREEK",
+   "scale": 1,
+   "src": [
+    655,
+    1090,
+    841,
+    1146
+   ],
+   "text": "κιβωτός"
+  },
+  {
+   "count": 690,
+   "dst": [
+    592,
+    1101,
+    665,
+    1127
+   ],
+   "group": 4,
+   "mask": "119907e62565f1b12bf1c3374926c0761625192f54bd22ca039fd698f0f1c043",
+   "role": "HEBREW_TRANSLIT",
+   "scale": 1,
+   "src": [
+    252,
+    1153,
+    325,
+    1179
+   ],
+   "text": "tebah"
+  },
+  {
+   "count": 870,
+   "dst": [
+    802,
+    1101,
+    897,
+    1127
+   ],
+   "group": 5,
+   "mask": "270550080c07dd0a066ff893f5f3446e1509bcc08e8df1580d841170557a8eb5",
+   "role": "GREEK_TRANSLIT",
+   "scale": 1,
+   "src": [
+    700,
+    1153,
+    795,
+    1179
+   ],
+   "text": "kibotos"
+  },
+  {
+   "count": 1049,
+   "dst": [
+    540,
+    1148,
+    716,
+    1169
+   ],
+   "group": 4,
+   "mask": "d3f4e56f38670a0be097d1e2310f75273c30c4053b4841bc8e22658b91967dfa",
+   "role": "OT0",
+   "scale": 1,
+   "src": [
+    105,
+    1197,
+    281,
+    1218
+   ],
+   "text": "OT Refs: Gen 6:14"
+  },
+  {
+   "count": 980,
+   "dst": [
+    762,
+    1148,
+    938,
+    1169
+   ],
+   "group": 5,
+   "mask": "3bcb884e1df31b28a0ac9ea96d2950143b87b1f996b488d392c1eb16b26fc2f6",
+   "role": "NT0",
+   "scale": 1,
+   "src": [
+    538,
+    1197,
+    714,
+    1218
+   ],
+   "text": "NT Refs: Heb 11:7"
+  },
+  {
+   "count": 429,
+   "dst": [
+    585,
+    1176,
+    672,
+    1195
+   ],
+   "group": 4,
+   "mask": "92b2c9bf4acfe6c147000fc73c5a36abf572024f999b8b313764ec6d420c2864",
+   "role": "OT1",
+   "scale": 1,
+   "src": [
+    288,
+    1198,
+    375,
+    1217
+   ],
+   "text": "• Gen 7:1"
+  },
+  {
+   "count": 610,
+   "dst": [
+    795,
+    1176,
+    905,
+    1196
+   ],
+   "group": 5,
+   "mask": "4f2ae2e782f84fc8388fd3693515405b2fc7c8e3e9b0dc3aa2923262e91ecacf",
+   "role": "NT1",
+   "scale": 1,
+   "src": [
+    721,
+    1198,
+    831,
+    1218
+   ],
+   "text": "• 1 Pet 3:20"
+  },
+  {
+   "count": 501,
+   "dst": [
+    583,
+    1202,
+    673,
+    1221
+   ],
+   "group": 4,
+   "mask": "3d243e7517e736102f39962a367e5a3693b430ac2b673aab202af634201bb8d5",
+   "role": "OT2",
+   "scale": 1,
+   "src": [
+    384,
+    1198,
+    474,
+    1217
+   ],
+   "text": "• Gen 8:4"
+  },
+  {
+   "count": 746,
+   "dst": [
+    790,
+    1202,
+    910,
+    1222
+   ],
+   "group": 5,
+   "mask": "22d4bbc8d42620f67b414d526784b9770b54df3ef12e885976349bc2f334797a",
+   "role": "NT2",
+   "scale": 1,
+   "src": [
+    838,
+    1198,
+    958,
+    1218
+   ],
+   "text": "• Matt 24:38"
+  }
+ ],
+ "gain": 20,
+ "geometry": {
+  "axis": 497,
+  "bottom": 1222,
+  "breaks": [
+   5,
+   10,
+   16,
+   20,
+   26,
+   30,
+   34,
+   37,
+   40
+  ],
+  "compact_refs": false,
+  "cross": 959,
+  "fixed": null,
+  "full_heading": true,
+  "gaps": [
+   34,
+   30,
+   30,
+   30,
+   25,
+   30,
+   25,
+   31,
+   25
+  ],
+  "lines": [
+   {
+    "intro": 1,
+    "rows": [
+     [
+      568,
+      650,
+      910,
+      676
+     ],
+     [
+      583,
+      689,
+      894,
+      718
+     ],
+     [
+      519,
+      722,
+      959,
+      756
+     ],
+     [
+      531,
+      760,
+      946,
+      793
+     ]
+    ],
+    "verse": 1
+   },
+   {
+    "intro": 1,
+    "rows": [
+     [
+      562,
+      821,
+      916,
+      847
+     ],
+     [
+      521,
+      868,
+      957,
+      903
+     ],
+     [
+      652,
+      907,
+      826,
+      933
+     ]
+    ],
+    "verse": 3
+   }
+  ],
+  "marks": [
+   [
+    200,
+    653,
+    357,
+    683
+   ],
+   [
+    83,
+    717,
+    444,
+    752
+   ],
+   [
+    82,
+    775,
+    444,
+    810
+   ],
+   [
+    82,
+    833,
+    441,
+    868
+   ],
+   [
+    82,
+    891,
+    418,
+    920
+   ],
+   [
+    82,
+    945,
+    417,
+    981
+   ],
+   [
+    82,
+    1004,
+    377,
+    1039
+   ],
+   [
+    82,
+    1063,
+    473,
+    1098
+   ],
+   [
+    82,
+    1121,
+    287,
+    1149
+   ],
+   [
+    82,
+    1174,
+    314,
+    1202
+   ]
+  ],
+  "sep": 52,
+  "space": 9,
+  "spare": 7,
+  "split": 0,
+  "top": 650,
+  "vg": 28
+ },
+ "id": "w020",
+ "levels": {
+  "GREEK": 45,
+  "GREEK_TRANSLIT": 53,
+  "HEBREW": 42,
+  "HEBREW_TRANSLIT": 70,
+  "NT0": 56,
+  "NT1": 48,
+  "NT2": 45,
+  "OT0": 56,
+  "OT1": 59,
+  "OT2": 67,
+  "heading01": 59,
+  "heading2": 67,
+  "p0": 84,
+  "p1": 48,
+  "p2": 48,
+  "p3": 48,
+  "p4": 53,
+  "p5": 48,
+  "p6": 53,
+  "p7": 53,
+  "p8": 42,
+  "p9": 42,
+  "v1.0.0": 73,
+  "v1.0.1": 48,
+  "v1.1.0": 48,
+  "v1.1.1": 50,
+  "v1.1.2": 53,
+  "v1.1.3": 50,
+  "v1.1.4": 59,
+  "v1.2.0": 53,
+  "v1.2.1": 53,
+  "v1.2.2": 50,
+  "v1.2.3": 48,
+  "v1.2.4": 50,
+  "v1.2.5": 59,
+  "v1.2.6": 53,
+  "v1.3.0": 42,
+  "v1.3.1": 73,
+  "v1.3.2": 64,
+  "v1.3.3": 48,
+  "v1.3.4": 53,
+  "v3.0.0": 39,
+  "v3.0.1": 42,
+  "v3.1.0": 45,
+  "v3.1.1": 76,
+  "v3.1.2": 64,
+  "v3.1.3": 67,
+  "v3.1.4": 53,
+  "v3.1.5": 48,
+  "v3.2.0": 67,
+  "v3.2.1": 64,
+  "v3.2.2": 53
+ },
+ "physical": null,
+ "source": {
+  "art_observation": null,
+  "label": "ARK",
+  "metadata_test": true,
+  "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_020.png",
+  "print_sha256": "08fb77c7cfeb0cb650d1a9b5baa63b9334223bc0f434476c7f6214b4c87a6835",
+  "recipe": "ca596f312b6fc04dbdbff6ffdd75b784e5847b3ba6ad1dffaf619370853b47fa",
+  "role": "Word",
+  "source": "series/2026-Q1/cards/020-ark/outputs/card_1024x1536.png",
+  "source_sha256": "206bb892f326d83966738ba02f671b9f4b176933c1bf0e3e4a2c3a591340fe62",
+  "stored_prompt": "a47f71fd3b095ee750051482a9a9ae003e6f82900fbe766051ea379580578036",
+  "template": "0a9ad85d862281583981f86b04ec4c90cbf2738500d930762632c4a3a5a5217b",
+  "title_warning": false
+ },
+ "strokes": [
+  11839,
+  [
+   1212,
+   418,
+   156,
+   105,
+   328,
+   315,
+   114,
+   418,
+   409,
+   253,
+   269,
+   110,
+   94,
+   228,
+   525,
+   173,
+   238,
+   286,
+   297,
+   419,
+   312,
+   98,
+   250,
+   379,
+   127,
+   218,
+   110,
+   248,
+   348,
+   247,
+   294,
+   286,
+   587,
+   125,
+   332,
+   283,
+   174,
+   251,
+   268,
+   183,
+   352
+  ]
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "usage": "Reference only. Use originals for print decks. All sample coordinates are native enclosing rectangles, not transparent masks.",
+  "samples": {
+    "HYPERTEXT": [
+      166,
+      365,
+      687,
+      472
+    ],
+    "emblem": [
+      303,
+      549,
+      544,
+      769
+    ],
+    "TOWERFALL": [
+      163,
+      818,
+      687,
+      934
+    ],
+    "braid": [
+      61,
+      475,
+      117,
+      815
+    ],
+    "corner": [
+      24,
+      23,
+      237,
+      217
+    ]
+  },
+  "backs": [
+    {
+      "family": "Word",
+      "master": {
+        "path": "/home/cap/deliveries/hypertext/format-preview/whole-face-01/review/templates/card_back.png",
+        "sha256": "adcaf5d8ecffa0ae61ed195d76d3baff7b6ed60146c7d06d75f881491726e12e"
+      },
+      "print": {
+        "path": "/home/cap/deliveries/hypertext/parchment-20261215/Parchment/Upload/Words/Parchment-Word-Back.png",
+        "sha256": "f53191db6642f393b00d190ee9181db9efac2080f0f4a8afda5aeff4085cb260"
+      },
+      "print_region": [
+        66,
+        45,
+        759,
+        1079
+      ],
+      "resize": "Pillow Lanczos",
+      "mean_abs_error": 0.0,
+      "peak_error": 0
+    },
+    {
+      "family": "Lot",
+      "master": {
+        "path": "/home/cap/deliveries/hypertext/format-preview/whole-face-01/review/templates/lots/Lot_Back.png",
+        "sha256": "f22ee2ddb22eed471be380dde1390337f62df552b77e03d6148bd9e12d00839c"
+      },
+      "print": {
+        "path": "/home/cap/deliveries/hypertext/parchment-20261215/Parchment/Upload/Lots/Parchment-Lot-Back.png",
+        "sha256": "8adbed05bb7a23991bf47672c9bbaf8688e2e4c84aa71ca226a2942ebc699297"
+      },
+      "print_region": [
+        66,
+        45,
+        759,
+        1079
+      ],
+      "resize": "Pillow Lanczos",
+      "mean_abs_error": 0.0,
+      "peak_error": 0
+    }
+  ]
+}

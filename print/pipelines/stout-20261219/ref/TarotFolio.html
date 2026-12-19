@@ -1,0 +1,559 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta property="fb:admins" content="1647395831">
+    <meta name="p:domain_verify" content="9efcf3f7cb2724f7ee3a402d50757889"/>
+    <meta name="google-site-verification" content="y2WGepzlUDyTkzKhLv0BdoHS387JKtv3e2IsWnv1w_Y">
+    <meta name="google-site-verification" content="aOjW51R2Ev8qeHwmIHI0sCKE2IN5yJcZp2bR9H6Dgew">
+    <meta name="msvalidate.01" content="9CECAFF79940E766AC5222FB3105F124">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/icons/favicon.ico" />
+    <link rel="icon" type="image/png" href="/icons/16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="/icons/32x32.png?v=2" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/icons/96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="/icons/128x128.png" sizes="128x128" />
+    <link rel="icon" type="image/png" href="/icons/196x196.png" sizes="196x196" />
+    <link rel="apple-touch-icon" href="/icons/180x180.png">
+    <link rel="search" type="application/opensearchdescription+xml" title="The Game Crafter" href="/osd.xml?version=2" />
+    <script src="https://kit.fontawesome.com/22e7c39098.js" crossorigin="anonymous"></script>
+
+  <link type="text/css" rel="stylesheet" href="https://unpkg.com/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+<link type="text/css" rel="stylesheet" href="https://unpkg.com/bootstrap-vue@2.19.0/dist/bootstrap-vue.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
+<link type="text/css" rel="stylesheet" href="/tgc6/css/main.css?v=53">
+
+
+  <meta charset="UTF-8">
+  
+  
+  <meta property="og:title" content="Tarot Folio Set">
+  <meta property="og:type" content="item">
+  <meta property="og:url" content="https://www.thegamecrafter.com/make/products/TarotFolio">
+  <meta property="og:image" content="https://www.thegamecrafter.com/product-images/TarotFolio.jpg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/instantsearch.js/2.6.3/instantsearch.min.css">
+
+  <title>Tarot Folio Set</title>
+</head>
+<body class="bodybkg">
+
+<div id="sitenav">
+    <div class="sitenavbkg">
+        <form @submit.prevent="redirect_search()">
+            <nav class="sitenavtop navbar navbar-expand-sm navbar-dark pb-0">
+                <b-navbar-toggle target="sitenavcollapse"></b-navbar-toggle>
+                <a class="navbar-brand" href="/"><img src="/tgc6/img/brandlogo.png" alt="The Game Crafter Logo" title="The Game Crafter"></a>
+                <div class="d-sm-none position-relative">
+                    <shufflewick-nav style="position: absolute; right: 100%; top: 50%; transform: translateY(-50%);"></shufflewick-nav>
+                    <a class="navcart nav-link" href="/cart"><i class="fas fa-shopping-cart" style="font-size: 150%"></i><span class="sr-only">Cart</span></a>
+                </div>
+                <div class="navbar-nav w-100">
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <b-dropdown :text="searchbar.current.label">
+                                <template v-for="dept in departments" v-if="dept.search"><b-dropdown-item @click="set_search_and_redirect(dept)">{{dept.label}}</b-dropdown-item></template>
+                            </b-dropdown>
+                        </div>
+                        <input class="form-control" id="search_query" type="search" placeholder="Search" aria-label="Search" v-model="query">
+                        <div class="input-group-append">
+                            <button class="btn btn-success" @click.prevent="redirect_search()" aria-label="Search"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div id="navad" class="d-none d-sm-inline-block ml-2">
+                    
+                        <a class="hovergreen" href="/warehouse" title="Warehouse - 3PL for your publishing business"><img src="/warehouse/brand.png" style="filter:invert(1)" alt="TGC Warehouse"></a>
+                    
+                </div>
+            </nav>
+        </form>
+
+
+        <nav class="sitenavbottom navbar navbar-expand-sm navbar-dark pt-0">
+            <b-collapse is-nav id="sitenavcollapse">
+                <ul class="navbar-nav mr-auto">
+                    <b-nav-item-dropdown text="Shop" class="px-2">
+                        <template v-for="dept in departments"><b-dropdown-item @mouseover.native="overnav(dept)" @mouseout.native="overnav(null)" :href="dept.url ? dept.url : '/'+dept.id">{{dept.label}}</b-dropdown-item></template>
+                    </b-nav-item-dropdown>
+                    <b-nav-item-dropdown text="Make" class="mx-1">
+                        
+
+                        
+                            <b-dropdown-item href="/make/getting-started">Getting Started</b-dropdown-item>
+                        
+                            <b-dropdown-item href="/make/products">Products</b-dropdown-item>
+                        
+                            <b-dropdown-item href="/make/pricing">Pricing</b-dropdown-item>
+                        
+                            <b-dropdown-item href="/make#services">Services</b-dropdown-item>
+                        
+                        <b-dropdown-divider></b-dropdown-divider>
+                        
+
+                        <b-dropdown-group header="My Creations">
+                            
+                                <b-dropdown-item class="mr-3" href="/make/games">Games</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/make/playingcards">Playing Cards</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/make/design-assets">Design Assets</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/make/designers">Designers</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/make/coupons">Coupons</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/make/sales">Sales</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/account/payout">Payouts</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/concierge">Concierge</b-dropdown-item>
+                            
+                                <b-dropdown-item class="mr-3" href="/warehouse">Warehouse</b-dropdown-item>
+                            
+                        </b-dropdown-group>
+                    </b-nav-item-dropdown>
+                    <li class="nav-item px-2 d-sm-none d-md-block">
+                        <a class="nav-link" href="http://news.thegamecrafter.com">News</a>
+                    </li>
+                    <li class="nav-item px-2">
+                        <a class="nav-link" href="/community">Community</a>
+                    </li>
+                    <li class="nav-item px-2 d-sm-none d-md-block">
+                        <a class="nav-link" href="https://help.thegamecrafter.com">Help</a>
+                    </li>
+                    <li class="nav-item px-2 d-sm-none d-lg-block">
+                        <a class="nav-link" href="/dotd">Deal of the Day</a>
+                    </li>
+                    <li class="nav-item px-2 d-sm-none d-lg-block">
+                        <a class="nav-link" href="/crowdsales">Crowd Sales</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ml-auto">
+                    <b-nav-item-dropdown right class="px-2">
+                        <template slot="button-content"><i class="fas fa-user" style="font-size: 150%"></i><span class="d-sm-none d-xl-inline" v-pre> Not Signed In</span></template>
+                            
+                                
+                                
+                                    <b-dropdown-item href="/login?redirect_after=%2Fmake%2Fproducts%2FTarotFolio">Sign In</b-dropdown-item>
+                                
+                            
+                              <b-dropdown-item href="/account/overview">Your Account</b-dropdown-item>
+                              <b-dropdown-item href="/account/receipts">Your Orders</b-dropdown-item>
+                              <b-dropdown-item href="/account/wishlists">Your Lists</b-dropdown-item>
+                            
+                    </b-nav-item-dropdown>
+                    <li class="nav-item d-none d-sm-block">
+                        <shufflewick-nav></shufflewick-nav>
+                    </li>
+                    <li class="nav-item d-none d-sm-block">
+                        <a id="navbarcart" class="nav-link" href="/cart"><i class="fas fa-shopping-cart" style="font-size: 150%"></i><span class="sr-only">Cart</span></a>
+                    </li>
+                </ul>
+            </b-collapse>
+        </nav>
+    </div>
+    <flynav :state.sync="flynav"></flynav>
+
+</div>
+
+
+
+
+
+
+<div id="app">
+  
+
+
+
+<div class="container-fluid p-0">
+  <b-navbar type="dark" variant="secondary" toggleable="md">
+    <b-navbar-brand>Make</b-navbar-brand>
+    <b-navbar-toggle target="makenav"></b-navbar-toggle>
+    <b-collapse is-nav id="makenav">
+      <b-navbar-nav>
+        
+            <b-nav-item class="mr-3" href="/make/getting-started">Getting Started</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/products">Products</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/pricing">Pricing</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make#services">Services</b-nav-item>
+        
+      </b-navbar-nav>
+    </b-collapse>
+  </b-navbar>
+  <b-navbar type="dark" variant="secondary" class="border-top border-dark" toggleable="md">
+    <b-navbar-brand>My Creations</b-navbar-brand>
+    <b-navbar-toggle target="mynav"></b-navbar-toggle>
+    <b-collapse is-nav id="mynav">
+      <b-navbar-nav>
+        
+            <b-nav-item class="mr-3" href="/make/games">Games</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/playingcards">Playing Cards</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/design-assets">Design Assets</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/designers">Designers</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/coupons">Coupons</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/make/sales">Sales</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/account/payout">Payouts</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/concierge">Concierge</b-nav-item>
+        
+            <b-nav-item class="mr-3" href="/warehouse">Warehouse</b-nav-item>
+        
+      </b-navbar-nav>
+    </b-collapse>
+  </b-navbar>
+</div>
+
+
+
+
+  <div class="container-fluid p-0">
+      <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="/make/products">Products</a></li>
+              <li class="breadcrumb-item"><a href="/make/products?menu[category]=Books">Books</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Tarot Folio Set</li>
+              
+          </ol>
+      </nav>
+  </div>
+
+  <div class="container-fluid">
+    <h1>Tarot Folio Set </h1>
+
+    
+
+    <div class="row">
+
+      <div class="col-md-6 col-lg-4">
+        
+        <div id="product-tour-details">
+          <product-description :product="product"></product-description>
+        </div>
+        <div id="product-tour-photo">
+          <product-media :product="product"></product-media>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+
+        <div id="product-tour-templates">
+          <product-templates :product="product"></product-templates>
+        </div>
+
+        <div id="product-tour-specs">
+        <product-pricing :product="product"></product-pricing>
+
+        <product-bulk-pricing :product="product"></product-bulk-pricing>
+        
+        <product-stats :product="product"></product-stats>
+        </div>
+
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+
+        <product-notes :product="product" :group="group"></product-notes>
+
+
+        <h3>Other Books</h3>
+        <ul class="list-group">
+          <li v-for="other in other_products" v-if="other.category == product.category && other.public" class="list-group-item d-flex justify-content-between align-items-center">
+            <a :href="other.view_uri">{{ other.name }}</a>
+            <product-dimensions :dimensions="other.finished_dimensions"></product-dimensions>
+          </li>
+        </ul>
+        <div  class="mt-3"><a href="/make/products">&laquo; Other Products</a></div>
+      </div>
+
+    </div>
+
+    <ais-instant-search index-name="products" v-bind:search-client="gut_search">
+        <ais-configure :distinct="true" :hits-per-page.camel="6" :filters.camel="gut_filters"></ais-configure>
+        <ais-hits>
+        <div slot-scope="{ items }" v-show="items.length" id="topofgut">
+            <h3>Games Using This</h3>
+            <div class="row">
+                <b-col class="pb-3" cols="6" md="4" lg="3" xl="2" v-for="item in items" :key="item.objectID">
+                    <shop-ad :item="item" department_name="" department_uri_part=""></shop-ad>
+                </b-col>
+            </div>
+        </div>
+        </ais-hits>
+        <search-pager scrollto="topofgut"></search-pager>
+    </ais-instant-search>
+
+    <br>
+  </div>
+</div>
+
+
+
+
+<div id="sitefooter">
+    <a href="#sitenav" class="footbelt d-block p-3 text-center">Back to top</a>
+    <div class="footer px-4 pt-2 pb-4">
+        <div class="row">
+            <div class="col-md">
+                <div class="h5 mt-3">Shop Games</div>
+                <ul class="nav flex-column">
+                  <li><a href="/board-games">Board Games</a></li>
+                  <li><a href="/card-games">Card Games</a></li>
+                  <li><a href="/dice-games">Dice Games</a></li>
+                  <li><a href="/playing-cards">Playing Cards</a></li>
+                    <li><a href="/rpgs">RPGs</a></li>
+                    <li><a href="/self-improvement">Self Improvement</a></li>
+                    <li><a href="/tarot">Tarot and Oracles</a></li>
+                    <li><a href="/wargames">Wargames</a></li>
+                </ul>
+            </div>
+            <div class="col-md">
+                <div class="h5 mt-3">Up Your Game</div>
+                <ul class="nav flex-column">
+                    <li><a href="/game-upgrades">Game Upgrades</a></li>
+                    <li><a href="/game-pieces">Game Pieces</a></li>
+                    <li><a href="/game-accessories">Game Accessories</a></li>
+                </ul>
+                <div class="h5 mt-3">Deals</div>
+                <ul class="nav flex-column">
+                    <li><a href="/dotd">Deal of the Day</a></li>
+                    <li><a href="/bargains">Bargain Bin</a>
+                    <li><a href="/parts?toggle[on_sale]=true">Clearance Items</a>
+                  <li><a href="/gift-certificates">Gift Certificates</a></li>
+                  <li><a href="/crowdsales">Crowd Sales</a></li>
+                </ul>
+            </div>
+            <div class="col-md">
+                <div class="h5 mt-3">Design A Game</div>
+                <ul class="nav flex-column">
+                    <li><a href="/make/getting-started">Getting Started</a></li>
+                    <li><a href="/design-assets">Game Design Assets</a></li>
+                    <li><a href="/make/products">Available Printed Components</a></li>
+                    <li><a href="/make/pricing">Game Component Pricing</a></li>
+                    <li><a href="/make/games">Your Games</a></li>
+                </ul>
+                <div class="h5 mt-3">Make Money With Us</div>
+                <ul class="nav flex-column">
+                  <li>
+                    <a href="https://help.thegamecrafter.com/article/367-selling-your-game">Sell Games</a>
+                  </li>
+                  <li>
+                    <a href="https://help.thegamecrafter.com/article/297-game-design-asset-shop-artist-faq">Sell Game Design Assets</a>
+                  </li>
+                  <li>
+                    <a href="https://help.thegamecrafter.com/article/369-sell-game-upgrades">Sell Game Upgrades</a>
+                  </li>
+                </ul>
+            </div>
+            <div class="col-md">
+                <div class="h5 mt-3">Let Us Help You</div>
+                <ul class="nav flex-column">
+                    <li><a href="/account">Your Account</a></li>
+                    <li><a href="/account/receipts">Your Orders</a></li>
+                    <li><a onclick="Beacon('toggle');">Free Support</a></li>
+                    <li><a href="/concierge">Premium Support</a></li>
+                    <li><a href="/shipping">Shipping Methods</a></li>
+                    <li><a href="https://www.facebook.com/groups/TGC.designer.discussion/">Forum</a></li>
+                    <li><a href="https://help.thegamecrafter.com">Help</a></li>
+                </ul>
+
+                <div class="h5 mt-3">Production</div>
+                <ul class="nav flex-column">
+                    <li><a href="/status">Current Status</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="footcuff p-3">
+        <ul class="nav justify-content-center my-3 social">
+            <li class="nav-item"><a class="nav-link tumblr" target="_blank" href="http://news.thegamecrafter.com" title="Follow The Game Crafter on Tumblr" alt="The Game Crafter Tumblr Icon"><span class="sr-only">Tumblr</span><i class="fab fa-tumblr"></i></a></li>
+            <li class="nav-item"><a class="nav-link rss" target="_blank" href="http://news.thegamecrafter.com/rss" title="Follow The Game Crafter on RSS" alt="The Game Crafter RSS Icon"><span class="sr-only">RSS Feed</span><i class="fas fa-rss-square"></i></a></li>
+            <li class="nav-item"><a class="nav-link facebook" target="_blank" href="https://www.facebook.com/thegamecrafter" title="Follow The Game Crafter on Facebook" alt="The Game Crafter Facebook Icon"><span class="sr-only">Facebook</span><i class="fab fa-facebook-square"></i></a></li>
+            <li class="nav-item"><a class="nav-link bluesky" target="_blank" href="https://bsky.app/profile/thegamecrafter.bsky.social" title="Follow The Game Crafter on BlueSky" alt="The Game Crafter BlueSky Icon"><span class="sr-only">Facebook</span><i class="fa-brands fa-bluesky"></i></a></li>
+            <li class="nav-item"><a class="nav-link facebook" target="_blank" href="https://www.facebook.com/groups/TGC.designer.discussion/" title="Join the discussion on our official Facebook group" alt="The Game Crafter Facebook Group Icon"><span class="sr-only">Facebook Group</span><i class="fab fa-facebook-f"></i></a></li>
+            <li class="nav-item"><a class="nav-link youtube" target="_blank" href="https://youtube.com/thegamecrafter" title="Subscribe to The Game Crafter on YouTube" alt="The Game Crafter YouTube Icon"><span class="sr-only">YouTube</span><i class="fab fa-youtube"></i></a></li>
+            <li class="nav-item"><a class="nav-link instagram" target="_blank" href="https://www.instagram.com/thegamecrafter/" title="Follow The Game Crafter on Instagram" alt="The Game Crafter Instagram Icon"><span class="sr-only">Instagram</span><i class="fab fa-instagram"></i></a></li>
+            <li class="nav-item"><a class="nav-link discord" target="_blank" href="https://discord.gg/zA8gCrF" title="Join the discussion on our Discord server" alt="The Game Crafter Discord Icon"><span class="sr-only">Discord</span><i class="fab fa-discord"></i></a></li>
+            <li class="nav-item"><a class="nav-link reddit" target="_blank" href="https://reddit.com/r/TheGameCrafter/" title="Join the discussion on our official subreddit" alt="The Game Crafter Reddit Icon"><span class="sr-only">Reddit</span><i class="fab fa-reddit"></i></a></li>
+            <li class="nav-item"><a class="nav-link pintrest" target="_blank" href="https://www.pinterest.com/thegamecrafter" title="Follow The Game Crafter on Pinterest" alt="The Game Crafter Pinterest Icon"><span class="sr-only">Pinterest</span><i class="fab fa-pinterest-p"></i></a></li>
+            <li class="nav-item"><a class="nav-link tiktok" target="_blank" href="https://youtube.com/thegamecrafter" title="Subscribe to The Game Crafter on TikTok" alt="The Game Crafter TikTok Icon"><span class="sr-only">TikTok</span><i class="fab fa-tiktok"></i></a></li>
+        </ul>
+
+        <div class="row my-3">
+            <div class="col my-auto d-none d-sm-block">
+                <ul class="nav flex-column text-right">
+                <li><a href="/announcements">Announcements</a></li>
+                <li><a href="/arttest">Art Tests</a></li>
+                <li><a href="/auction">Auctions</a></li>
+                <li><a href="/contests">Contests</a></li>
+                <li><a href="http://news.thegamecrafter.com/tagged/hall-of-fame">Hall of Fame</a></li>
+                <li><a href="/newsletter">Newsletter</a></li>
+                <li><a href="http://thegamecrafter.libsyn.com">Podcast</a></li>
+                <li><a href="/ideas">Site Ideas</a></li>
+                </ul>
+            </div>
+            <div class="col my-auto text-center">
+                <a href="/"><img class="img-fluid ml-auto mr-auto" src="/tgc6/img/circlelogo.png" alt="TGC Logo" title="The Game Crafter"></a>
+            </div>
+            <div class="col my-auto">
+                <ul class="nav flex-column">
+                 <li><a href="http://help.thegamecrafter.com/article/148-about-us">About Us</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/152-history">History</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/14-contact-tgc">Contact Us</a></li>
+                 <li><a href="/apply">Join Us</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/154-promote-tgc">Promote Us</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/157-thanks">Thanks</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/150-developer-api">Developer API</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/156-terms">Terms of Use</a></li>
+                 <li><a href="http://help.thegamecrafter.com/article/153-privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-3">
+            &copy; 2009-{{year}} The Game Crafter, LLC. All rights reserved.
+        </div>
+
+    </div>
+</div>
+
+<div id="sitewidebuttons">
+    <a class="btn btn-success btn-sm" target="_new" href="https://discord.gg/zA8gCrF" title="Open Discord"><i class="fab fa-discord"></i> Community Chat</a>
+</div>
+
+<script src="https://www.shufflewick.com/nav.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/npm/vue@2.6.12/dist/vue.min.js"></script>
+<script src="https://unpkg.com/bootstrap-vue@2.19.0/dist/bootstrap-vue.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vue2-filters@0.3.0/dist/vue2-filters.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lodash@4.17.10/lodash.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qs@6.5.2/dist/qs.js"></script>
+<script src="https://unpkg.com/axios@0.18.0/dist/axios.min.js"></script>
+<script src="/wing.vue.js?v=83"></script>
+<script src="/tgc6/js/tgc.vue.js?v=84"></script>
+
+
+<script>
+    tgc.sitenav.init({ 
+        float_cart : false
+    });
+</script>
+
+
+
+
+<script src="//geoip-js.com/js/apis/geoip2/v2.1/geoip2.js" type="text/javascript"></script>
+<script src="/tgc6/js/eugdprprefs.js?v=10" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+    eugdprprefs.init({
+        id : '',
+        real_name : '',
+        email : '',
+        username : '',
+        can_use_facebook_beacon : 1,
+        can_use_pinterest_beacon : 1,
+        can_use_google_analytics : 1,
+        can_use_helpscout_beacon : 1,
+    });
+</script>
+
+
+
+
+
+<script type="text/x-template" id="game-page-tour-template">
+    <div :class="{'mb-3':scopeId}" v-if="tour_steps.length">
+        <button v-if="scopeId" type="button" class="btn btn-link game-tour-link p-0" ref="tour_trigger" :disabled="tour_waiting" @click="open_tour">Tour This</button>
+        <p v-if="tour_waiting" class="text-muted mt-2" role="status">Waiting for the component search to load…</p>
+        <b-popover v-if="tour_open && tour_target" :key="tour_target + '-' + tour_index" :target="tour_target" :show="tour_visible" triggers="" :placement="tour_steps[tour_index].placement || 'auto'" :fallback-placement="['right', 'left', 'bottom', 'top']" :boundary="kind === 'proof' ? 'scrollParent' : 'viewport'" :container="container || 'body'" custom-class="game-editor-tour-popover" @shown="tour_shown">
+            <template v-slot:title>{{tour_steps[tour_index].title}}</template>
+            <div ref="tour_content" tabindex="-1" @keydown.esc.stop.prevent="close_tour">
+                <p>{{tour_steps[tour_index].text}}</p>
+                <div class="border-top pt-3 mt-3 d-flex flex-wrap align-items-center">
+                    <button v-if="tour_index > 0" type="button" class="btn btn-outline-primary mr-2 mb-2" @click="previous_tour">Back</button>
+                    <button v-if="tour_index + 1 < tour_steps.length" type="button" class="btn btn-primary mr-2 mb-2" @click="next_tour">Next</button>
+                    <button type="button" class="btn btn-outline-primary mb-2" @click="close_tour">{{tour_index + 1 === tour_steps.length ? 'Finish Tour' : 'Close Tour'}}</button>
+                </div>
+            </div>
+        </b-popover>
+    </div>
+</script>
+
+<script src="/tgc6/js/game-editor.js?v=119"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.4.0/dist/algoliasearch.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vue-instantsearch@3.2.0/dist/vue-instantsearch.js" integrity="sha256-g2WfQlB3Fi75oVZSZeyIQQtMdR0I/xR5YyNh5b27260=" crossorigin="anonymous"></script>
+
+<script type="text/javascript">
+'use strict';
+new Vue({
+  el:     '#app',
+	data() {
+    var self = this;
+    return {
+      other_products : [{"photo_credit":"Sample","pricing":{"unit":2.6,"bulk":{"quantities":[{"quantity":1,"price":2.6},{"quantity":10,"price":1.8},{"quantity":100,"price":1.32},{"quantity":500,"price":1.12},{"price":0.97,"quantity":1000}],"example":"1 Bridge Folio Set"},"cores":{"method":"","has":0,"part_ids":[]},"extras":{"printing_add_on":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"},"texturizing":{"price":0.25,"crafter_seconds":20,"tm_cost":0.09,"price_per":"sheet"},"uv_coating":{"tm_cost":0.19,"crafter_seconds":12,"price":0.25,"price_per":"sheet"},"spot_gloss":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0}},"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"setup":{"price":0,"crafter_seconds":45,"tm_cost":"0.0020"},"margin_of_error":0.1,"linear_inches":{"tm_cost":0,"price":0,"crafter_seconds":0},"sheets":{"tm_cost":"0.1513","price":2.6,"crafter_seconds":64}},"category":"Books","create_api":"/api/twosidedset","description":"Folios are documents that fold up into quarters to save space in your box. Bridge Folios are designed specifically to fit into a bridge-size tuck or hook box and have the same folded footprint as a Bridge Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","sides":[{"template":"bridge-folio-face.png","label":"Face","field":"face","mask":"/masks/bridgefolio.png","overlay":"/overlays/bridgefolio-face.png"},{"overlay":"/overlays/bridgefolio-back.png","mask":"/masks/bridgefolio.png","from":{"options":{"child":"Component","parent":"Set"},"field":"back_from"},"field":"back","label":"Back","template":"bridge-folio-back.png"}],"skip_3d_component_button":0,"info":"http://help.thegamecrafter.com/article/496-folios","videos":["0NP9DspL43E"],"uv_coating":0,"sheet_weight":"0.064","identity_class":"TwoSidedSet","shipping_dimensions":{"y":"3.5","z":"0.024","x":"2.25"},"category2":"Unbound","view_uri":"/make/products/BridgeFolio","spot_gloss":0,"can_manufacture":1,"texturizing":0,"finished_size":"9.0 x 3.5 in","proofing":{"back_overlay":1,"do_not_mirror_overlay":1},"group":"folios","is_custom":0,"finished_dimensions":{"y":"3.5","z":"0.024","x":"9.0"},"is_gloss_layered":0,"name":"Bridge Folio Set","is_mix_n_match":0,"size":"2775x1125","flip_along":"horizontal","count_per_sheet":2,"no_surfacing_options":1,"is_book":0,"relationship":"bridgefolio","count_per_slug":1,"child":{"create_api":"/api/twosided","class":"TwoSided","parent_id":"set_id","relationship":"members","weight":"0.1120","name":"Bridge Folio"},"photo_credit_link":"#","is_lasered":0,"templates":{"PNG (Back)":"bridge-folio-back.png","PNG (Face)":"bridge-folio-face.png","SVG (Back)":"bridge-folio-back.svg","SVG (Face)":"bridge-folio-face.svg"},"notes":"Bridge Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","identity":"BridgeFolio","cut_type":"steel","material":"148gsm paper folded","mix_n_match_slug_size":"","public":1},{"group":"perfectboundbooks","is_custom":0,"texturizing":1,"page_count":200,"finished_size":"5.375 x 8.375 in","proofing":{},"is_mix_n_match":0,"size":"1725x2625","finished_dimensions":{"z":0.52972,"x":8.388,"y":"5.375"},"name":"Digest Perfect Bound Book","is_gloss_layered":0,"count_per_sheet":4,"flip_along":"none","no_surfacing_options":0,"count_per_slug":1,"is_book":1,"relationship":"digestperfectboundbooks","notes":" Covers are printed full color on 12pt card stock. The first two pages will be the exterior and interior front covers of the book. The last two pages will become the interior and exterior back cover of the book; for this reason your book should have an even number of pages if you want an exterior back cover. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. The full page count includes the cover pages. Covers of Perfect Bound Books may have UV and/or linen texture applied to them.","identity":"DigestPerfectBoundBook","child":{"class":"PerfectBoundBookPage","create_api":"/api/perfectboundbookpage","parent_id":"book_id","relationship":"pages","weight":"0.544","name":"Page"},"photo_credit_link":"https://www.thegamecrafter.com/games/meeplebytes-visual-book","is_lasered":0,"templates":{"PNG (Back Exterior Cover)":"PerfectBoundBookDigest-BackExteriorCover.png","PNG (Spine)":"PerfectBoundBookDigest-Spine.png","PNG (Front Exterior Cover)":"PerfectBoundBookDigest-FrontExteriorCover.png","PNG (Even Numbered Page)":"PerfectBoundBookDigest-EvenNumberedPage.png","PNG (Odd Numbered Page)":"PerfectBoundBookDigest-OddNumberedPage.png"},"cut_type":"steel","material":"148gsm paper glue bound to a 12pt card stock cover","mix_n_match_slug_size":"","max_page_count":200,"public":1,"cover_thickness":"0.013","create_api":"/api/perfectboundbook","category":"Books","photo_credit":"Meeplebytes","pricing":{"sheets":{"tm_cost":"0.2219","price":0.59,"crafter_seconds":"38"},"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0},"margin_of_error":0.1,"sides":{"price":0,"crafter_seconds":0,"tm_cost":0},"setup":{"tm_cost":"0.5477","price":5.55,"crafter_seconds":200},"extras":{"uv_coating":{"price_per":"unit","price":0.25,"crafter_seconds":12,"tm_cost":0.19},"spot_gloss":{"price_per":"side","tm_cost":0,"price":0,"crafter_seconds":0},"texturizing":{"crafter_seconds":20,"price":0.25,"tm_cost":0.09,"price_per":"unit"},"printing_add_on":{"price_per":"side","tm_cost":0,"price":0,"crafter_seconds":0}},"cores":{"part_ids":[],"has":0,"method":""},"bulk":{"example":"1 Digest Perfect Bound Book with 40 pages","quantities":[{"price":11.45,"quantity":1},{"quantity":10,"price":10.45},{"price":8.64,"quantity":100},{"price":7.39,"quantity":500},{"quantity":1000,"price":6.47}]},"unit":11.45},"description":"A perfect bound book designed specifically for the Medium Stout Boxes. The covers are made from 12pt card stock and the pages are made from high quality letter stock. A perfect bound book with 200 pages would be 1.05 inches thick. Books with covers that are glued together at the spine.","skip_3d_component_button":1,"sides":[{"mask":"/masks/digestperfectboundbook.png","overlay":"/overlays/digestperfectboundbookpage.png","template":null,"label":"Face","field":"face"},{"field":"back","template":null,"label":"Back","mask":"/masks/digestperfectboundbook.png","overlay":"/overlays/digestperfectboundbookpage.png"}],"spine_dimensions":{"y":2625,"x":225},"info":"https://help.thegamecrafter.com/article/468-setting-up-a-spine","uv_coating":1,"sheet_weight":"0.544","videos":["L7KYFIRpfkk"],"identity_class":"PerfectBoundBook","shipping_dimensions":{"x":8.388,"z":0.52972,"y":"5.375"},"view_uri":"/make/products/DigestPerfectBoundBook","min_page_count":"40","spot_gloss":0,"category2":"Perfect Bound","can_manufacture":1},{"can_manufacture":1,"category2":"Unbound","view_uri":"/make/products/Document","spot_gloss":0,"shipping_dimensions":{"y":"8.5","z":"0.011","x":"3.5"},"identity_class":"Document","uv_coating":0,"info":"https://help.thegamecrafter.com/article/89-documents","skip_3d_component_button":1,"sides":[{"field":"face","template":"document.png","label":"Face","mask":"/masks/document.png","overlay":"/overlays/document.png"},{"overlay":"/overlays/document.png","mask":"/masks/document.png","field":"back","label":"Back","template":"document.png"}],"description":"Documents are an inexpensive way to add printed rules to your game. Check out booklets for a more professional option. Use Downloadable Files for a way to make your rules available electronically. The items in this category do not fit into any other category.","photo_credit":"Noueni","pricing":{"cores":{"method":"","has":0,"part_ids":[]},"unit":0.91,"bulk":{"quantities":[{"quantity":1,"price":1.82},{"quantity":10,"price":1.62},{"price":1.33,"quantity":100},{"quantity":500,"price":1.12},{"price":0.99,"quantity":1000}],"example":"1 Document with 2 pages (1 sheet)"},"sheets":{"crafter_seconds":"47","price":1.82,"tm_cost":"0.0945"},"linear_inches":{"tm_cost":0,"crafter_seconds":0,"price":0},"margin_of_error":0.1,"extras":{"printing_add_on":{"tm_cost":0,"crafter_seconds":0,"price":0,"price_per":"side"},"spot_gloss":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0},"uv_coating":{"tm_cost":0.19,"crafter_seconds":12,"price":0.25,"price_per":"sheet"},"texturizing":{"crafter_seconds":20,"price":0.25,"tm_cost":0.09,"price_per":"sheet"}},"setup":{"tm_cost":0,"price":0,"crafter_seconds":"30"},"sides":{"tm_cost":0,"crafter_seconds":0,"price":0}},"category":"Books","create_api":"/api/document","public":1,"weight":"0.21","cut_type":"steel","mix_n_match_slug_size":"","material":"148gsm paper","photo_credit_link":"https://www.thegamecrafter.com/games/noueni","templates":{"Word":"document.doc","PNG":"document.png","PDF":"document.pdf","Open Office":"document.odt"},"is_lasered":0,"notes":"Documents are not printed full bleed, nor are they stapled. Documents always flip along the long edge of the page. It is also important to note that the pages will be Z-folded. For smaller boxes, there will be additional folds. In a tuck box, a 1 page folded document takes up the space of 9 cards. Documents are printed double-sided in full color. There is no discount for black and white documents.","identity":"Document","is_book":0,"relationship":"documents","count_per_slug":1,"no_surfacing_options":1,"flip_along":"none","count_per_sheet":2,"finished_dimensions":{"z":0.011,"x":"8.5","y":"11"},"name":"Document","is_gloss_layered":0,"is_mix_n_match":0,"size":"2550x3300","texturizing":0,"finished_size":"8.5 x 11 in","proofing":{},"group":"misc","is_custom":0},{"flip_along":"none","count_per_sheet":4,"no_surfacing_options":1,"texturizing":0,"finished_size":"8 x 10 in","proofing":{},"group":"booklets","is_custom":0,"finished_dimensions":{"z":0.003,"x":"8","y":"10"},"name":"Jumbo Booklet","is_gloss_layered":0,"size":"2475x3075","is_mix_n_match":0,"cut_type":"steel","material":"148gsm paper folded and stapled in the middle","mix_n_match_slug_size":"","public":1,"max_page_count":40,"is_book":1,"relationship":"jumbobooklets","count_per_slug":1,"child":{"relationship":"pages","parent_id":"booklet_id","create_api":"/api/bookletpage","class":"BookletPage","name":"Page","weight":"0.544"},"photo_credit_link":"https://www.thegamecrafter.com/games/adventure-realms1","is_lasered":0,"templates":{"SVG (20 pages)":"jumbo-booklet 20pg.svg","Illustrator (40 pages)":"jumbo-booklet 40pg.ai","Photoshop (40 pages)":"jumbo-booklet 40pg.psd","InDesign (40 pages)":"jumbo-booklet 40pg.indd","Photoshop (20 pages)":"jumbo-booklet 20pg.psd","PNG (40 pages)":"jumbo-booklet 40pg.png","PNG (20 pages)":"jumbo-booklet 20pg.png","Illustrator (20 pages)":"jumbo-booklet 20pg.ai","InDesign (20 pages)":"jumbo-booklet 20pg.indd","SVG (40 pages)":"jumbo-booklet 40pg.svg"},"notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","identity":"JumboBooklet","sides":[{"overlay":"/overlays/jumbobookletpage.png","mask":"/masks/jumbobooklet.png","field":"image","label":"Image","template":null}],"skip_3d_component_button":1,"info":"http://help.thegamecrafter.com/article/80-booklets","photo_credit":"Adventure Realms","pricing":{"cores":{"method":"","has":0,"part_ids":[]},"bulk":{"quantities":[{"quantity":1,"price":2.06},{"quantity":10,"price":1.84},{"price":1.5,"quantity":100},{"quantity":500,"price":1.27},{"quantity":1000,"price":1.1}],"example":"1 Jumbo Booklet with 4 pages"},"unit":2.06,"margin_of_error":0.1,"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"setup":{"tm_cost":"0.00","crafter_seconds":72,"price":1.45},"extras":{"printing_add_on":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"},"texturizing":{"tm_cost":0.09,"price":0.25,"crafter_seconds":20,"price_per":"sheet"},"spot_gloss":{"tm_cost":0,"crafter_seconds":0,"price":0,"price_per":"side"},"uv_coating":{"crafter_seconds":12,"price":0.25,"tm_cost":0.19,"price_per":"sheet"}},"sheets":{"tm_cost":"0.2219","crafter_seconds":"0","price":0.61},"linear_inches":{"crafter_seconds":0,"price":0,"tm_cost":0}},"create_api":"/api/booklet","category":"Books","description":"A saddle-stitched booklet designed specifically for the Large Retail or Large Stout Boxes. Saddle stitched manuals.","category2":"Saddle-Stitch","spot_gloss":0,"view_uri":"/make/products/JumboBooklet","can_manufacture":1,"videos":["JDsK0j6dKMA","8x787qzRJ_8"],"sheet_weight":"0.544","uv_coating":0,"identity_class":"Booklet","shipping_dimensions":{"x":"8","z":"0.003","y":"10"}},{"videos":["SyIDKQ9FtL0"],"uv_coating":1,"sheet_weight":"0.4900","shipping_dimensions":{"y":"10","x":9.36023622047244,"z":0.846456692913386},"identity_class":"CoilBook","category2":"Coil Bound","min_page_count":"4","view_uri":"/make/products/JumboCoilBook","spot_gloss":0,"can_manufacture":1,"coils":[{"max_pages":80,"coil":"10mm","min_pages":0},{"min_pages":81,"max_pages":180,"coil":"13mm"},{"max_pages":200,"coil":"18mm","min_pages":181}],"photo_credit":"Mountain Dice","pricing":{"margin_of_error":0.1,"extras":{"printing_add_on":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0},"uv_coating":{"price_per":"unit","tm_cost":0.19,"crafter_seconds":12,"price":0.25},"spot_gloss":{"price_per":"side","crafter_seconds":0,"price":0,"tm_cost":0},"texturizing":{"price_per":"unit","tm_cost":0.09,"crafter_seconds":20,"price":0.25}},"setup":{"tm_cost":"0.7502","crafter_seconds":215,"price":6.45},"sides":{"price":0,"crafter_seconds":0,"tm_cost":0},"sheets":{"tm_cost":"0.2219","price":0.89,"crafter_seconds":"50"},"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0},"cores":{"part_ids":[],"has":0,"method":""},"unit":7.34,"bulk":{"example":"1 Jumbo Coil Book with 4 pages","quantities":[{"quantity":1,"price":7.34},{"price":6.5,"quantity":10},{"quantity":100,"price":5.37},{"price":4.56,"quantity":500},{"price":3.94,"quantity":1000}]}},"category":"Books","create_api":"/api/coilbook","description":"A coil-bound book designed specifically for the Large Retail or Large Stout Boxes. The covers are made from 12pt card stock and the pages are made from high quality letter stock, bound with a black plastic coil. A Jumbo Coil Book with 200 pages would be 0.85 inches thick.","skip_3d_component_button":1,"sides":[{"mask":"/masks/jumbocoilbook.png","overlay":"/overlays/jumbocoilbookpage.png","template":null,"label":"Face","field":"face"},{"template":null,"label":"Back","field":"back","mask":"/masks/jumbocoilbook.png","overlay":"/overlays/jumbocoilbookpage.png"}],"info":"https://help.thegamecrafter.com/article/89-documents","is_book":1,"relationship":"jumbocoilbooks","count_per_slug":1,"child":{"name":"Page","weight":"0.4900","relationship":"pages","parent_id":"book_id","create_api":"/api/coilbookpage","class":"CoilBookPage"},"photo_credit_link":"https://www.thegamecrafter.com/games/mountain-dice","templates":{"PNG (Even Numbered Page)":"JumboCoilBoundBook-EvenNumberedPage.png","PNG (Odd Numbered Page)":"JumboCoilBoundBook-OddNumberedPage.png"},"is_lasered":0,"notes":" Covers are printed full color on 12pt card stock. The first two pages will be the exterior and interior front covers of the book. The last two pages will become the interior and exterior back cover of the book; for this reason your book should have an even number of pages if you want an exterior back cover. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. The full page count includes the cover pages. Covers of Coil Books may have UV and/or linen texture applied to them.","identity":"JumboCoilBook","cut_type":"steel","material":"148gsm paper, punched, and bound with a plastic coil","mix_n_match_slug_size":"","public":1,"cover_thickness":"0.013","max_page_count":200,"texturizing":1,"page_count":200,"proofing":{},"finished_size":"8.25 x 10 in","group":"coilbooks","is_custom":0,"finished_dimensions":{"y":"10","x":9.36023622047244,"z":0.846456692913386},"is_gloss_layered":0,"name":"Jumbo Coil Book","size":"2550x3075","is_mix_n_match":0,"flip_along":"none","count_per_sheet":4,"no_surfacing_options":0},{"description":"A saddle-stitched booklet designed specifically for the Medium Stout Box. Saddle stitched manuals.","create_api":"/api/booklet","category":"Books","pricing":{"linear_inches":{"tm_cost":0,"price":0,"crafter_seconds":0},"sheets":{"tm_cost":"0.1670","price":0.46,"crafter_seconds":0},"setup":{"tm_cost":"0.0000","crafter_seconds":72,"price":1.42},"sides":{"tm_cost":0,"crafter_seconds":0,"price":0},"extras":{"texturizing":{"price":0.25,"crafter_seconds":20,"tm_cost":0.09,"price_per":"sheet"},"uv_coating":{"tm_cost":0.19,"crafter_seconds":12,"price":0.25,"price_per":"sheet"},"spot_gloss":{"price_per":"side","crafter_seconds":0,"price":0,"tm_cost":0},"printing_add_on":{"price_per":"side","tm_cost":0,"price":0,"crafter_seconds":0}},"margin_of_error":0.1,"bulk":{"quantities":[{"price":1.88,"quantity":1},{"price":1.7,"quantity":10},{"quantity":100,"price":1.38},{"quantity":500,"price":1.18},{"quantity":1000,"price":1.02}],"example":"1 Large Booklet with 4 pages"},"unit":1.88,"cores":{"has":0,"method":"","part_ids":[]}},"photo_credit":"Oil Town","info":"http://help.thegamecrafter.com/article/80-booklets","skip_3d_component_button":1,"sides":[{"template":null,"label":"Image","field":"image","mask":"/masks/largebooklet.png","overlay":"/overlays/largebookletpage.png"}],"identity_class":"Booklet","shipping_dimensions":{"z":"0.003","x":"5","y":"8"},"sheet_weight":"0.2752","uv_coating":0,"videos":["JDsK0j6dKMA","8x787qzRJ_8"],"can_manufacture":1,"view_uri":"/make/products/LargeBooklet","spot_gloss":0,"category2":"Saddle-Stitch","is_mix_n_match":0,"size":"1575x2475","is_gloss_layered":0,"name":"Large Booklet","finished_dimensions":{"y":"8","z":0.003,"x":"5"},"is_custom":0,"group":"booklets","proofing":{},"finished_size":"5 x 8 in","texturizing":0,"no_surfacing_options":1,"count_per_sheet":4,"flip_along":"none","identity":"LargeBooklet","notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","is_lasered":0,"templates":{"Illustrator (20 pages)":"large-booklet 20pg.ai","SVG (40 pages)":"large-booklet 40pg.svg","InDesign (20 pages)":"large-booklet 20pg.indd","SVG (20 pages)":"large-booklet 20pg.svg","Illustrator (40 pages)":"large-booklet 40pg.ai","Photoshop (40 pages)":"large-booklet 40pg.psd","PNG (40 pages)":"large-booklet 40pg.png","PNG (20 pages)":"large-booklet 20pg.png","InDesign (40 pages)":"large-booklet 40pg.indd","Photoshop (20 pages)":"large-booklet 20pg.psd"},"child":{"create_api":"/api/bookletpage","class":"BookletPage","parent_id":"booklet_id","relationship":"pages","weight":"0.2752","name":"Page"},"photo_credit_link":"https://www.thegamecrafter.com/games/oil-town","count_per_slug":1,"relationship":"largebooklets","is_book":1,"max_page_count":40,"public":1,"material":"148gsm paper folded and stapled in the middle","mix_n_match_slug_size":"","cut_type":"steel"},{"cover_thickness":"0.013","public":1,"max_page_count":200,"material":"148gsm paper glue bound to a 12pt card stock cover","mix_n_match_slug_size":"","cut_type":"steel","templates":{"PNG (Odd Numbered Page)":"PerfectBoundBookLetter-OddNumberedPage.png","PNG (Back Exterior Cover)":"PerfectBoundBookLetter-BackExteriorCover.png","PNG (Front Exterior Cover)":"PerfectBoundBookLetter-FrontExteriorCover.png","PNG (Spine)":"PerfectBoundBookLetter-Spine.png","PNG (Even Numbered Page)":"PerfectBoundBookLetter-EvenNumberedPage.png"},"is_lasered":0,"photo_credit_link":"#","child":{"weight":"0.544","name":"Page","relationship":"pages","parent_id":"book_id","class":"PerfectBoundBookPage","create_api":"/api/perfectboundbookpage"},"identity":"LetterPerfectBoundBook","notes":" Covers are printed full color on 12pt card stock. The first two pages will be the exterior and interior front covers of the book. The last two pages will become the interior and exterior back cover of the book; for this reason your book should have an even number of pages if you want an exterior back cover. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. The full page count includes the cover pages. Covers of Perfect Bound Books may have UV and/or linen texture applied to them.","relationship":"letterperfectboundbooks","is_book":1,"count_per_slug":1,"no_surfacing_options":0,"flip_along":"none","count_per_sheet":4,"is_gloss_layered":0,"name":"Letter Perfect Bound Book","finished_dimensions":{"z":0.52972,"x":8.513,"y":"11"},"size":"2625x3375","is_mix_n_match":0,"proofing":{},"page_count":200,"finished_size":"8.5 x 11 in","texturizing":1,"is_custom":0,"group":"perfectboundbooks","can_manufacture":1,"category2":"Perfect Bound","min_page_count":"40","view_uri":"/make/products/LetterPerfectBoundBook","spot_gloss":0,"shipping_dimensions":{"x":8.513,"z":0.52972,"y":"11"},"identity_class":"PerfectBoundBook","videos":["L7KYFIRpfkk"],"sheet_weight":"0.544","uv_coating":1,"info":"https://help.thegamecrafter.com/article/468-setting-up-a-spine","spine_dimensions":{"y":3375,"x":225},"skip_3d_component_button":1,"sides":[{"field":"face","template":null,"label":"Face","mask":"/masks/letterperfectboundbook.png","overlay":"/overlays/letterperfectboundbookpage.png"},{"template":null,"label":"Back","field":"back","mask":"/masks/letterperfectboundbook.png","overlay":"/overlays/letterperfectboundbookpage.png"}],"description":"A perfect bound book designed specifically for the Large Retail Box. The covers are made from 12pt card stock and the pages are made from high quality letter stock. A perfect bound book with 200 pages would be 1.05 inches thick. Books with covers that are glued together at the spine.","pricing":{"cores":{"part_ids":[],"method":"","has":0},"bulk":{"quantities":[{"quantity":1,"price":12.1},{"price":10.78,"quantity":10},{"price":9,"quantity":100},{"price":7.56,"quantity":500},{"quantity":1000,"price":6.6}],"example":"1 Letter Perfect Bound Book with 40 pages"},"unit":12.1,"sheets":{"crafter_seconds":"38","price":0.59,"tm_cost":"0.2219"},"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0},"margin_of_error":0.1,"setup":{"crafter_seconds":200,"price":6.2,"tm_cost":"0.5477"},"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"extras":{"printing_add_on":{"tm_cost":0,"crafter_seconds":0,"price":0,"price_per":"side"},"texturizing":{"tm_cost":0.09,"price":0.25,"crafter_seconds":20,"price_per":"unit"},"uv_coating":{"price_per":"unit","tm_cost":0.19,"crafter_seconds":12,"price":0.25},"spot_gloss":{"crafter_seconds":0,"price":0,"tm_cost":0,"price_per":"side"}}},"photo_credit":"Example","create_api":"/api/perfectboundbook","category":"Books"},{"description":"A saddle-stitched booklet designed specifically for the Small Pro Box and Small Stout Box. Saddle stitched manuals.","category":"Books","create_api":"/api/booklet","photo_credit":"Donut","pricing":{"bulk":{"quantities":[{"price":2.75,"quantity":1},{"price":2.44,"quantity":10},{"quantity":100,"price":2.01},{"quantity":500,"price":1.72},{"price":1.49,"quantity":1000}],"example":"1 Medium Booklet with 4 pages"},"unit":2.75,"cores":{"method":"","has":0,"part_ids":[]},"linear_inches":{"tm_cost":0,"price":0,"crafter_seconds":0},"sheets":{"tm_cost":"0.1670","price":0.5,"crafter_seconds":0},"setup":{"crafter_seconds":108,"price":2.25,"tm_cost":"0.0507"},"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"extras":{"texturizing":{"price_per":"sheet","crafter_seconds":20,"price":0.25,"tm_cost":0.09},"spot_gloss":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0},"uv_coating":{"tm_cost":0.19,"price":0.25,"crafter_seconds":12,"price_per":"sheet"},"printing_add_on":{"tm_cost":0,"price":0,"crafter_seconds":0,"price_per":"side"}},"margin_of_error":0.1},"info":"http://help.thegamecrafter.com/article/80-booklets","skip_3d_component_button":1,"sides":[{"mask":"/masks/mediumbooklet.png","overlay":"/overlays/mediumbookletpage.png","template":null,"label":"Image","field":"image"}],"shipping_dimensions":{"z":"0.003","x":"3.5","y":"5"},"identity_class":"Booklet","sheet_weight":"0.128","uv_coating":0,"videos":["JDsK0j6dKMA","8x787qzRJ_8"],"can_manufacture":1,"spot_gloss":0,"view_uri":"/make/products/MediumBooklet","category2":"Saddle-Stitch","size":"1125x1575","is_mix_n_match":0,"finished_dimensions":{"z":0.003,"x":"3.5","y":"5"},"is_gloss_layered":0,"name":"Medium Booklet","group":"booklets","is_custom":0,"texturizing":0,"proofing":{},"finished_size":"3.5 x 5 in","no_surfacing_options":1,"count_per_sheet":4,"flip_along":"none","notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","identity":"MediumBooklet","child":{"parent_id":"booklet_id","relationship":"pages","create_api":"/api/bookletpage","class":"BookletPage","weight":"0.128","name":"Page"},"photo_credit_link":"https://www.thegamecrafter.com/games/donut","is_lasered":0,"templates":{"Illustrator (20 pages)":"medium-booklet 20pg.ai","SVG (40 pages)":"medium-booklet 40pg.svg","InDesign (20 pages)":"medium-booklet 20pg.indd","Photoshop (40 pages)":"medium-booklet 40pg.psd","Illustrator (40 pages)":"medium-booklet 40pg.ai","SVG (20 pages)":"medium-booklet 20pg.svg","PNG (20 pages)":"medium-booklet 20pg.png","PNG (40 pages)":"medium-booklet 40pg.png","Photoshop (20 pages)":"medium-booklet 20pg.psd","InDesign (40 pages)":"medium-booklet 40pg.indd"},"count_per_slug":1,"is_book":1,"relationship":"mediumbooklets","max_page_count":40,"public":1,"cut_type":"steel","material":"148gsm paper folded and stapled in the middle","mix_n_match_slug_size":""},{"max_page_count":200,"public":1,"cover_thickness":"0.013","cut_type":"steel","mix_n_match_slug_size":"","material":"148gsm paper, punched, and bound with a plastic coil","notes":" Covers are printed full color on 12pt card stock. The first two pages will be the exterior and interior front covers of the book. The last two pages will become the interior and exterior back cover of the book; for this reason your book should have an even number of pages if you want an exterior back cover. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. The full page count includes the cover pages. Covers of Medium Coil Books, and the interior pages if you choose the cardstock page option, may have UV and/or linen texture applied to them.","identity":"MediumCoilBook","photo_credit_link":"","child":{"name":"Page","weight":"0.2660","create_api":"/api/coilbookpage","class":"CoilBookPage","relationship":"pages","parent_id":"book_id"},"is_lasered":0,"templates":{"SVG (Odd Numbered Page)":"medium-coil-book-odd.svg","SVG (Even Numbered Page)":"medium-coil-book-even.svg","PNG (Odd Numbered Page)":"medium-coil-book-odd.png","PNG (Even Numbered Page)":"medium-coil-book-even.png"},"count_per_slug":1,"is_book":1,"relationship":"mediumcoilbooks","no_surfacing_options":0,"count_per_sheet":6,"flip_along":"none","is_mix_n_match":0,"size":"1575x2325","finished_dimensions":{"z":0.846456692913386,"x":5.61023622047244,"y":"7.5"},"is_gloss_layered":0,"name":"Medium Coil Book","group":"coilbooks","is_custom":0,"texturizing":1,"page_count":200,"proofing":{},"finished_size":"5.00 x 7.50 x 0.71 in","can_manufacture":1,"coils":[{"max_pages":80,"coil":"10mm","min_pages":0},{"min_pages":81,"max_pages":180,"coil":"13mm"},{"coil":"18mm","max_pages":200,"min_pages":181}],"spot_gloss":0,"view_uri":"/make/products/MediumCoilBook","min_page_count":"4","category2":"Coil Bound","shipping_dimensions":{"z":0.846456692913386,"x":5.61023622047244,"y":"7.5"},"identity_class":"CoilBook","uv_coating":1,"sheet_weight":"0.2660","videos":["SyIDKQ9FtL0"],"info":"http://help.thegamecrafter.com/","sides":[{"template":null,"label":"Face","field":"face","mask":"/masks/mediumcoilbook.png","overlay":"/overlays/mediumcoilbookpage.png"},{"overlay":"/overlays/mediumcoilbookpage.png","mask":"/masks/mediumcoilbook.png","label":"Back","template":null,"field":"back"}],"skip_3d_component_button":1,"description":"A coil-bound book designed specifically for the Medium Stout Boxes.\u003cb\u003e This book does not fit in the Medium Pro Boxes.\u003c/b\u003e The covers are made from 12pt card stock and the pages are made from high quality letter stock, bound with a black plastic spiral coil.","category":"Books","create_api":"/api/coilbook","photo_credit":"#","pricing":{"cores":{"method":"","has":0,"part_ids":[]},"bulk":{"quantities":[{"quantity":1,"price":7.65},{"price":6.86666666666667,"quantity":10},{"quantity":100,"price":5.68666666666667},{"price":4.78333333333333,"quantity":500},{"price":4.15,"quantity":1000}],"example":"1 Medium Coil Book with 4 pages"},"unit":7.65,"sheets":{"tm_cost":"0.2219","crafter_seconds":"40","price":0.9},"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0},"margin_of_error":0.1,"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"setup":{"crafter_seconds":260,"price":7.05,"tm_cost":"0.8261"},"extras":{"printing_add_on":{"price_per":"side","crafter_seconds":0,"price":0,"tm_cost":0},"uv_coating":{"price":0.25,"crafter_seconds":12,"tm_cost":0.19,"price_per":"unit"},"spot_gloss":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"texturizing":{"price_per":"unit","tm_cost":0.09,"price":0.25,"crafter_seconds":20}}}},{"videos":["0NP9DspL43E"],"sheet_weight":"0.064","uv_coating":0,"shipping_dimensions":{"x":"4.00","z":"0.024","y":"8.00"},"identity_class":"TwoSidedSet","category2":"Unbound","spot_gloss":0,"view_uri":"/make/products/MediumFolio","can_manufacture":1,"pricing":{"cores":{"part_ids":[],"method":"","has":0},"unit":2.45,"bulk":{"quantities":[{"price":2.45,"quantity":1},{"quantity":10,"price":1.65},{"price":1.2,"quantity":100},{"quantity":500,"price":1.02},{"quantity":1000,"price":0.89}],"example":"1 Medium Folio Set"},"margin_of_error":0.1,"extras":{"printing_add_on":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"uv_coating":{"crafter_seconds":12,"price":0.25,"tm_cost":0.19,"price_per":"sheet"},"spot_gloss":{"crafter_seconds":0,"price":0,"tm_cost":0,"price_per":"side"},"texturizing":{"price_per":"sheet","crafter_seconds":20,"price":0.25,"tm_cost":0.09}},"setup":{"tm_cost":"0.0020","price":0,"crafter_seconds":45},"sides":{"tm_cost":0,"crafter_seconds":0,"price":0},"sheets":{"tm_cost":"0.2219","price":2.45,"crafter_seconds":47},"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0}},"photo_credit":"Sample","category":"Books","create_api":"/api/twosidedset","description":"Folios are documents that fold up into quarters to save space in your box. Medium Folios are designed specifically to fit into a Medium Pro or Medium Stout box. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","skip_3d_component_button":0,"sides":[{"mask":"/masks/mediumfolio.png","overlay":"/overlays/mediumfolio-face.png","field":"face","template":"medium-folio-face.png","label":"Face"},{"from":{"field":"back_from","options":{"child":"Component","parent":"Set"}},"overlay":"/overlays/mediumfolio-back.png","mask":"/masks/mediumfolio.png","label":"Back","template":"medium-folio-back.png","field":"back"}],"info":"http://help.thegamecrafter.com/article/496-folios","relationship":"mediumfolio","is_book":0,"count_per_slug":1,"templates":{"PNG (Back)":"medium-folio-back.png","PNG (Face)":"medium-folio-face.png","SVG (Face)":"medium-folio-face.svg","SVG (Back)":"medium-folio-back.svg"},"is_lasered":0,"child":{"name":"Medium Folio","weight":"0.4448","class":"TwoSided","create_api":"/api/twosided","parent_id":"set_id","relationship":"members"},"photo_credit_link":"#","identity":"MediumFolio","notes":"Medium Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","material":"148gsm paper folded","mix_n_match_slug_size":"","cut_type":"steel","public":1,"finished_size":"16 x 8 in","proofing":{"do_not_mirror_overlay":1,"back_overlay":1},"texturizing":0,"is_custom":0,"group":"folios","name":"Medium Folio Set","is_gloss_layered":0,"finished_dimensions":{"y":"8.00","z":"0.024","x":"16.00"},"size":"4875x2475","is_mix_n_match":0,"flip_along":"horizontal","count_per_sheet":1,"no_surfacing_options":1},{"max_page_count":100,"public":1,"cover_thickness":"0.013","cut_type":"steel","mix_n_match_slug_size":"","material":"12pt 320gsm black-core matte card stock, punch and bound with a plastic coil","notes":" Covers are printed full color on 12pt card stock. The first two pages will be the exterior and interior front covers of the book. The last two pages will become the interior and exterior back cover of the book; for this reason your book should have an even number of pages if you want an exterior back cover. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. The full page count includes the cover pages. Covers of Medium Coil Books, and the interior pages if you choose the cardstock page option, may have UV and/or linen texture applied to them.","identity":"MediumMatBook","child":{"name":"Page","weight":"0.6007","relationship":"pages","parent_id":"book_id","class":"CoilBookPage","create_api":"/api/coilbookpage"},"photo_credit_link":"","templates":{"PNG (Odd Numbered Page)":"medium-coil-book-odd.png","SVG (Even Numbered Page)":"medium-coil-book-even.svg","SVG (Odd Numbered Page)":"medium-coil-book-odd.svg","PNG (Even Numbered Page)":"medium-coil-book-even.png"},"is_lasered":0,"count_per_slug":1,"is_book":1,"relationship":"mediummatbooks","no_surfacing_options":0,"count_per_sheet":6,"flip_along":"none","is_mix_n_match":0,"size":"1575x2325","finished_dimensions":{"y":"7.5","x":5.61023622047244,"z":0.846456692913386},"is_gloss_layered":0,"name":"Medium Mat Book","group":"coilbooks","is_custom":0,"texturizing":1,"page_count":100,"proofing":{},"finished_size":"5.00 x 7.50 x 0.71 in","can_manufacture":1,"coils":[{"min_pages":0,"coil":"10mm","max_pages":20},{"max_pages":70,"coil":"13mm","min_pages":21},{"coil":"18mm","max_pages":100,"min_pages":71}],"min_page_count":"4","view_uri":"/make/products/MediumMatBook","spot_gloss":0,"category2":"Coil Bound","identity_class":"CoilBook","shipping_dimensions":{"y":"7.5","x":5.61023622047244,"z":0.846456692913386},"uv_coating":1,"sheet_weight":"0.6007","videos":["SyIDKQ9FtL0"],"info":"http://help.thegamecrafter.com/","sides":[{"mask":"/masks/mediummatbook.png","overlay":"/overlays/mediummatbookpage.png","field":"face","template":null,"label":"Face"},{"mask":"/masks/mediummatbook.png","overlay":"/overlays/mediummatbookpage.png","template":null,"label":"Back","field":"back"}],"skip_3d_component_button":1,"description":"A coil-bound book designed specifically for the Medium Stout Boxes.\u003cb\u003e This book does not fit in the Medium Pro Boxes.\u003c/b\u003e The covers are made from 12pt card stock and the pages are made from 12pt card stock, bound with a black plastic spiral coil.","category":"Books","create_api":"/api/coilbook","photo_credit":"#","pricing":{"bulk":{"quantities":[{"quantity":1,"price":8.18333333333333},{"price":7.36666666666667,"quantity":10},{"price":6.02,"quantity":100},{"quantity":500,"price":5.13666666666667},{"price":4.46666666666667,"quantity":1000}],"example":"1 Medium Mat Book with 4 pages"},"unit":8.18333333333333,"cores":{"part_ids":[],"method":"","has":0},"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"setup":{"tm_cost":"0.8261","crafter_seconds":260,"price":7.65},"extras":{"uv_coating":{"price":0.25,"crafter_seconds":12,"tm_cost":0.19,"price_per":"unit"},"spot_gloss":{"price_per":"side","tm_cost":0,"price":0,"crafter_seconds":0},"texturizing":{"price_per":"unit","price":0.25,"crafter_seconds":20,"tm_cost":0.09},"printing_add_on":{"tm_cost":0,"price":0,"crafter_seconds":0,"price_per":"side"}},"margin_of_error":0.1,"linear_inches":{"crafter_seconds":0,"price":0,"tm_cost":0},"sheets":{"price":0.8,"crafter_seconds":"60","tm_cost":"0.2804"}}},{"count_per_sheet":2,"flip_along":"horizontal","no_surfacing_options":1,"group":"folios","is_custom":0,"texturizing":0,"proofing":{"back_overlay":1,"do_not_mirror_overlay":1},"finished_size":"8.5 x 3.1 in","is_mix_n_match":0,"size":"2625x1050","finished_dimensions":{"y":"3.13","x":"8.50","z":"0.024"},"is_gloss_layered":0,"name":"Mint Tin Folio Set","cut_type":"steel","mix_n_match_slug_size":"","material":"148gsm paper folded","public":1,"count_per_slug":1,"is_book":0,"relationship":"minttinfolio","notes":"Mint Tin Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","identity":"MintTinFolio","child":{"name":"Mint Tin Folio","weight":"0.0928","parent_id":"set_id","relationship":"members","create_api":"/api/twosided","class":"TwoSided"},"photo_credit_link":"#","templates":{"PNG (Face)":"mint-tin-folio-face.png","SVG (Face)":"mint-tin-folio-face.svg","SVG (Back)":"mint-tin-folio-back.svg","PNG (Back)":"mint-tin-folio-back.png"},"is_lasered":0,"skip_3d_component_button":0,"sides":[{"mask":"/masks/minttinfolio.png","overlay":"/overlays/minttinfolio-face.png","template":"mint-tin-folio-face.png","label":"Face","field":"face"},{"field":"back","template":"mint-tin-folio-back.png","label":"Back","mask":"/masks/minttinfolio.png","overlay":"/overlays/minttinfolio-back.png","from":{"field":"back_from","options":{"child":"Component","parent":"Set"}}}],"info":"http://help.thegamecrafter.com/article/496-folios","category":"Books","create_api":"/api/twosidedset","photo_credit":"Sample","pricing":{"cores":{"part_ids":[],"method":"","has":0},"unit":2.6,"bulk":{"quantities":[{"quantity":1,"price":2.6},{"quantity":10,"price":1.8},{"quantity":100,"price":1.32},{"price":1.12,"quantity":500},{"price":0.97,"quantity":1000}],"example":"1 Mint Tin Folio Set"},"margin_of_error":0.1,"extras":{"printing_add_on":{"price_per":"side","crafter_seconds":0,"price":0,"tm_cost":0},"texturizing":{"price_per":"sheet","tm_cost":0.09,"crafter_seconds":20,"price":0.25},"uv_coating":{"price_per":"sheet","price":0.25,"crafter_seconds":12,"tm_cost":0.19},"spot_gloss":{"tm_cost":0,"crafter_seconds":0,"price":0,"price_per":"side"}},"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"setup":{"tm_cost":"0.0020","price":0,"crafter_seconds":45},"sheets":{"price":2.6,"crafter_seconds":64,"tm_cost":"0.1513"},"linear_inches":{"tm_cost":0,"price":0,"crafter_seconds":0}},"description":"Folios are documents that fold up into quarters to save space in your box. Mint Tin Folios are designed specifically to fit into a mint tin but it does not have the same folded footprint as a Mint Tin Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","view_uri":"/make/products/MintTinFolio","spot_gloss":0,"category2":"Unbound","can_manufacture":1,"uv_coating":0,"sheet_weight":"0.064","videos":["0NP9DspL43E"],"identity_class":"TwoSidedSet","shipping_dimensions":{"y":"3.13","x":"2.13","z":"0.024"}},{"size":"3075x1125","is_mix_n_match":0,"finished_dimensions":{"z":"0.024","x":"10.0","y":"3.5"},"name":"Poker Folio Set","is_gloss_layered":0,"group":"folios","is_custom":0,"texturizing":0,"proofing":{"do_not_mirror_overlay":1,"back_overlay":1},"finished_size":"10.0 x 3.5 in","no_surfacing_options":1,"count_per_sheet":2,"flip_along":"horizontal","notes":"Poker Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","identity":"PokerFolio","child":{"relationship":"members","parent_id":"set_id","create_api":"/api/twosided","class":"TwoSided","name":"Poker Folio","weight":"0.1248"},"photo_credit_link":"#","templates":{"PNG (Back)":"poker-folio-back.png","PNG (Face)":"poker-folio-face.png","SVG (Back)":"poker-folio-back.svg","SVG (Face)":"poker-folio-face.svg"},"is_lasered":0,"count_per_slug":1,"is_book":0,"relationship":"pokerfolio","public":1,"cut_type":"steel","material":"148gsm paper folded","mix_n_match_slug_size":"","description":"Folios are documents that fold up into quarters to save space in your box. Poker Folios are designed specifically to fit into a poker-size tuck or hook box and have the same folded footprint as a Poker Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","category":"Books","create_api":"/api/twosidedset","photo_credit":"Sample","pricing":{"sheets":{"crafter_seconds":64,"price":2.6,"tm_cost":"0.1513"},"linear_inches":{"crafter_seconds":0,"price":0,"tm_cost":0},"margin_of_error":0.1,"extras":{"printing_add_on":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"},"spot_gloss":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0},"uv_coating":{"price_per":"sheet","crafter_seconds":12,"price":0.25,"tm_cost":0.19},"texturizing":{"crafter_seconds":20,"price":0.25,"tm_cost":0.09,"price_per":"sheet"}},"sides":{"price":0,"crafter_seconds":0,"tm_cost":0},"setup":{"tm_cost":"0.0020","crafter_seconds":45,"price":0},"cores":{"part_ids":[],"has":0,"method":""},"unit":2.6,"bulk":{"example":"1 Poker Folio Set","quantities":[{"price":2.6,"quantity":1},{"quantity":10,"price":1.8},{"price":1.32,"quantity":100},{"price":1.12,"quantity":500},{"quantity":1000,"price":0.97}]}},"info":"http://help.thegamecrafter.com/article/496-folios","sides":[{"label":"Face","template":"poker-folio-face.png","field":"face","overlay":"/overlays/pokerfolio-face.png","mask":"/masks/pokerfolio.png"},{"overlay":"/overlays/pokerfolio-back.png","mask":"/masks/pokerfolio.png","from":{"options":{"child":"Component","parent":"Set"},"field":"back_from"},"field":"back","label":"Back","template":"poker-folio-back.png"}],"skip_3d_component_button":0,"shipping_dimensions":{"y":"3.5","x":"2.5","z":"0.024"},"identity_class":"TwoSidedSet","sheet_weight":"0.064","uv_coating":0,"videos":["0NP9DspL43E"],"can_manufacture":1,"spot_gloss":0,"view_uri":"/make/products/PokerFolio","category2":"Unbound"},{"mix_n_match_slug_size":"","material":"148gsm paper folded and stapled in the middle","cut_type":"steel","public":1,"max_page_count":40,"relationship":"smallbooklets","is_book":1,"count_per_slug":1,"templates":{"SVG (40 pages)":"small-booklet 40pg.svg","InDesign (20 pages)":"small-booklet 20pg.indd","Illustrator (20 pages)":"small-booklet 20pg.ai","PNG (40 pages)":"small-booklet 40pg.png","PNG (20 pages)":"small-booklet 20pg.png","InDesign (40 pages)":"small-booklet 40pg.indd","Photoshop (20 pages)":"small-booklet 20pg.psd","Illustrator (40 pages)":"small-booklet 40pg.ai","SVG (20 pages)":"small-booklet 20pg.svg","Photoshop (40 pages)":"small-booklet 40pg.psd"},"is_lasered":0,"child":{"relationship":"pages","parent_id":"booklet_id","class":"BookletPage","create_api":"/api/bookletpage","weight":"0.064","name":"Page"},"photo_credit_link":"https://www.thegamecrafter.com/games/table-golf","identity":"SmallBooklet","notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","flip_along":"none","count_per_sheet":4,"no_surfacing_options":1,"finished_size":"2.5 x 3.5 in","proofing":{},"texturizing":0,"is_custom":0,"group":"booklets","name":"Small Booklet","is_gloss_layered":0,"finished_dimensions":{"y":"3.5","z":0.003,"x":"2.5"},"is_mix_n_match":0,"size":"825x1125","category2":"Saddle-Stitch","view_uri":"/make/products/SmallBooklet","spot_gloss":0,"can_manufacture":1,"videos":["JDsK0j6dKMA","8x787qzRJ_8"],"sheet_weight":"0.064","uv_coating":0,"shipping_dimensions":{"y":"3.5","z":"0.003","x":"2.5"},"identity_class":"Booklet","sides":[{"mask":"/masks/smallbooklet.png","overlay":"/overlays/smallbookletpage.png","field":"image","template":null,"label":"Image"}],"skip_3d_component_button":1,"info":"http://help.thegamecrafter.com/article/80-booklets","pricing":{"cores":{"has":0,"method":"","part_ids":[]},"unit":2.75,"bulk":{"quantities":[{"price":2.75,"quantity":1},{"quantity":10,"price":2.44},{"price":2.01,"quantity":100},{"price":1.72,"quantity":500},{"quantity":1000,"price":1.49}],"example":"1 Small Booklet with 4 pages"},"margin_of_error":0.1,"extras":{"printing_add_on":{"tm_cost":0,"price":0,"crafter_seconds":0,"price_per":"side"},"uv_coating":{"tm_cost":0.19,"price":0.25,"crafter_seconds":12,"price_per":"sheet"},"spot_gloss":{"tm_cost":0,"crafter_seconds":0,"price":0,"price_per":"side"},"texturizing":{"price":0.25,"crafter_seconds":20,"tm_cost":0.09,"price_per":"sheet"}},"setup":{"tm_cost":"0.0507","crafter_seconds":108,"price":2.25},"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"sheets":{"price":0.5,"crafter_seconds":0,"tm_cost":"0.1670"},"linear_inches":{"tm_cost":0,"crafter_seconds":0,"price":0}},"photo_credit":"Table Golf","create_api":"/api/booklet","category":"Books","description":"A saddle-stitched booklet designed specifically for the Poker Tuck Boxes. Saddle stitched manuals."},{"is_custom":0,"group":"folios","finished_size":"14.0 x 5.5 in","proofing":{"do_not_mirror_overlay":1,"back_overlay":1},"texturizing":0,"size":"4275x1725","is_mix_n_match":0,"is_gloss_layered":0,"name":"Small Folio Set","finished_dimensions":{"y":"5.5","z":"0.024","x":"14.0"},"count_per_sheet":2,"flip_along":"horizontal","no_surfacing_options":1,"count_per_slug":1,"relationship":"smallfolio","is_book":0,"identity":"SmallFolio","notes":"Small Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","is_lasered":0,"templates":{"PNG (Back)":"small-folio-back.png","PNG (Face)":"small-folio-face.png","SVG (Face)":"small-folio-face.svg","SVG (Back)":"small-folio-back.svg"},"child":{"parent_id":"set_id","relationship":"members","create_api":"/api/twosided","class":"TwoSided","weight":"0.2720","name":"Small Folio"},"photo_credit_link":"#","mix_n_match_slug_size":"","material":"148gsm paper folded","cut_type":"steel","public":1,"category":"Books","create_api":"/api/twosidedset","pricing":{"extras":{"texturizing":{"price_per":"sheet","crafter_seconds":20,"price":0.25,"tm_cost":0.09},"uv_coating":{"price_per":"sheet","crafter_seconds":12,"price":0.25,"tm_cost":0.19},"spot_gloss":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"printing_add_on":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0}},"sides":{"tm_cost":0,"price":0,"crafter_seconds":0},"setup":{"tm_cost":"0.0020","crafter_seconds":45,"price":0},"margin_of_error":0.1,"linear_inches":{"tm_cost":0,"price":0,"crafter_seconds":0},"sheets":{"crafter_seconds":64,"price":2.8,"tm_cost":"0.2219"},"unit":2.8,"bulk":{"example":"1 Small Folio Set","quantities":[{"price":2.8,"quantity":1},{"quantity":10,"price":1.95},{"price":1.47,"quantity":100},{"price":1.23,"quantity":500},{"quantity":1000,"price":1.08}]},"cores":{"part_ids":[],"has":0,"method":""}},"photo_credit":"Sample","description":"Folios are documents that fold up into quarters to save space in your box. Small Folios are designed specifically to fit into jumbo tuck or jumbo hook boxes, or a Small Pro or Small Stout box, and have the same folded footprint as a Jumbo Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","skip_3d_component_button":0,"sides":[{"field":"face","template":"small-folio-face.png","label":"Face","mask":"/masks/smallfolio.png","overlay":"/overlays/smallfolio-face.png"},{"field":"back","template":"small-folio-back.png","label":"Back","mask":"/masks/smallfolio.png","overlay":"/overlays/smallfolio-back.png","from":{"options":{"child":"Component","parent":"Set"},"field":"back_from"}}],"info":"http://help.thegamecrafter.com/article/496-folios","uv_coating":0,"sheet_weight":"0.064","videos":["0NP9DspL43E"],"identity_class":"TwoSidedSet","shipping_dimensions":{"y":"3.5","x":"5.5","z":"0.024"},"spot_gloss":0,"view_uri":"/make/products/SmallFolio","category2":"Unbound","can_manufacture":1},{"info":"http://help.thegamecrafter.com/article/496-folios","skip_3d_component_button":0,"sides":[{"label":"Face","template":"square-folio-face.png","field":"face","overlay":"/overlays/squarefolio-face.png","mask":"/masks/squarefolio.png"},{"overlay":"/overlays/squarefolio-back.png","mask":"/masks/squarefolio.png","from":{"options":{"child":"Component","parent":"Set"},"field":"back_from"},"field":"back","label":"Back","template":"square-folio-back.png"}],"description":"Folios are documents that fold up into quarters to save space in your box. Square Folios are designed specifically to fit into a square tuck or square hook box and have the same folded footprint as a Square Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box.","photo_credit":"Sample","pricing":{"sheets":{"crafter_seconds":64,"price":2.8,"tm_cost":"0.2219"},"linear_inches":{"crafter_seconds":0,"price":0,"tm_cost":0},"margin_of_error":0.1,"setup":{"tm_cost":"0.0020","crafter_seconds":45,"price":0},"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"extras":{"texturizing":{"price_per":"sheet","tm_cost":0.09,"crafter_seconds":20,"price":0.25},"uv_coating":{"tm_cost":0.19,"price":0.25,"crafter_seconds":12,"price_per":"sheet"},"spot_gloss":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"},"printing_add_on":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0}},"cores":{"part_ids":[],"method":"","has":0},"bulk":{"example":"1 Square Folio Set","quantities":[{"quantity":1,"price":2.8},{"quantity":10,"price":1.95},{"price":1.47,"quantity":100},{"price":1.23,"quantity":500},{"price":1.08,"quantity":1000}]},"unit":2.8},"category":"Books","create_api":"/api/twosidedset","can_manufacture":1,"category2":"Unbound","view_uri":"/make/products/SquareFolio","spot_gloss":0,"shipping_dimensions":{"y":"3.5","z":"0.024","x":"3.5"},"identity_class":"TwoSidedSet","videos":["0NP9DspL43E"],"uv_coating":0,"sheet_weight":"0.064","no_surfacing_options":1,"flip_along":"horizontal","count_per_sheet":2,"finished_dimensions":{"x":"14.0","z":"0.024","y":"3.5"},"is_gloss_layered":0,"name":"Square Folio Set","size":"4275x1125","is_mix_n_match":0,"texturizing":0,"finished_size":"14 x 3.5 in","proofing":{"back_overlay":1,"do_not_mirror_overlay":1},"group":"folios","is_custom":0,"public":1,"cut_type":"steel","mix_n_match_slug_size":"","material":"148gsm paper folded","photo_credit_link":"#","child":{"name":"Square Folio","weight":"0.1728","relationship":"members","parent_id":"set_id","create_api":"/api/twosided","class":"TwoSided"},"is_lasered":0,"templates":{"PNG (Face)":"square-folio-face.png","SVG (Back)":"square-folio-back.svg","SVG (Face)":"square-folio-face.svg","PNG (Back)":"square-folio-back.png"},"notes":"Square Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","identity":"SquareFolio","is_book":0,"relationship":"squarefolio","count_per_slug":1},{"count_per_slug":1,"is_book":1,"relationship":"tallbooklets","notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","identity":"TallBooklet","child":{"class":"BookletPage","create_api":"/api/bookletpage","relationship":"pages","parent_id":"booklet_id","weight":"0.2496","name":"Page"},"photo_credit_link":"https://www.thegamecrafter.com/games/operation-f.a.u.s.t.-second-edition","templates":{"Illustrator (20 pages)":"tall-booklet 20pg.ai","SVG (40 pages)":"tall-booklet 40pg.svg","InDesign (20 pages)":"tall-booklet 20pg.indd","Photoshop (40 pages)":"tall-booklet 40pg.psd","Illustrator (40 pages)":"tall-booklet 40pg.ai","SVG (20 pages)":"tall-booklet 20pg.svg","PNG (20 pages)":"tall-booklet 20pg.png","PNG (40 pages)":"tall-booklet 40pg.png","Photoshop (20 pages)":"tall-booklet 20pg.psd","InDesign (40 pages)":"tall-booklet 40pg.indd"},"is_lasered":0,"cut_type":"steel","mix_n_match_slug_size":"","material":"148gsm paper folded and stapled in the middle","max_page_count":40,"public":1,"group":"booklets","is_custom":0,"texturizing":0,"finished_size":"4.5 x 8 in","proofing":{},"size":"1425x2475","is_mix_n_match":0,"finished_dimensions":{"x":"4.5","z":0.003,"y":"8"},"is_gloss_layered":0,"name":"Tall Booklet","count_per_sheet":4,"flip_along":"none","no_surfacing_options":1,"uv_coating":0,"sheet_weight":"0.2496","videos":["JDsK0j6dKMA","8x787qzRJ_8"],"identity_class":"Booklet","shipping_dimensions":{"x":"4.5","z":"0.003","y":"8"},"spot_gloss":0,"view_uri":"/make/products/TallBooklet","category2":"Saddle-Stitch","can_manufacture":1,"create_api":"/api/booklet","category":"Books","photo_credit":"Operation F.A.U.S.T. Second Edition","pricing":{"bulk":{"quantities":[{"price":2.31,"quantity":1},{"quantity":10,"price":2.08},{"quantity":100,"price":1.72},{"price":1.45,"quantity":500},{"quantity":1000,"price":1.26}],"example":"1 Tall Booklet with 4 pages"},"unit":2.31,"cores":{"part_ids":[],"method":"","has":0},"sides":{"price":0,"crafter_seconds":0,"tm_cost":0},"setup":{"crafter_seconds":90,"price":1.85,"tm_cost":"0.0253"},"extras":{"texturizing":{"price_per":"sheet","crafter_seconds":20,"price":0.25,"tm_cost":0.09},"spot_gloss":{"price_per":"side","price":0,"crafter_seconds":0,"tm_cost":0},"uv_coating":{"price_per":"sheet","price":0.25,"crafter_seconds":12,"tm_cost":0.19},"printing_add_on":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"}},"margin_of_error":0.1,"linear_inches":{"price":0,"crafter_seconds":0,"tm_cost":0},"sheets":{"tm_cost":"0.1670","price":0.46,"crafter_seconds":0}},"description":"A saddle-stitched booklet designed specifically for the Medium Pro Box.  Saddle stitched manuals.","sides":[{"template":null,"label":"Image","field":"image","mask":"/masks/tallbooklet.png","overlay":"/overlays/tallbookletpage.png"}],"skip_3d_component_button":1,"info":"http://help.thegamecrafter.com/article/80-booklets"},{"is_gloss_layered":0,"name":"Tarot Booklet","finished_dimensions":{"z":0.003,"x":"2.75","y":"4.75"},"is_mix_n_match":0,"size":"900x1500","proofing":{},"finished_size":"2.75 x 4.75 in","texturizing":0,"is_custom":0,"group":"booklets","no_surfacing_options":1,"flip_along":"none","count_per_sheet":4,"is_lasered":0,"templates":{"PNG (20 pages)":"tarot-booklet 20pg.png","PNG (40 pages)":"tarot-booklet 40pg.png","Photoshop (20 pages)":"tarot-booklet 20pg.psd","InDesign (40 pages)":"tarot-booklet 40pg.indd","Photoshop (40 pages)":"tarot-booklet 40pg.psd","SVG (20 pages)":"tarot-booklet 20pg.svg","Illustrator (40 pages)":"tarot-booklet 40pg.ai","SVG (40 pages)":"tarot-booklet 40pg.svg","InDesign (20 pages)":"tarot-booklet 20pg.indd","Illustrator (20 pages)":"tarot-booklet 20pg.ai"},"child":{"create_api":"/api/bookletpage","class":"BookletPage","relationship":"pages","parent_id":"booklet_id","name":"Page","weight":"0.0896"},"photo_credit_link":"https://www.thegamecrafter.com/games/hermetic-kabbalah-tarot","identity":"TarotBooklet","notes":" Due to the nature of saddle stitching booklet pages are printed 4 to a sheet. Please be sure to indicate (in the 'Page Number' field) the order that the pages should appear in your booklet. Each page must be uploaded as a separate full bleed image. A 20-page booklet takes up the thickness of 4 cards in a box.","relationship":"tarotbooklets","is_book":1,"count_per_slug":1,"public":1,"max_page_count":40,"mix_n_match_slug_size":"","material":"148gsm paper folded and stapled in the middle","cut_type":"steel","description":"A saddle-stitched booklet designed specifically for the Tarot Tuck Box. Saddle stitched manuals.","pricing":{"cores":{"has":0,"method":"","part_ids":[]},"bulk":{"example":"1 Tarot Booklet with 4 pages","quantities":[{"price":2.75,"quantity":1},{"quantity":10,"price":2.44},{"quantity":100,"price":2.01},{"quantity":500,"price":1.72},{"quantity":1000,"price":1.49}]},"unit":2.75,"margin_of_error":0.1,"setup":{"price":2.25,"crafter_seconds":108,"tm_cost":"0.0507"},"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"extras":{"printing_add_on":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"uv_coating":{"tm_cost":0.19,"crafter_seconds":12,"price":0.25,"price_per":"sheet"},"spot_gloss":{"price":0,"crafter_seconds":0,"tm_cost":0,"price_per":"side"},"texturizing":{"price_per":"sheet","crafter_seconds":20,"price":0.25,"tm_cost":0.09}},"sheets":{"crafter_seconds":0,"price":0.5,"tm_cost":"0.1670"},"linear_inches":{"tm_cost":0,"crafter_seconds":0,"price":0}},"photo_credit":"Hermetic Kabbalah Tarot","create_api":"/api/booklet","category":"Books","info":"http://help.thegamecrafter.com/article/80-booklets","skip_3d_component_button":1,"sides":[{"template":null,"label":"Image","field":"image","mask":"/masks/tarotbooklet.png","overlay":"/overlays/tarotbookletpage.png"}],"shipping_dimensions":{"y":"4.75","z":"0.003","x":"2.75"},"identity_class":"Booklet","videos":["JDsK0j6dKMA","8x787qzRJ_8"],"sheet_weight":"0.0896","uv_coating":0,"can_manufacture":1,"category2":"Saddle-Stitch","spot_gloss":0,"view_uri":"/make/products/TarotBooklet"}],
+      product : {"cut_type":"steel","material":"148gsm paper folded","mix_n_match_slug_size":"","public":1,"is_book":0,"relationship":"tarotfolio","count_per_slug":1,"photo_credit_link":"#","child":{"class":"TwoSided","create_api":"/api/twosided","relationship":"members","parent_id":"set_id","weight":"0.1856","name":"Tarot Folio"},"templates":{"PNG (Face)":"tarot-folio-face.png","SVG (Back)":"tarot-folio-back.svg","SVG (Face)":"tarot-folio-face.svg","PNG (Back)":"tarot-folio-back.png"},"is_lasered":0,"notes":"Tarot Folios are creased to allow them to fold into quarters. Crease lines are marked on the template as well as the order of the panels and where they end up on the finished product.  When folded, the first and last panels of the face are the top and bottom of the folio.","identity":"TarotFolio","flip_along":"horizontal","count_per_sheet":2,"no_surfacing_options":1,"texturizing":0,"proofing":{"back_overlay":1,"do_not_mirror_overlay":1},"finished_size":"11.0 x 4.75 in","group":"folios","is_custom":0,"finished_dimensions":{"x":"11.0","z":"0.024","y":"4.75"},"is_gloss_layered":0,"name":"Tarot Folio Set","size":"3375x1500","is_mix_n_match":0,"category2":"Unbound","spot_gloss":0,"view_uri":"/make/products/TarotFolio","can_manufacture":1,"videos":["0NP9DspL43E"],"sheet_weight":"0.064","uv_coating":0,"shipping_dimensions":{"y":"2.75","z":"0.024","x":"4.75"},"identity_class":"TwoSidedSet","sides":[{"label":"Face","template":"tarot-folio-face.png","field":"face","overlay":"/overlays/tarotfolio-face.png","mask":"/masks/tarotfolio.png"},{"template":"tarot-folio-back.png","label":"Back","field":"back","from":{"field":"back_from","options":{"child":"Component","parent":"Set"}},"mask":"/masks/tarotfolio.png","overlay":"/overlays/tarotfolio-back.png"}],"skip_3d_component_button":0,"info":"http://help.thegamecrafter.com/article/496-folios","photo_credit":"Sample","pricing":{"sides":{"crafter_seconds":0,"price":0,"tm_cost":0},"setup":{"tm_cost":"0.0020","price":0,"crafter_seconds":45},"extras":{"printing_add_on":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"uv_coating":{"tm_cost":0.19,"crafter_seconds":12,"price":0.25,"price_per":"sheet"},"spot_gloss":{"price_per":"side","tm_cost":0,"crafter_seconds":0,"price":0},"texturizing":{"price_per":"sheet","tm_cost":0.09,"price":0.25,"crafter_seconds":20}},"margin_of_error":0.1,"linear_inches":{"crafter_seconds":0,"price":0,"tm_cost":0},"sheets":{"tm_cost":"0.2219","price":2.8,"crafter_seconds":64},"bulk":{"quantities":[{"price":2.8,"quantity":1},{"quantity":10,"price":1.95},{"price":1.47,"quantity":100},{"price":1.23,"quantity":500},{"price":1.08,"quantity":1000}],"example":"1 Tarot Folio Set"},"unit":2.8,"cores":{"method":"","has":0,"part_ids":[]}},"create_api":"/api/twosidedset","category":"Books","description":"Folios are documents that fold up into quarters to save space in your box. Tarot Folios are designed specifically to fit into a tarot-size tuck or hook box and have the same folded footprint as a Tarot Card. Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Folios take up roughly 2 cards worth of space in a box."},
+      group : {"info":"http://help.thegamecrafter.com/article/80-booklets","public":1,"maintenance":0,"name":"Folios","notes":"Folios are fully-bled and you can use them for rulebooks, playing spaces, screens, or anything else you can fit on them. Blank folios are also available. ","description":"Folios are documents that fold up into quarters to save space in your box.","editor_video":"nSFB-j4n68s"},
+      games : wing.object_list({
+          list_api : '',
+          create_api : '/api/game',
+          params : { public : 0, _items_per_page : 25 },
+          on_create(properties, object) {
+              self.add_to_game(object);
+          },
+          new_defaults : {
+              name : 'Untitled Tarot Folio Set '+wing.generate_id(),
+          },
+      }),
+      gut_search: algoliasearch(
+          'YSU8J82BMW',
+          'e64bfad6fbcc25981212e38af62ffe19',
+      ),
+      gut_filters : [
+          'components_used:TarotFolio',
+          
+
+
+
+
+      ].join(' AND '),
+    };
+  },
+  methods : {
+    get_games() {
+        if (this.games.objects.length < 1) {
+            this.games.all();
+        }
+    },
+    add_to_game(game) {
+      wing.info('Adding Tarot Folio Set to game...');
+      axios
+      .post(wing.base_uri + "/api/twosidedset", { game_id : game.properties.id, identity : 'TarotFolio', name : 'Untitled Tarot Folio Set'})
+      .then(function (response) {
+          window.location.href = '/make/games/'+game.properties.id+'/TarotFolio/'+response.data.result.id;
+      });
+    },
+  },
+});
+
+</script>
+
+
+
+
+</body>
+</html>
+

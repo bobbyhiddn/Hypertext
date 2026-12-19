@@ -1,0 +1,158 @@
+{
+  "observed_utc": "2026-09-10T15:35:52.523106+00:00",
+  "submission": 27,
+  "candidate": "c3f7a88db67edb36e1758506851a83bda2ae61c1",
+  "default_branch_advertisement": "ref: refs/heads/main\tHEAD\n66980122d7c864e360400732300d23cdf3cca7b6\tHEAD",
+  "default_revision": "66980122d7c864e360400732300d23cdf3cca7b6",
+  "checkout_revision": "66980122d7c864e360400732300d23cdf3cca7b6",
+  "source_checkout": "/home/cap/Code/Hypertext",
+  "files": [
+    {
+      "path": "templates/card/v001/composed/adjective/common/template_1024x1536.png",
+      "sha256": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "size": 1403685,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/adjective/glorious/template_1024x1536.png",
+      "sha256": "b4775d0b0fb015a6fb2c9d80135660cfb2904ebb283e43a8a7bf9c733752648a",
+      "size": 1410058,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/adjective/rare/template_1024x1536.png",
+      "sha256": "f370ec2cd0ff6e963458fc7078139809524af6cbc87f9852b22189b42eac257e",
+      "size": 1405917,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/adjective/uncommon/template_1024x1536.png",
+      "sha256": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "size": 1424112,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/name/common/template_1024x1536.png",
+      "sha256": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "size": 1400425,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/name/glorious/template_1024x1536.png",
+      "sha256": "717a18d2227f0730cb588773b31e6059d89b11656946219750def86693a917bb",
+      "size": 1406423,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/name/rare/template_1024x1536.png",
+      "sha256": "b0a5bf162c5d584ddce1cc8b89ad6c262fb4313582b16765fa0ff4fec8a582c1",
+      "size": 1402504,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/name/uncommon/template_1024x1536.png",
+      "sha256": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "size": 1421383,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/noun/common/template_1024x1536.png",
+      "sha256": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "size": 1401126,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/noun/glorious/template_1024x1536.png",
+      "sha256": "6fa24f3e93f2065d3252d8065e3667bc603fa03202f31d5c753dacf4557a943d",
+      "size": 1406947,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/noun/rare/template_1024x1536.png",
+      "sha256": "0a9ad85d862281583981f86b04ec4c90cbf2738500d930762632c4a3a5a5217b",
+      "size": 1403007,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/noun/uncommon/template_1024x1536.png",
+      "sha256": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "size": 1421846,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/title/common/template_1024x1536.png",
+      "sha256": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "size": 1421030,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/title/glorious/template_1024x1536.png",
+      "sha256": "9871609e71da0f85f8846d0490cc9e0083c9fdf6c4aa9084613bdef85a48a260",
+      "size": 1424008,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/title/rare/template_1024x1536.png",
+      "sha256": "b73757ef5a74c2ec4c80360341d355056b61225d8007bda9c13a5ded284c8064",
+      "size": 1421946,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/title/uncommon/template_1024x1536.png",
+      "sha256": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "size": 1419616,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/verb/common/template_1024x1536.png",
+      "sha256": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "size": 1401384,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/verb/glorious/template_1024x1536.png",
+      "sha256": "fe95ed40ea2c5a7943d8a3de8706903fe059f2b62d2b4783b3f770b5aba9561b",
+      "size": 1407224,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/verb/rare/template_1024x1536.png",
+      "sha256": "1c73f6ea5a1860045c00ed6319723c5953d197caa8e476681783e62df302d5a4",
+      "size": 1403425,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/verb/uncommon/template_1024x1536.png",
+      "sha256": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "size": 1421915,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/repair/title-type-label-witness.png",
+      "sha256": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "size": 1421030,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/repair/uncommon-rarity-word.png",
+      "sha256": "c7a285382b86584d134e0c47c0f348ee7f3cde2731aab2370e7e77c0ac65fe67",
+      "size": 7192,
+      "matches_default_branch_lfs_oid": true
+    },
+    {
+      "path": "templates/card/v001/composed/manifest.json",
+      "sha256": "bb0f6beabbff74f76789cfa73a81ce032f80b5cbfb36af907857497e2bf368d3",
+      "size": 21221,
+      "matches_default_branch_bytes": true
+    },
+    {
+      "path": "templates/card/v001/composed/persistence-manifest.json",
+      "sha256": "52ce09065aac6fb2f6112a15a1abf245b493f9eaf5f61502da6dd679a55207ef",
+      "size": 17109,
+      "matches_default_branch_bytes": true
+    }
+  ],
+  "verifier_stdout": "PASS: 20 exact blank type-by-rarity templates; digests, dimensions, mapping, source, and provenance verified\n",
+  "archive_sha256": "b578f31b252c83381bc9e9c21562e50e4a9cd23e56a8e3b8eb528b78460a5e2f",
+  "limitation": "Exact candidate absent in this checkout and unavailable from primary remote; candidate positive tests and independent review still pending. Promotion and visual approval holds remain."
+}

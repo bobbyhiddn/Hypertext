@@ -1,0 +1,63 @@
+@media(max-width:680px){
+ main{--edge:16px}
+ .headRow{display:grid;grid-template-columns:80px minmax(0,1fr);padding:10px var(--edge) 2px;gap:10px}
+ #browse{font-size:14px;justify-content:flex-start}
+ .picker{justify-content:space-between;gap:3px}
+ h1{font-size:clamp(17px,5.4vw,25px);text-align:center}
+ .picker .ic{height:37px;width:37px}
+ .seg{width:100%;grid-column:1/-1;padding:3px;font-size:13px}
+ .seg button{flex:1;min-height:35px}
+ #stage{--gap:14px;--label:40px;min-height:249px}
+ .labels{font-size:11px;letter-spacing:.1em}
+ .labels button{gap:6px}
+ .labels button:before,.labels button:after{width:11%}
+ .sliding .labels{font-size:clamp(10px,2.9vw,13px);letter-spacing:.1em}
+ .controls{padding:16px 10px max(10px,env(safe-area-inset-bottom));gap:9px}
+ .zoomBox{padding:4px 6px;gap:0;width:min(100%,450px);justify-content:center}
+ .focusButtons{flex:1;gap:2px}
+ .focusButtons button{min-height:48px;padding:5px 3px;flex:1;flex-direction:column;gap:4px;font-size:11px}
+ .zooms{padding:0 0 0 3px;margin-left:5px}
+ #percent{min-width:41px;font-size:12px}
+ .zooms .ic{width:35px;height:41px}
+ #tip{font-size:12px;max-width:340px;min-height:34px;display:flex;align-items:center;justify-content:center}
+}
+@media(max-width:375px){
+ main{--edge:13px} .headRow{grid-template-columns:61px minmax(0,1fr);gap:7px} #browse{gap:4px;font-size:13px}
+ .labels{font-size:10px} .focusButtons button{font-size:10px}.zooms .ic{width:30px}
+}
+@media(max-height:660px) and (max-width:680px){
+ #tip{display:none}
+ .controls{padding-top:10px}
+ .headRow{row-gap:5px;padding-top:6px}
+ #stage{--label:31px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ :root{--bar:0px}.mast{display:none}.headRow{padding:7px var(--edge) 0}
+ main{--edge:14px}#stage{--label:27px;min-height:184px}
+ .controls{padding:6px}.focusButtons button{min-height:32px}
+ .zooms .ic{height:32px}
+ .seg{font-size:12px}.seg button{min-height:30px}
+ .labels{font-size:10px;letter-spacing:.065em}
+ .labels button:before,.labels button:after{display:none}
+ .sliding .labels{gap:9px;justify-content:center}
+}
+
+@media(max-height:510px) and (orientation:landscape){
+ .shell{grid-row:2}
+ #tip{display:none}.sliding .labels button{min-height:25px}
+}
+@media(max-height:510px) and (max-width:680px) and (orientation:landscape){
+ .headRow{display:flex;gap:8px}
+ .seg{width:auto;gap:2px}.seg button{padding:0 9px;min-height:30px}
+ .picker{gap:11px}h1{font-size:19px}
+ .focusButtons button{flex-direction:row;min-height:31px}
+ .zoomBox{padding:3px 5px}
+}
+@media(max-height:510px) and (max-width:590px) and (orientation:landscape){
+ .seg button i{display:none}
+ .picker{gap:3px}.picker .ic{width:30px}
+}
+html,body{width:100%;max-width:100%;overflow:hidden}
+body{grid-template-columns:minmax(0,1fr)}
+.shell{min-width:0}
+#stage{min-width:0;contain:size;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}

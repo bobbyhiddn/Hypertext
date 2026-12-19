@@ -1,0 +1,719 @@
+From 25f1839488ace12a476b984b6b0c5c867bd7d4d0 Mon Sep 17 00:00:00 2001
+From: audit <audit@localhost>
+Date: Sat, 19 Dec 2026 13:14:21 -0500
+Subject: [PATCH] Audit snapshot: uncommitted Lot template authority work from
+ Cap workspace ppaug-lot-authority (2026-12-19)
+
+---
+ docs/lot-template-authority.md          |  49 ++++++
+ package/hypertext/lots/generation.py    |   9 +-
+ package/hypertext/lots/renderer.py      | 193 +++++++++---------------
+ package/hypertext/lots/rules.py         | 103 +++++++++++--
+ package/tests/lot_authority_fixtures.py |  41 +++++
+ package/tests/test_lot_authority.py     | 126 ++++++++++++++++
+ package/tests/test_lot_contract.py      |   7 +-
+ 7 files changed, 386 insertions(+), 142 deletions(-)
+ create mode 100644 docs/lot-template-authority.md
+ create mode 100644 package/tests/lot_authority_fixtures.py
+ create mode 100644 package/tests/test_lot_authority.py
+
+diff --git a/docs/lot-template-authority.md b/docs/lot-template-authority.md
+new file mode 100644
+index 00000000..f8adc530
+--- /dev/null
++++ b/docs/lot-template-authority.md
+@@ -0,0 +1,49 @@
++# Lot template authority
++
++`lots.rules.subtype_reference(cards)` resolves exactly one 5-, 6-, or 7-card
++entry in `templates/lot/v002/manifest.json`. Every resolution validates all three
++actual PNG payloads, their SHA-256 values, RGB mode, 1024×1536 dimensions, canonical
++paths, count labels and slot counts. It does not infer visual approval from pixels.
++
++The existing manifest's `operator_approved: true` statement alone is insufficient.
++Production rendering remains blocked until attributable review evidence is
++recovered and reconciled by the operator. This implementation does not approve,
++rewrite, or regenerate the canonical assets.
++
++The approval contract extends `review_gate` with `evidence`, an object containing
++a repository-relative `path` and the actual file `sha256`. That file is a JSON
++object with these fields:
++
++- `schema_version`: 1
++- `decision`: `approved`
++- `reviewer`: attributable reviewer identity, not an acceptance label
++- `reviewed_at`: nonempty review date/time, identical to `review_gate.approved_on`
++- `source`: attributable review receipt or source identifier
++- `manifest_content_sha256`: SHA-256 of UTF-8 JSON for the manifest excluding
++  `review_gate`, using Python `json.dumps(content, sort_keys=True, separators=(",", ":"))`
++
++This binds the approval to the entire family, including each template's payload
++hash and declared properties, without a circular hash dependency. The evidence
++digest, decision, identity, date and manifest-content binding must all agree;
++missing, changed or contradictory evidence fails closed. The repository review
++process is the trust boundary for reviewer identity and receipt authenticity;
++the validator checks the supplied record, not an external identity service.
++Do not synthesize this record as a substitute for an actual operator review.
++
++Fresh renders infer only their canonical size template. Explicit references
++must put that template first. A revision requires the current image first and
++the exact canonical template second, and uses Gemini's fix mode. Additional
++explicit references must decode as 1024×1536 PNGs; they are not thereby approved
++as canonical templates or finished examples. Automatic discovery of arbitrary
++series, legacy or generic templates is removed.
++
++All references are snapshotted before the request. `outputs/lot-generation.json`
++retains ordered original paths, snapshot paths, roles and SHA-256 hashes, plus
++manifest, approval and output hashes. The staged pipeline carries those fields
++into `revisions.json` and the card metadata. Existing revisions without reference
++evidence are not retroactively attested. Existing `generation.json` model metadata
++remains owned by the shared image worker.
++
++Offline tests create explicitly synthetic image and approval fixtures in temporary
++repositories. They grant no approval to production assets. Reward terminology,
++visual acceptance, native-face lineage and publication are separate review work.
+diff --git a/package/hypertext/lots/generation.py b/package/hypertext/lots/generation.py
+index 818a534f..25dedc5c 100644
+--- a/package/hypertext/lots/generation.py
++++ b/package/hypertext/lots/generation.py
+@@ -942,7 +942,7 @@ def _staged_render(render_func, card_data: dict[str, Any], out_path: Path,
+     staged = Path(temp_name)
+     staged.unlink()  # generators require a nonexistent destination
+     try:
+-        render_func(card_data, staged, series_dir)
++        generation = render_func(card_data, staged, series_dir) or {}
+         with Image.open(staged) as image:
+             image.load()
+             if image.format != "PNG" or image.size != IMAGE_DIMENSIONS:
+@@ -951,7 +951,7 @@ def _staged_render(render_func, card_data: dict[str, Any], out_path: Path,
+         prior = json.loads(revisions_path.read_text()) if revisions_path.exists() else []
+         revision = (prior[-1]["revision"] + 1) if prior else 1
+         os.replace(staged, out_path)
+-        prior.append({"revision": revision, "schema_revision": SCHEMA_REVISION,
++        prior.append({**generation, "revision": revision, "schema_revision": SCHEMA_REVISION,
+                       "model": os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"),
+                       "mime_type": IMAGE_MIME, "width": IMAGE_DIMENSIONS[0],
+                       "height": IMAGE_DIMENSIONS[1], "replaced_prior": revision > 1,
+@@ -968,7 +968,10 @@ def _provenance(phase: dict[str, Any], card_data: dict[str, Any], series_dir: Pa
+     canonical = validate_phase(phase)
+     revisions_path = card_dir / "revisions.json"
+     revisions = json.loads(revisions_path.read_text()) if revisions_path.exists() else []
+-    return {"composition": canonical["composition"], "series": series_dir.name,
++    return {**({k: revisions[-1][k] for k in ("references", "reference_sha256",
++                "template_manifest_sha256", "template_approval_sha256", "output_sha256")
++                if k in revisions[-1]} if revisions else {}),
++            "composition": canonical["composition"], "series": series_dir.name,
+             "verse": card_data.get("verse", ""),
+             "model": os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image"),
+             "mime_type": IMAGE_MIME, "width": IMAGE_DIMENSIONS[0],
+diff --git a/package/hypertext/lots/renderer.py b/package/hypertext/lots/renderer.py
+index 69992cc1..bb3de2e5 100644
+--- a/package/hypertext/lots/renderer.py
++++ b/package/hypertext/lots/renderer.py
+@@ -33,12 +33,15 @@ Card Layout:
+ 
+ from __future__ import annotations
+ 
++import hashlib
++import io
++import json
+ import subprocess
+ import sys
+ from pathlib import Path
+ from typing import Any, Optional
+ from hypertext.lots.rules import (IMAGE_DIMENSIONS, IMAGE_MIME, composition_label,
+-                                  subtype_reference, validate_phase)
++                                  subtype_reference, reference_manifest, validate_phase)
+ from hypertext.cards.visual_descriptors import serialize_lot_prompt
+ 
+ # Package paths
+@@ -69,90 +72,8 @@ def _log(msg: str) -> None:
+ 
+ 
+ def _build_lot_style_refs(series_dir: Path, cards: int = 5) -> list[str]:
+-    """
+-    Build list of style reference paths for LOT cards.
+-
+-    Returns refs ordered: TEMPLATE FIRST, then examples.
+-    This matches gemini/style.py's expectation that [1] is the template.
+-
+-    Looks for (in order):
+-    1. PNG files in series/lots/refs/ directory (series-specific refs - preferred)
+-    2. PNG files in templates/lots/ directory (global refs)
+-    3. Legacy LOT template (templates/lot_template.png)
+-    4. Existing LOT card images in the series
+-    5. Falls back to main card template if no LOT-specific refs exist
+-    """
+-    templates: list[str] = [str(subtype_reference(cards))]
+-    examples: list[str] = []
+-    seen_names: set[str] = set()  # Track filenames to avoid duplicates
+-
+-    def add_ref(png_path: Path, source: str) -> bool:
+-        """Add a ref, categorizing as template or example. Returns True if added."""
+-        if png_path.name.lower() == "lot_back.png" or png_path.name in seen_names:
+-            return False
+-        seen_names.add(png_path.name)
+-        path_str = str(png_path)
+-        # Templates go first, examples after
+-        if "template" in png_path.name.lower():
+-            templates.append(path_str)
+-            _log(f"  Style ref ({source}): {png_path.name} [TEMPLATE]")
+-        else:
+-            examples.append(path_str)
+-            _log(f"  Style ref ({source}): {png_path.name} [EXAMPLE]")
+-        return True
+-
+-    # First, check series-specific refs directory
+-    series_refs_dir = series_dir / "lots" / "refs"
+-    if series_refs_dir.exists():
+-        for png_file in sorted(series_refs_dir.glob("*.png")):
+-            add_ref(png_file, "series")
+-            if len(templates) + len(examples) >= 4:
+-                break
+-
+-    # Then check templates/lots/ directory for style reference PNGs
+-    if len(templates) + len(examples) < 4 and LOT_STYLES_DIR.exists():
+-        for png_file in sorted(LOT_STYLES_DIR.glob("*.png")):
+-            add_ref(png_file, "templates")
+-            if len(templates) + len(examples) >= 4:
+-                break
+-
+-    # Combine: templates first, then examples
+-    refs = templates + examples
+-
+-    # Legacy: single template file
+-    if not refs and DEFAULT_LOT_TEMPLATE.exists():
+-        refs.append(str(DEFAULT_LOT_TEMPLATE))
+-
+-    # Look for existing LOT cards in this series as additional style references
+-    lots_dir = series_dir / "lots"
+-    if lots_dir.exists() and len(refs) < 4:
+-        for lot_dir in sorted(lots_dir.iterdir()):
+-            if not lot_dir.is_dir() or lot_dir.name == "refs":
+-                continue
+-            lot_img = lot_dir / "outputs" / "lot_1024x1536.png"
+-            if lot_img.exists():
+-                refs.append(str(lot_img))
+-                if len(refs) >= 4:
+-                    break
+-
+-    # If no LOT refs found, try the main card template
+-    if not refs:
+-        main_template = TEMPLATES_DIR / "clean_template.png"
+-        if main_template.exists():
+-            refs.append(str(main_template))
+-
+-        # Also look for existing main deck cards as style reference
+-        cards_dir = series_dir / "cards"
+-        if cards_dir.exists():
+-            for card_dir in sorted(cards_dir.iterdir()):
+-                if not card_dir.is_dir():
+-                    continue
+-                card_img = card_dir / "outputs" / "card_1024x1536.png"
+-                if card_img.exists():
+-                    refs.append(str(card_img))
+-                    break  # Just one main card for reference
+-
+-    return refs
++    """Select only the approved size template; unreviewed discovery is not authority."""
++    return [str(subtype_reference(cards))]
+ 
+ 
+ def _build_lot_prompt(card_data: dict[str, Any], style_refs: list[str] | None = None) -> str:
+@@ -201,8 +122,10 @@ def _build_lot_prompt(card_data: dict[str, Any], style_refs: list[str] | None =
+     if style_refs:
+         for i, ref_path in enumerate(style_refs, 1):
+             ref_name = Path(ref_path).stem  # filename without extension
+-            if "template" in ref_name.lower():
++            if i == (2 if card_data.get("revision") else 1):
+                 image_roles.append(f"[{i}] {ref_name}: Card template showing structure, borders, and text zones")
++            elif i == 1 and card_data.get("revision"):
++                image_roles.append(f"[{i}] Current card to revise")
+             else:
+                 image_roles.append(f"[{i}] {ref_name}: Completed example card showing target style and finish")
+ 
+@@ -272,7 +195,7 @@ AVOID:
+     return prompt
+ 
+ 
+-def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[str] | None = None) -> None:
++def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[str] | None = None) -> dict[str, Any]:
+     """
+     Render a single lot card to PNG using Gemini with style references.
+ 
+@@ -291,15 +214,46 @@ def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[
+     style_refs: Optional list of style reference image paths.
+                 If not provided, will attempt to find LOT templates/examples.
+     """
+-    # Get style references first (needed for prompt building)
++    # Explicit paths must satisfy the same family gate as inferred references.
++    template = reference_manifest(card_data["cards"])
+     if style_refs is None:
+-        # Try to infer series_dir from out_path
+-        # out_path is typically: series/2026-Q1/lots/01-remnant/outputs/lot_1024x1536.png
+-        try:
+-            series_dir = out_path.parent.parent.parent.parent
+-            style_refs = _build_lot_style_refs(series_dir)
+-        except Exception:
+-            style_refs = []
++        series_dir = out_path.parent.parent.parent.parent
++        style_refs = _build_lot_style_refs(series_dir, card_data["cards"])
++    if not style_refs:
++        raise ValueError("Lot rendering requires references")
++    template_index = 1 if card_data.get("revision") else 0
++    if (len(style_refs) <= template_index
++            or Path(style_refs[template_index]).resolve() != Path(template["path"])):
++        raise ValueError("Lot references must include the exact size template in order")
++
++    # Send snapshots of the bytes checked here, so input edits cannot change the
++    # request after validation. Keep ordered hashes in the returned provenance.
++    from PIL import Image
++    references = []
++    payloads = []
++    for index, ref in enumerate(style_refs):
++        raw = Path(ref).read_bytes()
++        digest = hashlib.sha256(raw).hexdigest()
++        with Image.open(io.BytesIO(raw)) as image:
++            image.load()
++            if image.format != "PNG" or image.size != IMAGE_DIMENSIONS:
++                raise ValueError(f"invalid Lot reference image: {ref}")
++        if index == template_index and digest != template["sha256"]:
++            raise ValueError("Lot template changed after validation")
++        references.append({"position": index + 1, "path": str(Path(ref).resolve()),
++                           "sha256": digest, "role": "template" if index == template_index
++                           else "current" if index == 0 and template_index == 1 else "example"})
++        payloads.append(raw)
++    snapshot_dir = out_path.parent / "reference-inputs"
++    snapshot_dir.mkdir(parents=True, exist_ok=True)
++    for ref, raw in zip(references, payloads):
++        snapshot = snapshot_dir / (ref["sha256"] + ".png")
++        if snapshot.exists() and snapshot.read_bytes() != raw:
++            raise ValueError("Lot reference snapshot digest mismatch")
++        if not snapshot.exists():
++            snapshot.write_bytes(raw)
++        ref["snapshot_path"] = str(snapshot.resolve())
++    style_refs = [ref["snapshot_path"] for ref in references]
+ 
+     # Build prompt with image role labels
+     prompt = _build_lot_prompt(card_data, style_refs=style_refs)
+@@ -313,46 +267,37 @@ def render_lot_card(card_data: dict[str, Any], out_path: Path, style_refs: list[
+     # Generate the image
+     out_path.parent.mkdir(parents=True, exist_ok=True)
+ 
+-    if style_refs:
+-        _log(f"  Using {len(style_refs)} style reference(s)")
+-        # Use subprocess like the main card pipeline does
+-        cmd = [
+-            sys.executable, "-m", "hypertext.gemini.style",
+-            "--prompt-file", str(prompt_path),
+-        ]
+-        for ref in style_refs:
+-            cmd.extend(["--style", ref])
+-        cmd.extend(["--out", str(out_path)])
+-        subprocess.check_call(cmd)
+-    else:
+-        # Fall back to basic image generation without style refs
+-        try:
+-            from hypertext.gemini.image import generate_image
+-        except ImportError:
+-            sys.path.insert(0, str(TOOLS_DIR))
+-            try:
+-                from gemini_image import generate_image
+-            except ImportError:
+-                raise RuntimeError(
+-                    "No style references found and gemini_image not available. "
+-                    "Create a LOT template at templates/lot_template.png or generate some LOT cards first."
+-                )
+-        _log("  No style references found, using basic generation")
+-        generate_image(prompt, str(out_path), aspect_ratio="2:3")
++    _log(f"  Using {len(style_refs)} style reference(s)")
++    cmd = [sys.executable, "-m", "hypertext.gemini.style",
++           "--prompt-file", str(prompt_path)]
++    for ref in style_refs:
++        cmd.extend(["--style", ref])
++    if template_index == 1:
++        cmd.append("--fix-mode")
++    cmd.extend(["--out", str(out_path)])
++    subprocess.check_call(cmd)
++    provenance = {"references": references,
++                  "reference_sha256": [ref["sha256"] for ref in references],
++                  "template_manifest_sha256": template["manifest_sha256"],
++                  "template_approval_sha256": template["approval_sha256"],
++                  "output_sha256": hashlib.sha256(out_path.read_bytes()).hexdigest()}
++    (out_path.parent / "lot-generation.json").write_text(
++        json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
++    return provenance
+ 
+ 
+ def render_lot_card_with_series(
+     card_data: dict[str, Any],
+     out_path: Path,
+     series_dir: Path,
+-) -> None:
++) -> dict[str, Any]:
+     """
+     Render a LOT card with explicit series directory for finding style refs.
+ 
+     This is the preferred method when calling from lot_generation.py.
+     """
+     style_refs = _build_lot_style_refs(series_dir, card_data["cards"])
+-    render_lot_card(card_data, out_path, style_refs=style_refs)
++    return render_lot_card(card_data, out_path, style_refs=style_refs)
+ 
+ 
+ def main() -> int:
+@@ -389,7 +334,7 @@ def main() -> int:
+ 
+     style_refs = args.style
+     if args.series and not style_refs:
+-        style_refs = _build_lot_style_refs(Path(args.series))
++        style_refs = _build_lot_style_refs(Path(args.series), args.cards)
+ 
+     try:
+         render_lot_card(test_data, Path(args.out), style_refs=style_refs)
+diff --git a/package/hypertext/lots/rules.py b/package/hypertext/lots/rules.py
+index 36b463d4..24e67401 100644
+--- a/package/hypertext/lots/rules.py
++++ b/package/hypertext/lots/rules.py
+@@ -2,6 +2,9 @@
+ from __future__ import annotations
+ from pathlib import Path
+ from typing import Any
++import hashlib
++import io
++import json
+ import yaml
+ 
+ PROJECT_ROOT = Path(__file__).resolve().parents[3]
+@@ -28,22 +31,98 @@ def composition_label(composition: list[str]) -> str:
+     return " + ".join(str(x).replace("[", "").replace("]", "") for x in composition)
+ 
+ def subtype_reference(cards: int) -> Path:
+-    path = LOT_TEMPLATE_ROOT / f"{cards}-card" / "template_1024x1536.png"
+-    if cards not in POINTS or not path.is_file():
+-        raise ValueError(f"missing versioned face template for {cards}-card Lot: {path}")
++    return Path(reference_manifest(cards)["path"])
++
++
++def _local_path(relative: str) -> Path:
++    if not isinstance(relative, str) or not relative or Path(relative).is_absolute():
++        raise ValueError("Lot evidence requires a repository-relative path")
++    path = (PROJECT_ROOT / relative).resolve()
++    if not path.is_relative_to(PROJECT_ROOT.resolve()):
++        raise ValueError("Lot evidence path escapes repository")
+     return path
+ 
++
++def _read_json(path: Path) -> tuple[dict, str]:
++    raw = path.read_bytes()
++    value = json.loads(raw)
++    if not isinstance(value, dict):
++        raise ValueError(f"expected Lot evidence object: {path}")
++    return value, hashlib.sha256(raw).hexdigest()
++
++
++def template_family() -> dict[int, dict[str, Any]]:
++    """Validate every payload and a separately recorded, hash-bound family review.
++
++    review_gate.evidence names a JSON record by repository path and SHA-256.
++    That record must approve the manifest excluding review_gate (canonical JSON,
++    sorted keys, compact separators), with reviewer, reviewed_at and source.
++    Labels/booleans alone are not review evidence. No validation is cached.
++    """
++    from PIL import Image
++    try:
++        manifest, manifest_hash = _read_json(LOT_TEMPLATE_ROOT / "manifest.json")
++        entries = manifest.get("templates")
++        if (manifest.get("schema_version") != 1
++                or manifest.get("package_kind") != "canonical-lot-template-set"
++                or manifest.get("template_version") != "v002"
++                or manifest.get("template_count") != 3
++                or not isinstance(entries, list) or len(entries) != 3
++                or any(not isinstance(e, dict) or type(e.get("cards")) is not int for e in entries)
++                or sorted(e["cards"] for e in entries) != [5, 6, 7]):
++            raise ValueError("Lot family must contain exactly the 5/6/7 templates")
++        family = {}
++        for entry in entries:
++            cards = entry["cards"]
++            expected = f"templates/lot/v002/{cards}-card/template_1024x1536.png"
++            if entry.get("path") != expected:
++                raise ValueError(f"noncanonical Lot template path for {cards}")
++            path = _local_path(entry["path"])
++            raw = path.read_bytes()
++            digest = hashlib.sha256(raw).hexdigest()
++            if digest != entry.get("sha256"):
++                raise ValueError(f"Lot template digest mismatch: {cards}")
++            with Image.open(io.BytesIO(raw)) as image:
++                image.load()
++                if (image.format != "PNG" or image.size != IMAGE_DIMENSIONS or image.mode != "RGB"
++                        or entry.get("dimensions") != list(IMAGE_DIMENSIONS)
++                        or entry.get("format") != image.format or entry.get("pixel_mode") != image.mode):
++                    raise ValueError(f"invalid Lot template dimensions/format: {cards}")
++            slots = entry.get("slot_row", {})
++            labels = entry.get("visible_strings", [])
++            if (slots.get("slots") != cards or slots.get("plus_signs") != cards - 1
++                    or len(slots.get("icons", [])) != cards or len(slots.get("labels", [])) != cards
++                    or [s for s in labels if s in ("5-CARD", "6-CARD", "7-CARD")] != [f"{cards}-CARD"]):
++                raise ValueError(f"Lot template count mismatch: {cards}")
++            family[cards] = {"role": "face", "subtype": f"{cards}-card", "path": str(path),
++                             "sha256": digest, "mime_type": IMAGE_MIME, "width": 1024,
++                             "height": 1536, "legacy_suffix": path.suffix, "immutable": True,
++                             "manifest_sha256": manifest_hash}
++        gate = manifest.get("review_gate", {})
++        evidence = gate.get("evidence", {})
++        if gate.get("operator_approved") is not True or not evidence:
++            raise ValueError("Lot family lacks attributable hash-bound approval evidence")
++        review, review_hash = _read_json(_local_path(evidence.get("path")))
++        content = {k: v for k, v in manifest.items() if k != "review_gate"}
++        content_hash = hashlib.sha256(json.dumps(content, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
++        if (review_hash != evidence.get("sha256") or review.get("schema_version") != 1
++                or review.get("decision") != "approved"
++                or review.get("manifest_content_sha256") != content_hash
++                or any(not isinstance(review.get(k), str) or not review[k].strip()
++                       for k in ("reviewer", "reviewed_at", "source"))
++                or review.get("reviewed_at") != gate.get("approved_on")):
++            raise ValueError("Lot family approval evidence is contradictory or not hash-bound")
++        for ref in family.values():
++            ref["approval_sha256"] = review_hash
++        return family
++    except (OSError, TypeError, KeyError, AttributeError, ValueError) as exc:
++        raise ValueError(f"invalid Lot template family: {exc}") from exc
++
+ def reference_manifest(cards: int) -> dict[str, Any]:
+     """Describe the curated reference by content, never by its legacy suffix."""
+-    from PIL import Image
+-    path = subtype_reference(cards)
+-    with Image.open(path) as image:
+-        image.load()
+-        mime = Image.MIME.get(image.format)
+-        width, height = image.size
+-    return {"role": "face", "subtype": f"{cards}-card", "path": str(path),
+-            "mime_type": mime, "width": width, "height": height,
+-            "legacy_suffix": path.suffix, "immutable": True}
++    if type(cards) is not int or cards not in POINTS:
++        raise ValueError(f"unsupported Lot size: {cards}")
++    return template_family()[cards]
+ 
+ CARD_TYPES = ("NOUN", "VERB", "ADJECTIVE", "NAME", "TITLE")
+ GROUP_CONSTRAINTS = ("same_type", "one_type", "another_type", "any")
+diff --git a/package/tests/lot_authority_fixtures.py b/package/tests/lot_authority_fixtures.py
+new file mode 100644
+index 00000000..3c29a7c0
+--- /dev/null
++++ b/package/tests/lot_authority_fixtures.py
+@@ -0,0 +1,41 @@
++"""Synthetic review evidence only; never grants approval to production assets."""
++import hashlib
++import json
++from pathlib import Path
++
++import pytest
++from PIL import Image
++from hypertext.lots import rules
++
++
++def save_json(path, value):
++    path.write_text(json.dumps(value, indent=2) + "\n")
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def approve_fixture(root, manifest):
++    content = {k: v for k, v in manifest.items() if k != "review_gate"}
++    review = {"schema_version": 1, "decision": "approved", "reviewer": "offline fixture reviewer",
++              "reviewed_at": "2026-09-10", "source": "synthetic test review; not operator approval",
++              "manifest_content_sha256": hashlib.sha256(json.dumps(
++                  content, sort_keys=True, separators=(",", ":")).encode()).hexdigest()}
++    digest = save_json(root / "approval.json", review)
++    manifest["review_gate"] = {"operator_approved": True, "approved_on": review["reviewed_at"],
++                               "evidence": {"path": "approval.json", "sha256": digest}}
++    save_json(root / "templates/lot/v002/manifest.json", manifest)
++
++
++@pytest.fixture
++def approved_lot_family(tmp_path, monkeypatch):
++    root = tmp_path / "fixture-repository"
++    source = rules.PROJECT_ROOT / "templates/lot/v002/manifest.json"
++    manifest = json.loads(source.read_text())
++    for entry in manifest["templates"]:
++        path = root / entry["path"]
++        path.parent.mkdir(parents=True, exist_ok=True)
++        Image.new("RGB", rules.IMAGE_DIMENSIONS, (entry["cards"], 40, 80)).save(path)
++        entry["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
++    approve_fixture(root, manifest)
++    monkeypatch.setattr(rules, "PROJECT_ROOT", root)
++    monkeypatch.setattr(rules, "LOT_TEMPLATE_ROOT", root / "templates/lot/v002")
++    return root, manifest
+diff --git a/package/tests/test_lot_authority.py b/package/tests/test_lot_authority.py
+new file mode 100644
+index 00000000..648779c1
+--- /dev/null
++++ b/package/tests/test_lot_authority.py
+@@ -0,0 +1,126 @@
++import hashlib
++import json
++from pathlib import Path
++from unittest.mock import Mock
++
++import pytest
++from PIL import Image
++from hypertext.lots import rules, renderer, generation
++from lot_authority_fixtures import approved_lot_family, approve_fixture, save_json
++
++
++def phase(cards):
++    return next(p for p in rules.load_lot_rules() if p["cards"] == cards)
++
++
++@pytest.mark.parametrize("cards", [5, 6, 7])
++def test_valid_selection_and_staged_provenance(approved_lot_family, tmp_path, monkeypatch, cards):
++    root, manifest = approved_lot_family
++    calls = []
++    def model(cmd):
++        calls.append(cmd)
++        refs = [cmd[i + 1] for i, value in enumerate(cmd) if value == "--style"]
++        expected = next(e for e in manifest["templates"] if e["cards"] == cards)
++        assert len(refs) == 1
++        assert hashlib.sha256(Path(refs[0]).read_bytes()).hexdigest() == expected["sha256"]
++        Image.new("RGB", rules.IMAGE_DIMENSIONS, "green").save(cmd[cmd.index("--out") + 1])
++    monkeypatch.setattr(renderer.subprocess, "check_call", model)
++    out = tmp_path / "lot/outputs/lot_1024x1536.png"
++    data = phase(cards)
++    # Direct renderer exercises inference using the actual count.
++    render = lambda data, staged, series: renderer.render_lot_card(data, staged)
++    assert generation._staged_render(render, data, out, tmp_path) == 1
++    assert generation._staged_render(render, data, out, tmp_path) == 2
++    records = json.loads((out.parent.parent / "revisions.json").read_text())
++    record = records[-1]
++    expected = rules.reference_manifest(cards)
++    assert record["reference_sha256"] == [expected["sha256"]]
++    assert record["template_approval_sha256"] == expected["approval_sha256"]
++    assert record["template_manifest_sha256"] == expected["manifest_sha256"]
++    assert record["output_sha256"] == hashlib.sha256(out.read_bytes()).hexdigest()
++    assert json.loads((out.parent / "lot-generation.json").read_text())["references"] == record["references"]
++    assert generation._provenance(data, data, tmp_path, out.parent.parent)["reference_sha256"] == record["reference_sha256"]
++    assert len(calls) == 2
++
++
++@pytest.mark.parametrize("damage", ["digest", "missing_entry", "missing_payload", "size", "declared_size",
++    "count", "duplicate", "slots", "label", "unapproved", "bare_accepted", "missing_evidence",
++    "review_digest", "reviewer", "rejected", "stale_review", "date", "path"])
++@pytest.mark.parametrize("explicit", [False, True])
++def test_invalid_family_makes_zero_model_calls(approved_lot_family, tmp_path, monkeypatch, damage, explicit):
++    root, manifest = approved_lot_family
++    # Damage a different member to prove the entire family gates a 5-card render.
++    entry = manifest["templates"][-1]
++    payload = root / entry["path"]
++    if damage == "digest": payload.write_bytes(payload.read_bytes() + b"altered")
++    elif damage == "missing_entry": manifest["templates"].pop()
++    elif damage == "missing_payload": payload.unlink()
++    elif damage == "size":
++        Image.new("RGB", (32, 32)).save(payload)
++        entry["sha256"] = hashlib.sha256(payload.read_bytes()).hexdigest()
++    elif damage == "declared_size": entry["dimensions"] = [32, 32]
++    elif damage == "count": manifest["template_count"] = 4
++    elif damage == "duplicate": entry["cards"] = 6
++    elif damage == "slots": entry["slot_row"]["slots"] = 6
++    elif damage == "label": entry["visible_strings"].append("6-CARD")
++    elif damage == "unapproved": manifest["review_gate"]["operator_approved"] = False
++    elif damage == "bare_accepted": manifest["review_gate"] = {"operator_approved": True, "status": "accepted"}
++    elif damage == "missing_evidence": (root / "approval.json").unlink()
++    elif damage == "review_digest": (root / "approval.json").write_text("{}")
++    elif damage in ("reviewer", "rejected"):
++        review = json.loads((root / "approval.json").read_text())
++        review["reviewer" if damage == "reviewer" else "decision"] = "" if damage == "reviewer" else "rejected"
++        manifest["review_gate"]["evidence"]["sha256"] = save_json(root / "approval.json", review)
++    elif damage == "stale_review": manifest["source"]["workflow"] = "changed after review"
++    elif damage == "date": manifest["review_gate"]["approved_on"] = "other date"
++    elif damage == "path": entry["path"] = "../outside.png"
++    save_json(root / "templates/lot/v002/manifest.json", manifest)
++    model = Mock()
++    monkeypatch.setattr(renderer.subprocess, "check_call", model)
++    refs = [str(root / manifest["templates"][0]["path"])] if explicit else None
++    with pytest.raises(ValueError, match="Lot"):
++        renderer.render_lot_card(phase(5), tmp_path / "out.png", refs)
++    model.assert_not_called()
++
++
++@pytest.mark.parametrize("kind", ["empty", "wrong_size", "missing", "corrupt"])
++def test_invalid_references(approved_lot_family, tmp_path, monkeypatch, kind):
++    model = Mock()
++    monkeypatch.setattr(renderer.subprocess, "check_call", model)
++    refs = [str(rules.subtype_reference(5))]
++    if kind == "empty": refs = []
++    elif kind == "wrong_size": refs = [str(rules.subtype_reference(6))]
++    elif kind == "missing": refs.append(str(tmp_path / "absent.png"))
++    else:
++        bad = tmp_path / "bad.png"
++        bad.write_bytes(b"bad")
++        refs.append(str(bad))
++    with pytest.raises((ValueError, OSError)):
++        renderer.render_lot_card(phase(5), tmp_path / "out.png", refs)
++    model.assert_not_called()
++
++
++def test_revision_retains_input_order_and_snapshots(approved_lot_family, tmp_path, monkeypatch):
++    current = tmp_path / "current.png"
++    Image.new("RGB", rules.IMAGE_DIMENSIONS, "red").save(current)
++    refs = [current, rules.subtype_reference(6)]
++    expected = [hashlib.sha256(p.read_bytes()).hexdigest() for p in refs]
++    def model(cmd):
++        paths = [Path(cmd[i + 1]) for i, arg in enumerate(cmd) if arg == "--style"]
++        assert "--fix-mode" in cmd
++        current.write_bytes(b"edited after preflight")
++        assert [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths] == expected
++        Image.new("RGB", rules.IMAGE_DIMENSIONS).save(cmd[-1])
++    monkeypatch.setattr(renderer.subprocess, "check_call", model)
++    data = {**phase(6), "revision": "one correction"}
++    record = renderer.render_lot_card(data, tmp_path / "lot/outputs/out.png", [str(p) for p in refs])
++    assert record["reference_sha256"] == expected
++    assert [r["role"] for r in record["references"]] == ["current", "template"]
++
++
++def test_canonical_family_is_blocked_without_attributable_review(monkeypatch, tmp_path):
++    model = Mock()
++    monkeypatch.setattr(renderer.subprocess, "check_call", model)
++    with pytest.raises(ValueError, match="attributable hash-bound approval"):
++        renderer.render_lot_card(phase(5), tmp_path / "out.png")
++    model.assert_not_called()
+diff --git a/package/tests/test_lot_contract.py b/package/tests/test_lot_contract.py
+index 1bdee3fb..61c8e893 100644
+--- a/package/tests/test_lot_contract.py
++++ b/package/tests/test_lot_contract.py
+@@ -11,6 +11,7 @@ from hypertext.lots.rules import (CHAPTER_VALUE, IMAGE_DIMENSIONS, OPPONENT_LETT
+                                   load_lot_rules, subtype_reference)
+ from hypertext.lots.rules import reference_manifest
+ from hypertext.gemini import style
++from lot_authority_fixtures import approved_lot_family
+ 
+ ROOT = Path(__file__).resolve().parents[2]
+ 
+@@ -41,7 +42,7 @@ def test_babel_alpha_lot_values_match_rulebook():
+ 
+ 
+ @pytest.mark.parametrize("cards,points,letters", [(5, 8, 2), (6, 10, 2), (7, 14, 3)])
+-def test_source_subtype_prompt_and_reference_agree(tmp_path, cards, points, letters):
++def test_source_subtype_prompt_and_reference_agree(tmp_path, cards, points, letters, approved_lot_family):
+     phase = next(p for p in load_lot_rules() if p["cards"] == cards)
+     phase.update(flavor="f", context="c", series="test", verse="Genesis 1:1")
+     refs = _build_lot_style_refs(tmp_path, cards)
+@@ -66,7 +67,7 @@ def test_source_subtype_prompt_and_reference_agree(tmp_path, cards, points, lett
+     import hashlib as _hashlib
+     assert _hashlib.sha256((ROOT / entry["path"]).read_bytes()).hexdigest() == entry["sha256"]
+ 
+-def test_reference_manifest_sniffs_curated_files_without_rewriting(tmp_path):
++def test_reference_manifest_sniffs_curated_files_without_rewriting(tmp_path, approved_lot_family):
+     for cards in (5, 6, 7):
+         ref = subtype_reference(cards)
+         before = ref.read_bytes()
+@@ -77,7 +78,7 @@ def test_reference_manifest_sniffs_curated_files_without_rewriting(tmp_path):
+         assert manifest["role"] == "face" and manifest["immutable"] is True
+         assert ref.read_bytes() == before
+ 
+-def test_versioned_reference_is_sent_with_sniffed_mime(monkeypatch):
++def test_versioned_reference_is_sent_with_sniffed_mime(monkeypatch, approved_lot_family):
+     captured = {}
+     class Part:
+         @staticmethod
+-- 
+2.47.3
+
