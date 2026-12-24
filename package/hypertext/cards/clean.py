@@ -107,6 +107,8 @@ def clean_template(
         raise RuntimeError("No image parts returned from Gemini")
 
     for part in parts:
+        if getattr(part, "thought", False):
+            continue
         inline = getattr(part, "inline_data", None)
         if inline is None:
             inline = getattr(part, "inlineData", None)

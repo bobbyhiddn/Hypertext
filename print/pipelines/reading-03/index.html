@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: 'self'; script-src file: 'self'; style-src file: 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Hypertext · Reading proof 03</title>
+<link rel="stylesheet" href="folio.css"><script defer src="shelf.js"></script><script defer src="browse.js"></script>
+</head><body>
+<header><div class="bar">
+<div class="brand"><span class="seal" aria-hidden="true"></span>Hypertext <small>Babel Alpha</small></div>
+<nav aria-label="Proof sections"><a href="#compare">Cards</a><a href="#trial">Try a hand</a><a href="#print">Decks &amp; guide</a><a href="#checks">Checks</a></nav>
+</div></header>
+<main>
+<section id="compare" aria-labelledby="book">
+<div class="intro"><div><div class="kicker">Private reading proof &nbsp; / &nbsp; 03</div>
+<h1 id="book">Compare the lettering</h1></div>
+<p>All 90 Words and 30 Lots at equal trim. The gain applies to play text. Learning type keeps its original size. Open any card for detail.</p></div>
+<div class="tools">
+<div class="picker">
+<button id="prev" aria-label="Previous card">←</button>
+<label for="pick" class="sr">Choose a card</label><select id="pick"></select>
+<button id="next" aria-label="Next card">→</button></div>
+<div class="seg" aria-label="Play text size" role="group" id="gain"><button data-g="15">+15%</button><button data-g="20">+20%</button></div>
+<div class="seg" id="focus" role="group" aria-label="Card view"><button data-v="full">Full card</button><button data-v="play">Play text</button><button data-v="lower">Learning</button></div>
+</div>
+<div class="hints" id="quick"><span>Try</span></div>
+<div id="choices" class="seg" role="group" aria-label="Visible card"></div>
+<div class="sr" role="status" id="status"></div>
+<div id="grid" aria-busy="true"></div>
+<div class="below"><p id="tip"></p><span>Screen views are for comparison. Check the ruler on paper.</span></div>
+<noscript>Use the PDF links below. The local comparison needs JavaScript.</noscript>
+</section>
+<section class="spread" id="trial" aria-labelledby="trialname">
+<div>
+<div class="kicker">01 &nbsp; / &nbsp; One sheet</div>
+<h2 id="trialname">Try a private hand</h2>
+<p>Start with Hand A. Cut on the front marks. Each hand has seven Words, one per option including Christmas. Set CREATION face up. Keep these samples separate from play.</p>
+<p>In ordinary table light, have the reader find the action, who acts, the cost, the filled dots and the bottom line. Record the card name and the exact miss or hesitation before opening the key.</p>
+<a class="cta" href="hands01/Hypertext-Hand-A.pdf">Open Hand A <small>16 MB</small></a>
+</div>
+<div class="box"><h3>Another reader?</h3>
+<p>Each hand rotates the same eight cards through different layouts. To compare the same Word at another size, use its row in the key. The reader may remember a repeated card.</p>
+<div class="minis" id="hands"></div>
+<details><summary>Observer’s key for hands A–G</summary>
+<p>Read across from the card name to the hand letter. “Old” means the Christmas control. The original STONE has an extra “they” that the corrected trials remove.</p>
+<div id="key"></div><p>Record what happened with the card and hand letter. One observation cannot separate a hard card from a difficult layout.</p></details>
+</div></section>
+<section id="print" class="spread" aria-labelledby="printname">
+<div><div class="kicker">02 &nbsp; / &nbsp; At the table</div>
+<h2 id="printname">Play one Chapter</h2>
+<p>Use one complete deck for the test. Each file has 15 sheets with the original backs. Start with pages 1 and 2 to check alignment before cutting. On sheet 12 the first two cards are Words and the rest are Lots.</p>
+<div id="decks"></div>
+<p class="fine">Each PDF is about 180 MB. Use US Letter landscape, actual size at 100% and short-edge duplex throughout. Measure the two-inch line, then check one card at 2½ × 3½ inches.</p>
+</div>
+<div class="guide">
+<div class="kicker">The two-sheet guide</div>
+<h3>Learn on blue. Look up on green.</h3>
+<a class="cta" href="../illustrated/fold-03/first/Hypertext-Folding-Guide-03.pdf">Open guide 03 <small>4 MB</small></a>
+<ol>
+<li>Pair sides 1–2 and 3–4. Check both sides against the light. Trim each from the front to 9½ × 6¾ inches.</li>
+<li>Cover up, fold the bottom row behind the top. Pleat in quarters, behind, forward, behind. Panels 01 and 04 face out.</li>
+<li>Let players run one Chapter using the guide. Note the first question, any help and the score. Leave events you missed open.</li>
+<li>Try both folded packets with all cards and the usual contents. Check whether the lid closes freely.</li></ol>
+<a href="../christmas-2026/checks/playtest-review/coverage/Hypertext-Table-Test.pdf">Separate observer sheet</a> · <a href="../christmas-2026/Hypertext-Reference.html">Full rules</a>
+</div></section>
+<section id="checks"><div class="kicker">03 &nbsp; / &nbsp; Evidence</div><h2>What to watch on paper</h2>
+<p>Check REMEMBER at the lower rule, the dot over i in HOVER, LORE in DESCEND, the T in Tower on ARK and the fine gold brace on CREATION. Check the learning script, both references and all three facts on STONE.</p>
+<p>These files use the existing artwork and lettering. Some overlapping letters needed intact matches from the same edition. No layout has been selected. The paper test, Chapter and loaded box still need observations.</p>
+<div class="links"><a href="../illustrated/fold-03/first/review.csv">29 findings</a>
+<a href="../illustrated/fold-03/first/abilities.csv">19 ability references</a>
+<a href="../format-preview/deck-05/README.md">Lettering notes</a>
+<a href="../illustrated/fold-03/together.json">Combined checks</a></div></section>
+</main><footer>Hypertext &nbsp; / &nbsp; Local proof 03 &nbsp; · &nbsp; Private playtest</footer>
+<dialog id="detail" aria-labelledby="caption"><div class="inner"><div class="row"><h3 id="caption"></h3><button id="close">Close</button></div><div class="seg" id="versions" role="group" aria-label="Detail edition"></div><div id="zoom"><img id="large" alt=""></div></div></dialog>
+</body></html>

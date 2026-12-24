@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Hypertext local file test</title>
+<label for="art">Select print files</label><input id="art" type="file" multiple accept=".png">
+<script>window.changes=0;document.querySelector('input').onchange=()=>window.changes++</script>

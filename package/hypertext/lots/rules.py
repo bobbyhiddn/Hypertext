@@ -19,6 +19,12 @@ IMAGE_MIME = "image/png"
 IMAGE_DIMENSIONS = (1024, 1536)
 SCHEMA_REVISION = "lot-rules-v2"
 
+def reward_lines(cards: int) -> tuple[str, str]:
+    """The two lines printed on the v002 face, visitor before owner."""
+    return (f"CHAPTER VALUE: {CHAPTER_VALUE[cards]} POINTS",
+            f"PORTION VALUE: {VISITOR_LETTERS[cards]}/{OWNER_LETTERS[cards]} LETTERS")
+
+
 def card_count_label(cards: int) -> str:
     if cards not in POINTS:
         raise ValueError(f"unsupported Lot size: {cards}")

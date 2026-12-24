@@ -1,0 +1,22 @@
+{
+  "task": "a5fc97e9376e184b",
+  "work": "aecb41d4-ef96-4d0f-ad3e-e96a454715bf",
+  "delivered": true,
+  "persisted": true,
+  "channel": "dashboard",
+  "manifest": "ca9ec25b6730713cc53dd9e2c8109f6943fc75db60b87f7ab7492a2c75ba683f",
+  "artifacts": [
+    {
+      "file": "Hypertext-03-Comparison.png",
+      "bytes": 6334802,
+      "sha256": "4c5d2e64aedc535b976ac17b250b7318f7e2b5041abf95626f7a26083d6a3a7c",
+      "matched": true
+    },
+    {
+      "file": "press01/Hypertext-Christmas-Proof-03.pdf",
+      "bytes": 204416675,
+      "sha256": "a1a465f8787b2825201c6b2c1402291155da606564af550c4c748ca6716cbbfb",
+      "matched": true
+    }
+  ]
+}

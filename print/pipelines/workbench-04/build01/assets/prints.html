@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1526">
+<title>Hypertext · Card comparison</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="stage.css">
+<link rel="stylesheet" href="mobile.css">
+<script>
+const priorCard = /^#type-([wl][0-9]{3})(?:-play)?$/.exec(location.hash)
+if(priorCard) location.replace('#'+priorCard[1])
+</script>
+<script defer src="deck.js"></script>
+<script defer src="library.js"></script>
+<script defer src="viewer.js"></script>
+<style>
+ .trialLink{margin-left:auto;color:var(--gold);font-size:14px;padding:9px 12px;text-underline-offset:4px}
+ .mast .notesButton{margin-left:0}
+ @media(max-width:600px){.trialLink{font-size:13px;padding:8px}.trialLink span{display:none}}
+ @media(max-width:440px){.mast .notesButton span{display:none}.mast .notesButton{width:37px;min-height:40px}.mast{padding:0 10px}}
+</style>
+<script defer src="history-link.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="brand">
+    <svg width="43" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true">
+      <path d="M24 4Q25 15 34 16Q25 17 24 28Q23 17 14 16Q23 15 24 4" fill="currentColor" stroke="none"/>
+      <path d="M24 38Q19 31 6 31L6 15Q12 15 15 18M24 38Q29 31 42 31L42 15Q36 15 33 18M2 20V35Q15 34 24 42Q33 34 46 35V20M24 30V38"/>
+      <path d="M18 11L15 7M30 11L33 7M11 21Q16 22 19 25M37 21Q32 22 29 25M11 26Q16 27 19 30M37 26Q32 27 29 30" stroke-width="1.35"/>
+    </svg>
+    Hypertext
+  </div>
+  <span class="mastTitle">Card comparison</span>
+  <a class="trialLink" href="lettering.html#w003">Lettering<span> study</span></a>
+  <button class="notesButton plain" id="openInfo" aria-label="Print notes" aria-haspopup="dialog"><i data-i="info"></i><span>Print notes</span></button>
+</header>
+<div class="shell">
+  <div id="dock">
+    <aside id="library" aria-label="Card library">
+      <div class="shelfHead">
+        <div class="libTitle"><h2>Card library</h2><span id="total">122</span><button id="dismiss" class="plain ic" aria-label="Close library"><i data-i="x"></i></button></div>
+        <label class="search"><i data-i="glass"></i><input id="query" type="search" placeholder="Search cards" aria-label="Search all cards by name or number" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+        <div id="tabs" role="group" aria-label="Filter cards"><button data-filter="all" aria-pressed="true">All</button><button data-filter="w">Words</button><button data-filter="l">Lots</button><button data-filter="b">Backs</button></div>
+      </div>
+      <nav id="list" aria-label="Choose a card"></nav>
+    </aside>
+  </div>
+  <main>
+    <div class="headRow">
+      <button id="browse" class="borderBtn" aria-haspopup="dialog"><i data-i="library"></i>Cards</button>
+      <div class="picker">
+        <button class="ic arrow" id="prev" title="Previous card (←)" aria-label="Previous card"><i data-i="left"></i></button>
+        <button class="ic arrow" id="next" title="Next card (→)" aria-label="Next card"><i data-i="right"></i></button>
+        <h1 id="title">Build</h1><span id="sub">Word 002</span>
+      </div>
+      <div class="seg" role="group" aria-label="Comparison view">
+        <button id="side" aria-pressed="true"><i data-i="side"></i>Side by side</button>
+        <button id="slider" aria-pressed="false"><i data-i="split"></i>Slider</button>
+      </div>
+    </div>
+    <section id="stage" aria-label="Print comparison">
+      <div id="art">
+        <div class="labels"><button id="oldLabel" class="old" disabled>September</button><button id="newLabel" class="new" disabled>Christmas</button></div>
+        <div id="pair" tabindex="0" aria-label="Matching views of the selected card. When zoomed, drag or use arrow keys to pan.">
+          <div id="then" class="frame"></div>
+          <div id="now" class="frame"></div>
+          <div id="divider" hidden>
+            <span id="handle"><i data-i="scrub"></i></span>
+            <input type="range" min="0" max="100" step="1" value="50" id="scrub" aria-label="September share of the card">
+          </div>
+        </div>
+      </div>
+      <div id="status" role="status" aria-live="polite"></div>
+    </section>
+    <div class="controls">
+      <div class="zoomBox">
+        <div class="focusButtons" role="group" aria-label="Inspect a detail">
+          <button id="fit" title="Fit card (0)" aria-pressed="true"><i data-i="fit"></i>Full card</button>
+          <button id="top" title="Inspect the upper right"><i data-i="corner"></i><span>Top right</span></button>
+          <button id="text" title="Inspect the lower part"><i data-i="text"></i><span>Text</span></button>
+        </div>
+        <div class="zooms">
+          <button class="ic" id="minus" title="Zoom out (−)" aria-label="Zoom out"><i data-i="minus"></i></button>
+          <output aria-label="Zoom" id="percent">100%</output>
+          <button class="ic" id="plus" title="Zoom in (+)" aria-label="Zoom in"><i data-i="plus"></i></button>
+        </div>
+      </div>
+      <div id="tip">Same 2½ × 3½ inch cut. The Christmas print fills more of the card.</div>
+    </div>
+  </main>
+</div>
+<dialog id="drawer" aria-label="Card library"></dialog>
+<dialog id="info" aria-labelledby="noteTitle">
+  <button class="plain ic" id="closeInfo" aria-label="Close print notes" autofocus><i data-i="x"></i></button>
+  <p class="kicker">Hypertext &nbsp; / &nbsp; Print notes</p>
+  <h2 id="noteTitle">What changed?</h2>
+  <p>The card is still <strong>2½ × 3½ inches</strong>. The first September print left an extra band of navy around the frame. The September 14 correction, kept in all 122 Christmas files, makes the artwork and lettering about <strong>6% larger</strong> in each direction.</p>
+  <p>Try <button data-demo="w002">Build</button> for the border, <button data-demo="w038">Sodom</button> for the top right, and <button data-demo="w003">Mighty</button> for small type. Both views zoom and move together.</p>
+  <p>These 90 Words, 30 Lots and both backs use the same trim as the Christmas PDFs. The images are compressed for the screen. Check a printed card for actual size, contrast and readability.</p>
+</dialog>
+<noscript>Enable JavaScript to compare the card formats.</noscript>
+</body>
+</html>

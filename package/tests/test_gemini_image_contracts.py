@@ -99,6 +99,8 @@ class RestContractTests(unittest.TestCase):
 
     def test_success_request_and_interleaved_response(self):
         payload = {"candidates": [{"content": {"parts": [
+            {"thought": True, "inlineData": {"mimeType": "image/png",
+             "data": base64.b64encode(png(128, 192)).decode()}},
             {"text": "done"}, {"inlineData": {"mimeType": "image/png",
              "data": base64.b64encode(PNG).decode()}}]}}]}
         result, requests = self.run_generate([payload])
@@ -111,6 +113,8 @@ class RestContractTests(unittest.TestCase):
     def test_missing_and_malformed_image_data(self):
         cases = [
             ({"candidates": []}, "No candidates"),
+            ({"candidates": [{"content": {"parts": [{"thought": True, "inlineData": {
+                "mimeType": "image/png", "data": base64.b64encode(PNG).decode()}}]}}]}, "No image"),
             ({"candidates": [{"content": {"parts": [{"text": "only"}]}}]}, "No image"),
             ({"candidates": [{"content": {"parts": [{"inlineData": {
                 "mimeType": "image/png", "data": "%%%"}}]}}]}, "malformed base64"),
@@ -175,6 +179,23 @@ class SdkContractTests(unittest.TestCase):
             with open(out, "rb") as f: result = f.read()
         return result, calls
 
+    def test_only_the_final_portrait_is_published(self):
+        interim = ns.SimpleNamespace(thought=True, inline_data=ns.SimpleNamespace(
+            mime_type="image/png", data=png(128, 192)))
+        final = ns.SimpleNamespace(inline_data=ns.SimpleNamespace(
+            mime_type="image/jpeg", data=jpeg(1664, 2496)))
+
+        def response(*parts):
+            return ns.SimpleNamespace(candidates=[ns.SimpleNamespace(
+                content=ns.SimpleNamespace(parts=parts))])
+
+        with self.assertRaisesRegex(RuntimeError, "No image"):
+            self.run_generate([response(interim)])
+        result, calls = self.run_generate([response(interim, final)])
+        self.assertEqual(calls[0]["model"], "gemini-nano-banana-3")
+        with Image.open(io.BytesIO(result)) as portrait:
+            self.assertEqual((portrait.format, portrait.size), ("PNG", (1024, 1536)))
+
     def test_success_and_default_model(self):
         inline = ns.SimpleNamespace(mime_type="image/png", data=PNG)
         response = ns.SimpleNamespace(candidates=[ns.SimpleNamespace(
@@ -228,7 +249,10 @@ class CleanEditContractTests(unittest.TestCase):
         calls = []
         inline = ns.SimpleNamespace(mime_type="image/jpeg", data=jpeg(1696, 2528))
         usage = ns.SimpleNamespace(model_dump=lambda exclude_none: {"total_token_count": 321})
-        response = ns.SimpleNamespace(parts=[ns.SimpleNamespace(inline_data=inline)],
+        response = ns.SimpleNamespace(parts=[
+            ns.SimpleNamespace(thought=True, inline_data=ns.SimpleNamespace(
+                data=b"interim", mime_type="image/jpeg")),
+            ns.SimpleNamespace(inline_data=inline)],
                                       usage_metadata=usage)
         client = ns.SimpleNamespace(models=ns.SimpleNamespace(
             generate_content=lambda **kwargs: calls.append(kwargs) or response))
@@ -304,6 +328,14 @@ class ConfigurationTests(unittest.TestCase):
                 metadata = json.load(f)
         self.assertIsNone(metadata["usage_metadata"])
 
+    def test_nano_banana_3_is_default_for_manual_runs(self):
+        with mock.patch.dict(os.environ, {}, clear=True):
+            self.assertEqual(image_model(), "gemini-nano-banana-3")
+            self.assertTrue(image_endpoint().endswith("/gemini-nano-banana-3:generateContent"))
+        workflows = Path(__file__).resolve().parents[2] / ".github/workflows"
+        for path in workflows.glob("*.yml"):
+            self.assertNotRegex(path.read_text(), r"(?m)^\s*GEMINI_IMAGE_MODEL:", path.name)
+
     def test_environment_override(self):
         with mock.patch.dict(os.environ, {"GEMINI_IMAGE_MODEL": "custom"}):
             self.assertEqual(image_model(), "custom")
@@ -316,6 +348,8 @@ class ConfigurationTests(unittest.TestCase):
 
     def test_jpeg_and_known_gemini_2k_are_normalized_to_png(self):
         for data, mime in ((jpeg(), "image/jpeg"),
+                           (jpeg(1664, 2496), "image/jpeg"),
+                           (png(1664, 2496), "image/png"),
                            (jpeg(1696, 2528), "image/jpeg"),
                            (png(1696, 2528), "image/png")):
             with self.subTest(mime=mime, size=len(data)):
@@ -327,6 +361,7 @@ class ConfigurationTests(unittest.TestCase):
 
     def test_unknown_portrait_dimensions_are_rejected_before_normalization(self):
         for data, mime in ((jpeg(2048, 3072), "image/jpeg"),
+                           (png(1664, 2495), "image/png"),
                            (png(848, 1264), "image/png")):
             with self.subTest(mime=mime), self.assertRaisesRegex(RuntimeError, "dimensions"):
                 decode_and_validate(data, mime)
@@ -440,11 +475,11 @@ class TestNoDeadModelIds(unittest.TestCase):
     of which the API still lists. Model choice belongs in gemini.config.
     """
 
-    ALLOWED = {"gemini-3.1-flash-image", "gemini-3.7-flash"}
+    ALLOWED = {DEFAULT_IMAGE_MODEL, DEFAULT_TEXT_MODEL, DEFAULT_REVIEW_MODEL}
 
     def test_no_stale_model_ids_in_package(self):
         root = Path(__file__).resolve().parents[1] / "hypertext"
-        pattern = re.compile(r"gemini-[0-9][\w.-]*")
+        pattern = re.compile(r"gemini-(?:[0-9]|nano-banana-)[\w.-]*")
         offenders = []
         for path in root.rglob("*.py"):
             for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):

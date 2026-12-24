@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypertext · Panel studies</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="lettering.css">
+<style>
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1vw;margin:16px 0}
+#grid button{padding:0;display:block;width:100%;text-align:left}
+#toggle{display:none}
+#mode{font-size:13px;color:#ffd29a}
+#grid b{font-size:18px}
+#grid figcaption{flex-wrap:wrap}
+@media(max-width:1000px){#grid{grid-template-columns:1fr 1fr;gap:18px}#toggle{display:flex}}
+@media(max-width:740px){#grid{grid-template-columns:1fr;margin:12px auto;width:min(100%,440px)}#toggle{margin-top:10px}header{gap:10px}#brand{font-size:14px}}
+.detail #grid{grid-template-columns:1fr;max-width:860px;margin-inline:auto}
+.detail #grid figure{display:block}
+@media(min-width:1200px){.detail #grid{grid-template-columns:1fr 1fr;max-width:1430px}}
+</style>
+<header><a href="./" id="brand">Hypertext</a><span>Panel studies</span><a id="prints">Prints</a><a id="study">Lettering</a></header>
+<main><div class="tools">
+<div class="name"><label><small>Four samples</small><select aria-label="Card" id="card">
+<option value="w003">Mighty</option><option value="w004">Scatter</option><option value="w008">Stone</option><option value="l002">Pentateuch</option>
+</select></label></div>
+<div class="group" id="gain"><button>+15%</button><button>+20%</button></div>
+<div class="group" id="view"><button>Full card</button><button>Play text</button><button>Learning</button></div>
+</div>
+<div class="group" id="toggle"><button>Original</button><button>A</button><button>B</button><button>C</button></div>
+<div id="grid"></div><aside><div><h1 id="what"></h1><p id="how"></p><p id="mode" role="status"></p></div></aside>
+<details><summary>Open the exact print images</summary>
+<p>Choose either Hypertext-Panels PDF from the chat. Its images open locally in this tab. Nothing is uploaded. Use the PDF ruler to check print size.</p>
+<input id="file" type="file" accept=".pdf" aria-label="Panel proof PDF">
+<p id="message" role="status"></p></details></main>
+<script src="deck.js"></script><script src="panels.js"></script>
+</html>

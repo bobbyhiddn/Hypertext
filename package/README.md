@@ -29,17 +29,13 @@ pip install -e .
 Main card generation pipeline with multiple phases.
 
 ```bash
-# Generate demo cards (full pipeline)
-python -m hypertext.pipeline.daily --phase demo --cards-dir demo_cards --parallel 4
+# Plan and generate from a series
+python -m hypertext.pipeline.daily --phase plan --series series/2026-Q1 --auto
+python -m hypertext.pipeline.daily --phase imagegen --series series/2026-Q1
 
-# Individual phases
-python -m hypertext.pipeline.daily --phase plan --cards-dir demo_cards
-python -m hypertext.pipeline.daily --phase art --cards-dir demo_cards
-python -m hypertext.pipeline.daily --phase composite --cards-dir demo_cards
-python -m hypertext.pipeline.daily --phase grade --cards-dir demo_cards
-
-# Rebuild cards that failed grading
-python -m hypertext.pipeline.daily --phase rebuild-failed --cards-dir demo_cards
+# Grade or rebuild one explicit card
+python -m hypertext.pipeline.daily --phase grade --card-dir path/to/card --style-series series/2026-Q1
+python -m hypertext.pipeline.daily --phase rebuild --card-dir path/to/card
 
 # Offline acceptance against the exact canonical type-by-rarity template
 python -m hypertext.pipeline.daily --phase visual-gate --card-dir path/to/card
@@ -49,12 +45,19 @@ hypertext visual-gate --card-dir path/to/card
 
 **Phases:**
 - `plan` - Generate card content (word, gloss, ability, stats, trivia)
-- `art` - Generate card artwork via Gemini
-- `composite` - Combine template + art + text into final card
-- `grade` - Quality check cards against rubric
+- `imagegen` - Generate the newest missing image in `--series`; `--card-dir` is rejected
+- `grade` - Quality check one `--card-dir`; every dimension must reach 100
+- `revise` - Apply a bounded revision to one `--card-dir`
+- `rebuild` - Regenerate one explicit `--card-dir`
+- `review` - Iteratively review and mutate one explicit card
 - `visual-gate` - Reject non-solid/ringed fills and noncanonical empty-pip outlines
 - `demo` - Full pipeline for demo cards
 - `rebuild-failed` - Re-run pipeline for cards that failed grading
+- `rebuild-index`, `example-cards`, `upgrade`, `gallery`, and `full` - Maintained specialist/batch phases shown by `--help`
+
+The installed `hypertext generate` command supports `plan`, `imagegen`, and
+`full` and delegates to this same pipeline. Other legacy Click surfaces fail
+closed with an unsupported-command error; they never report silent success.
 
 ---
 
@@ -226,7 +229,7 @@ python -m hypertext.gemini.image --prompt "A golden chalice" --out chalice.png
 python -m hypertext.gemini.text --prompt "Explain the word 'shalom'"
 
 # Review card quality
-python -m hypertext.gemini.review --card-dir path/to/card --threshold 85
+python -m hypertext.gemini.review --card-dir path/to/card --threshold 90
 
 # Style-referenced image generation
 python -m hypertext.gemini.style \
@@ -239,16 +242,17 @@ python -m hypertext.gemini.style \
 **Environment Variables:**
 ```bash
 GEMINI_API_KEY=your_api_key
-GEMINI_IMAGE_MODEL=gemini-3.1-flash-image  # optional; this is the default
-
-Generated card images must be PNG files at exactly 1024x1536 pixels (the
-documented Hypertext interpretation of Gemini `2:3` `2K`). The generator
-validates MIME type, decoding, format, and dimensions before atomically
-publishing the image. It also writes `outputs/generation.json` with the model,
-MIME type, dimensions, attempts, and reference count; failures replace that
-file atomically with a non-secret category and optional HTTP status.
-GEMINI_TEXT_MODEL=gemini-3.7-flash              # optional override (default: gemini-3.7-flash, also the review model)
+GEMINI_IMAGE_MODEL=gemini-nano-banana-3
+GEMINI_TEXT_MODEL=gemini-3.7-flash
+GEMINI_REVIEW_MODEL=gemini-3.7-flash
 ```
+
+The three model variables are optional overrides. For new images the package
+requests a 2K portrait at 2:3. Google’s [size table](https://ai.google.dev/gemini-api/docs/image-generation#aspect-ratios-and-image-size)
+lists 1664 × 2496 for Nano Banana 3. The generator skips interim images, checks
+the final MIME type, bytes and dimensions, then saves a 1024 × 1536 PNG.
+The generation record includes the model, MIME type, dimensions, attempts and
+reference count. A failure records its category and any HTTP status.
 
 ---
 

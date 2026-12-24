@@ -1,0 +1,110 @@
+Reproduce and refine the provided lot template reference image.
+
+INSTRUCTIONS:
+Use the reference template [1] as your primary source. Generate a refined version that:
+- Preserves the EXACT layout, frame, and geometry
+- Maintains the navy/gold color scheme
+- Keeps all panel positions and text zones in place
+- Ensures clean, crisp rendering of all elements
+
+TARGET TEMPLATE SPECIFICATIONS:
+- Orientation: Vertical (2:3 aspect ratio, 1024x1536 pixels)
+- Style: Premium lot card with antique parchment background
+- Frame: Double border (outer thin gold line, thick dark navy gap, inner thin gold line)
+- Background: Textured parchment/aged paper (Beige/Tan)
+
+EXACT LAYOUT (top to bottom):
+
+1. HEADER AREA
+   - Top-Left Badge: Dark navy blue trapezoid/tab pointing downward with "LOT" in white serif all-caps
+   - Top-Right Badge: Dark navy rectangle with gold inner border, "CARD COUNT" (small white sans-serif) above, "X-CARD" (larger white serif) below
+
+2. TITLE SECTION
+   - Main Title: "TEMPLATE LOT" centered, large bold black serif font
+   - Subtitle: "Example Subtitle for Card Type" centered below, black italicized serif font
+
+3. REWARD BANNER
+   - Shape: Dark navy blue ribbon banner with forked ends and gold trim/border
+   - Main Text: "REWARD: X Points / X Letters" in large cream/white bold serif (points and letters on SAME LINE)
+   - Secondary Text: "Wreath Bonus: +2 Points (First to record)" in smaller italicized white serif below
+
+4. COMPOSITION SECTION
+   - Format: Horizontal equation string inside rectangular box with decorative corner borders
+   - Icons & Text Sequence (left to right):
+     * Closed Book icon + "NOUN"
+     * Plus sign
+     * Pencil icon + "VERB"
+     * Plus sign
+     * Pen with sparkles icon + "ADJECTIVE"
+     * Plus sign
+     * Feather Quill icon + "NAME"
+     * Plus sign
+     * Framed Picture icon + "TITLE"
+
+5. CONTEXT SECTION
+   - Header: Dark navy blue bar with gold ornate corner flourishes, "CONTEXT" in white bold serif
+   - Body: Parchment-colored box below with placeholder text in black serif font
+
+6. FOOTER
+   - Dark navy blue strip at very bottom
+   - Left Text: "SERIES: 20XX-QX Lots" in grey/faded white text
+
+COLOR PALETTE:
+- Navy Blue: approximately #102030
+- Gold/Tan: approximately #C0A060
+- Parchment background: Beige/Tan textured
+- Text: Near-black for body, white/cream for badges and banners
+
+TYPOGRAPHY:
+- Titles: Bold serif font
+- Subtitles: Italicized serif font
+- Body text: Clean serif font
+- Badge text: Mix of sans-serif (labels) and serif (values)
+
+REFINEMENT GOALS:
+- Sharper text rendering
+- Cleaner frame edges and ribbon shapes
+- Consistent, elegant icon styling
+- Clear panel separation with proper gold trim
+- Forked ribbon ends should be crisp and symmetrical
+
+CRITICAL RULES:
+- Reward text MUST show points and letters on the SAME LINE: "REWARD: X Points / X Letters"
+- Word types in composition MUST be unbracketed: NOUN, VERB, ADJECTIVE, NAME, TITLE
+- Production variants use the canonical 5/6/7-card rewards: 8/10/14 points and opponent rewards of 2/2/3 Letters
+- The canonical six-card family includes CONGREGATION
+- Maintain double border style throughout
+- Icons should be simple, elegant, and consistent in style
+- Output ONLY the card - no surrounding text or watermarks
+
+GOVERNING SHARED VISUAL CONTRACT:
+# Hypertext face visual contract (v1)
+
+This contract is prompt input. It governs every generated Card and Lot face.
+
+## Shared invariants
+
+- Output only a sharp, flat, front-facing 1024×1536 portrait card. No crop, margin, mockup, shadow, glow, blur, halo, watermark, or duplicated element.
+- Use one continuous rounded double frame: near-black navy `#102030`, restrained antique gold `#C0A060`, and warm low-contrast parchment. Keep identical outer margins and corner radii.
+- Use high-contrast classical serif typography. Navy bars use centered cream small caps; parchment uses near-black. Keep all text inside its zone and render required labels verbatim.
+- Use the same thin gold rule weight, navy header height, parchment texture scale, footer height, and flat two-color icon language across both families.
+- Generated illustration may occupy only the designated art panel. It may not alter the frame, header, labels, facts, stats, or footer.
+
+## Card geometry
+
+- Fixed vertical order: 8% header, 9% title/gloss, 23% art, 7% three-stat row, 42% facts grid, 7% trivia, 4% footer.
+- Header: number and compact navy type pill at left; rarity word and diamonds at right. Title is centered below it and never collides with badges.
+- Facts grid is invariant: ABILITY, OT VERSE, NT VERSE, paired HEBREW/ARAMAIC and GREEK, then TRIVIA. Never rename, reorder, omit, or duplicate these labels.
+- Templates use `#XXX`, `TYPE`, `CARD TITLE`, `DEFINITION TEXT`, empty stat pips, and restrained placeholder copy only. Never use square brackets.
+
+## Card exceptions
+
+- Type changes only the white header icon and type word: NOUN closed book; VERB pencil; ADJECTIVE sparkle pencil; NAME quill; TITLE ornate empty rectangular frame in a simple white silhouette. Geometry does not change.
+- Rarity changes only the rarity word, diamond count/fill, and bounded gold ornament: COMMON one white diamond; UNCOMMON two white diamonds; RARE three white diamonds; GLORIOUS three gold diamonds plus restrained gold corner filigree. Geometry and panel fills do not change.
+
+## Lot geometry and exceptions
+
+- Lots share the frame language and typography but use a phase layout: 9% header/title, 16% reward ribbon, 31% composition, 35% context, 4% footer, with remaining space as fixed gutters.
+- Header is always `LOT` left and `CARD COUNT` plus the exact `5-CARD`, `6-CARD`, `7-CARD`, or `X-CARD` right. Composition icons use the Card type icon language and unbracketed labels.
+- 5-card: `REWARD: 8 Points / 2 Letters`, exactly five slots. 6-card: `REWARD: 10 Points / 2 Letters`, exactly six slots and title `CONGREGATION`. 7-card: `REWARD: 14 Points / 3 Letters`, exactly seven slots. Base uses X placeholders.
+- Every Lot shows exactly once: `Wreath Bonus: +2 Points (First to record)`. Size changes only title/count, reward values, slot count/composition, and a bounded increase in gold ornament; all panel coordinates remain fixed.

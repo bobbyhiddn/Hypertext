@@ -1,0 +1,6531 @@
+[
+ [
+  "w001",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    738,
+    279,
+    779
+   ],
+   [
+    81,
+    806,
+    333,
+    839
+   ],
+   [
+    81,
+    866,
+    347,
+    899
+   ],
+   [
+    81,
+    938,
+    262,
+    971
+   ],
+   [
+    81,
+    998,
+    358,
+    1032
+   ],
+   [
+    81,
+    1059,
+    324,
+    1093
+   ],
+   [
+    81,
+    1120,
+    345,
+    1161
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Each player",
+   "draws one card",
+   "from the Tower.",
+   "Then draw",
+   "three cards from",
+   "the Tower and",
+   "gain one Letter."
+  ]
+ ],
+ [
+  "w002",
+  [
+   [
+    161,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    703,
+    337,
+    743
+   ],
+   [
+    81,
+    770,
+    336,
+    802
+   ],
+   [
+    81,
+    841,
+    314,
+    873
+   ],
+   [
+    81,
+    900,
+    362,
+    940
+   ],
+   [
+    81,
+    967,
+    258,
+    1007
+   ],
+   [
+    80,
+    1034,
+    365,
+    1075
+   ],
+   [
+    81,
+    1102,
+    396,
+    1134
+   ],
+   [
+    81,
+    1161,
+    352,
+    1202
+   ]
+  ],
+  21,
+  6,
+  [
+   "ABILITY",
+   "Reveal the top four",
+   "cards of the Tower.",
+   "Add one revealed",
+   "card whose card type",
+   "is in your Lot",
+   "to your hand and put",
+   "each other revealed card",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w003",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    701,
+    396,
+    736
+   ],
+   [
+    81,
+    756,
+    340,
+    791
+   ],
+   [
+    80,
+    812,
+    267,
+    846
+   ],
+   [
+    81,
+    866,
+    329,
+    901
+   ],
+   [
+    81,
+    922,
+    309,
+    949
+   ],
+   [
+    81,
+    982,
+    394,
+    1016
+   ],
+   [
+    81,
+    1037,
+    348,
+    1065
+   ],
+   [
+    81,
+    1086,
+    396,
+    1115
+   ],
+   [
+    81,
+    1136,
+    397,
+    1164
+   ],
+   [
+    81,
+    1184,
+    270,
+    1219
+   ]
+  ],
+  19,
+  7,
+  [
+   "ABILITY",
+   "Choose another player;",
+   "that chosen player",
+   "puts one card",
+   "from that player's",
+   "hand into Sheol.",
+   "Then choose up to two",
+   "cards in Sheol with",
+   "LORE four or more and",
+   "add those chosen cards",
+   "to your hand."
+  ]
+ ],
+ [
+  "w004",
+  [
+   [
+    161,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    700,
+    321,
+    733
+   ],
+   [
+    81,
+    743,
+    357,
+    776
+   ],
+   [
+    81,
+    780,
+    314,
+    806
+   ],
+   [
+    81,
+    810,
+    287,
+    842
+   ],
+   [
+    81,
+    846,
+    348,
+    880
+   ],
+   [
+    81,
+    884,
+    337,
+    911
+   ],
+   [
+    81,
+    915,
+    393,
+    948
+   ],
+   [
+    81,
+    952,
+    394,
+    985
+   ],
+   [
+    81,
+    989,
+    499,
+    1020
+   ],
+   [
+    81,
+    1043,
+    267,
+    1069
+   ],
+   [
+    81,
+    1092,
+    292,
+    1118
+   ]
+  ],
+  4,
+  5,
+  [
+   "ABILITY",
+   "Name a card type.",
+   "Put the top six cards",
+   "of the Tower into",
+   "Sheol, then add",
+   "up to three of those",
+   "cards of the named",
+   "type to your hand; if one",
+   "of your Pages has total",
+   "CONTEXT twenty-two or more,",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w005",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    705,
+    353,
+    737
+   ],
+   [
+    80,
+    764,
+    394,
+    803
+   ],
+   [
+    81,
+    830,
+    322,
+    869
+   ],
+   [
+    80,
+    896,
+    244,
+    929
+   ],
+   [
+    81,
+    968,
+    375,
+    1007
+   ],
+   [
+    81,
+    1034,
+    308,
+    1066
+   ],
+   [
+    81,
+    1093,
+    339,
+    1132
+   ],
+   [
+    81,
+    1159,
+    353,
+    1198
+   ]
+  ],
+  23,
+  5,
+  [
+   "ABILITY",
+   "Discard two cards",
+   "of the same card type",
+   "from your hand",
+   "into Sheol.",
+   "Then gain two Letters",
+   "and add one card",
+   "from the top of the",
+   "Tower to your hand."
+  ]
+ ],
+ [
+  "w006",
+  [
+   [
+    161,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    700,
+    186,
+    728
+   ],
+   [
+    80,
+    736,
+    302,
+    771
+   ],
+   [
+    81,
+    779,
+    351,
+    815
+   ],
+   [
+    81,
+    823,
+    392,
+    851
+   ],
+   [
+    81,
+    859,
+    353,
+    894
+   ],
+   [
+    81,
+    914,
+    305,
+    943
+   ],
+   [
+    81,
+    951,
+    201,
+    979
+   ],
+   [
+    81,
+    987,
+    481,
+    1020
+   ],
+   [
+    81,
+    1047,
+    313,
+    1081
+   ],
+   [
+    81,
+    1108,
+    373,
+    1142
+   ],
+   [
+    81,
+    1169,
+    381,
+    1197
+   ]
+  ],
+  8,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "another player;",
+   "that chosen player",
+   "reveals one card from",
+   "that player's hand.",
+   "If that revealed",
+   "card has",
+   "COMPLEXITY four or more,",
+   "gain one Letter;",
+   "otherwise, draw one",
+   "card from the Tower."
+  ]
+ ],
+ [
+  "w007",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    712,
+    370,
+    750
+   ],
+   [
+    80,
+    777,
+    363,
+    808
+   ],
+   [
+    81,
+    847,
+    245,
+    878
+   ],
+   [
+    80,
+    905,
+    377,
+    937
+   ],
+   [
+    81,
+    964,
+    388,
+    995
+   ],
+   [
+    81,
+    1022,
+    311,
+    1060
+   ],
+   [
+    81,
+    1087,
+    333,
+    1125
+   ],
+   [
+    81,
+    1152,
+    352,
+    1190
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards that has",
+   "CONTEXT four or more",
+   "to your hand and",
+   "put the other cards",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w008",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    729,
+    348,
+    758
+   ],
+   [
+    81,
+    785,
+    237,
+    814
+   ],
+   [
+    81,
+    841,
+    264,
+    870
+   ],
+   [
+    81,
+    909,
+    394,
+    938
+   ],
+   [
+    81,
+    965,
+    291,
+    994
+   ],
+   [
+    81,
+    1021,
+    377,
+    1057
+   ],
+   [
+    81,
+    1084,
+    393,
+    1113
+   ],
+   [
+    81,
+    1140,
+    375,
+    1169
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "three cards",
+   "of the Tower.",
+   "Add one of those cards",
+   "that is a NOUN",
+   "to your hand and put",
+   "the other cards on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w009",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    713,
+    341,
+    749
+   ],
+   [
+    81,
+    776,
+    343,
+    805
+   ],
+   [
+    80,
+    844,
+    385,
+    873
+   ],
+   [
+    81,
+    900,
+    336,
+    937
+   ],
+   [
+    81,
+    964,
+    334,
+    1000
+   ],
+   [
+    81,
+    1027,
+    317,
+    1063
+   ],
+   [
+    81,
+    1090,
+    341,
+    1126
+   ],
+   [
+    81,
+    1153,
+    358,
+    1189
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Reveal the top four",
+   "cards of the Tower.",
+   "Add one revealed card",
+   "whose card type is",
+   "in the Chapter Lot",
+   "to your hand and",
+   "put the other cards",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w010",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    726,
+    394,
+    763
+   ],
+   [
+    81,
+    790,
+    381,
+    820
+   ],
+   [
+    80,
+    859,
+    256,
+    888
+   ],
+   [
+    81,
+    915,
+    392,
+    944
+   ],
+   [
+    81,
+    971,
+    489,
+    999
+   ],
+   [
+    81,
+    1026,
+    396,
+    1062
+   ],
+   [
+    81,
+    1089,
+    396,
+    1118
+   ],
+   [
+    81,
+    1145,
+    397,
+    1174
+   ]
+  ],
+  27,
+  5,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards that has",
+   "COMPLEXITY four or more",
+   "to your hand and put",
+   "the other cards on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w011",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    274,
+    729
+   ],
+   [
+    81,
+    746,
+    323,
+    781
+   ],
+   [
+    81,
+    798,
+    245,
+    826
+   ],
+   [
+    81,
+    856,
+    277,
+    884
+   ],
+   [
+    82,
+    902,
+    253,
+    930
+   ],
+   [
+    80,
+    948,
+    301,
+    977
+   ],
+   [
+    81,
+    994,
+    384,
+    1028
+   ],
+   [
+    80,
+    1046,
+    396,
+    1075
+   ],
+   [
+    81,
+    1092,
+    347,
+    1127
+   ],
+   [
+    81,
+    1144,
+    297,
+    1173
+   ],
+   [
+    81,
+    1190,
+    329,
+    1219
+   ]
+  ],
+  17,
+  8,
+  [
+   "ABILITY",
+   "Put one card",
+   "from your hand",
+   "into Sheol.",
+   "Then choose",
+   "one card in",
+   "Sheol that has",
+   "LORE four or more,",
+   "add that chosen card",
+   "to your hand and",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w012",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    714,
+    265,
+    744
+   ],
+   [
+    81,
+    771,
+    350,
+    808
+   ],
+   [
+    81,
+    835,
+    360,
+    873
+   ],
+   [
+    80,
+    912,
+    384,
+    942
+   ],
+   [
+    80,
+    969,
+    390,
+    1000
+   ],
+   [
+    81,
+    1027,
+    358,
+    1065
+   ],
+   [
+    81,
+    1092,
+    371,
+    1123
+   ],
+   [
+    81,
+    1150,
+    269,
+    1188
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Add one card",
+   "from the top of the",
+   "Tower to your hand.",
+   "Then choose one card",
+   "in Sheol of that added",
+   "card's card type and",
+   "add that chosen card",
+   "to your hand."
+  ]
+ ],
+ [
+  "w013",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    82,
+    719,
+    374,
+    765
+   ],
+   [
+    81,
+    792,
+    316,
+    828
+   ],
+   [
+    81,
+    855,
+    359,
+    901
+   ],
+   [
+    81,
+    928,
+    360,
+    974
+   ],
+   [
+    81,
+    1001,
+    322,
+    1047
+   ],
+   [
+    81,
+    1074,
+    396,
+    1110
+   ],
+   [
+    81,
+    1137,
+    310,
+    1183
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Choose up to two",
+   "cards in Sheol",
+   "whose card type",
+   "is in one of your",
+   "Pages and add",
+   "those chosen cards",
+   "to your hand."
+  ]
+ ],
+ [
+  "w014",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    798,
+    214,
+    832
+   ],
+   [
+    80,
+    859,
+    318,
+    893
+   ],
+   [
+    80,
+    920,
+    487,
+    954
+   ],
+   [
+    81,
+    968,
+    356,
+    1011
+   ],
+   [
+    81,
+    1026,
+    267,
+    1060
+   ],
+   [
+    81,
+    1086,
+    258,
+    1129
+   ],
+   [
+    81,
+    1143,
+    267,
+    1174
+   ]
+  ],
+  14,
+  10,
+  [
+   "ABILITY",
+   "Discard",
+   "one card with",
+   "CONTEXT four or more",
+   "from your hand",
+   "into Sheol.",
+   "Then gain",
+   "one Letter."
+  ]
+ ],
+ [
+  "w015",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    397,
+    734
+   ],
+   [
+    81,
+    752,
+    340,
+    786
+   ],
+   [
+    81,
+    804,
+    378,
+    831
+   ],
+   [
+    81,
+    850,
+    339,
+    884
+   ],
+   [
+    81,
+    914,
+    339,
+    941
+   ],
+   [
+    81,
+    960,
+    242,
+    987
+   ],
+   [
+    81,
+    1006,
+    296,
+    1030
+   ],
+   [
+    81,
+    1048,
+    396,
+    1075
+   ],
+   [
+    81,
+    1094,
+    349,
+    1128
+   ],
+   [
+    81,
+    1146,
+    339,
+    1173
+   ],
+   [
+    81,
+    1192,
+    302,
+    1219
+   ]
+  ],
+  18,
+  6,
+  [
+   "ABILITY",
+   "Choose another player;",
+   "that chosen player",
+   "reveals one card from",
+   "that player's hand.",
+   "Then add one card",
+   "of the same",
+   "COMPLEXITY as",
+   "that revealed card from",
+   "Sheol to your hand",
+   "and draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w016",
+  [
+   [
+    161,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    727,
+    368,
+    763
+   ],
+   [
+    81,
+    790,
+    342,
+    819
+   ],
+   [
+    80,
+    858,
+    391,
+    887
+   ],
+   [
+    81,
+    914,
+    190,
+    943
+   ],
+   [
+    82,
+    970,
+    334,
+    998
+   ],
+   [
+    81,
+    1025,
+    372,
+    1061
+   ],
+   [
+    81,
+    1088,
+    380,
+    1117
+   ],
+   [
+    81,
+    1144,
+    371,
+    1172
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower.",
+   "Add one of those cards",
+   "that has",
+   "LORE four or more",
+   "to your hand and put",
+   "the other cards on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w017",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    398,
+    739
+   ],
+   [
+    80,
+    762,
+    389,
+    792
+   ],
+   [
+    81,
+    826,
+    309,
+    864
+   ],
+   [
+    81,
+    886,
+    309,
+    916
+   ],
+   [
+    81,
+    938,
+    317,
+    968
+   ],
+   [
+    81,
+    990,
+    465,
+    1020
+   ],
+   [
+    80,
+    1047,
+    384,
+    1084
+   ],
+   [
+    81,
+    1111,
+    395,
+    1149
+   ],
+   [
+    81,
+    1176,
+    252,
+    1206
+   ]
+  ],
+  18,
+  9,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower.",
+   "Add up to two",
+   "of those cards",
+   "that each have",
+   "CONTEXT four or more",
+   "to your hand, then",
+   "put each other card",
+   "into Sheol."
+  ]
+ ],
+ [
+  "w018",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    733,
+    391,
+    773
+   ],
+   [
+    81,
+    800,
+    380,
+    833
+   ],
+   [
+    80,
+    872,
+    256,
+    905
+   ],
+   [
+    81,
+    932,
+    260,
+    965
+   ],
+   [
+    81,
+    992,
+    352,
+    1033
+   ],
+   [
+    81,
+    1060,
+    367,
+    1101
+   ],
+   [
+    81,
+    1128,
+    396,
+    1168
+   ]
+  ],
+  28,
+  9,
+  [
+   "ABILITY",
+   "Look at the top two",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards",
+   "to your hand and",
+   "put the other card",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w019",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    394,
+    739
+   ],
+   [
+    81,
+    756,
+    375,
+    786
+   ],
+   [
+    80,
+    816,
+    250,
+    846
+   ],
+   [
+    82,
+    864,
+    361,
+    895
+   ],
+   [
+    81,
+    912,
+    378,
+    949
+   ],
+   [
+    80,
+    967,
+    348,
+    1006
+   ],
+   [
+    80,
+    1024,
+    372,
+    1061
+   ],
+   [
+    80,
+    1078,
+    301,
+    1109
+   ],
+   [
+    81,
+    1127,
+    368,
+    1164
+   ],
+   [
+    81,
+    1182,
+    320,
+    1219
+   ]
+  ],
+  18,
+  7,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards whose",
+   "card type is in your",
+   "Lot to your hand,",
+   "put the other cards",
+   "on the bottom",
+   "of the Tower; then",
+   "gain one Letter."
+  ]
+ ],
+ [
+  "w020",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    82,
+    700,
+    361,
+    735
+   ],
+   [
+    81,
+    742,
+    389,
+    770
+   ],
+   [
+    81,
+    776,
+    287,
+    811
+   ],
+   [
+    81,
+    818,
+    376,
+    853
+   ],
+   [
+    81,
+    859,
+    335,
+    888
+   ],
+   [
+    80,
+    894,
+    366,
+    929
+   ],
+   [
+    82,
+    943,
+    494,
+    979
+   ],
+   [
+    81,
+    985,
+    475,
+    1020
+   ],
+   [
+    81,
+    1045,
+    288,
+    1073
+   ],
+   [
+    81,
+    1098,
+    315,
+    1126
+   ]
+  ],
+  6,
+  6,
+  [
+   "ABILITY",
+   "Choose up to three",
+   "cards in Sheol whose",
+   "card type is in",
+   "the Chapter Lot and",
+   "add those chosen",
+   "cards to your hand.",
+   "If one of your Pages has total",
+   "LORE twenty-two or more,",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w021",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    700,
+    397,
+    737
+   ],
+   [
+    81,
+    763,
+    385,
+    792
+   ],
+   [
+    81,
+    830,
+    358,
+    859
+   ],
+   [
+    81,
+    885,
+    338,
+    914
+   ],
+   [
+    81,
+    940,
+    371,
+    976
+   ],
+   [
+    81,
+    1002,
+    356,
+    1039
+   ],
+   [
+    81,
+    1064,
+    314,
+    1101
+   ],
+   [
+    81,
+    1127,
+    344,
+    1156
+   ],
+   [
+    81,
+    1182,
+    354,
+    1219
+   ]
+  ],
+  18,
+  8,
+  [
+   "ABILITY",
+   "Reveal the top three",
+   "cards of the Tower.",
+   "Add one revealed",
+   "card whose card",
+   "type is in your Lot",
+   "to your hand and",
+   "put each other",
+   "revealed card on",
+   "top of the Tower."
+  ]
+ ],
+ [
+  "w022",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    734,
+    386,
+    771
+   ],
+   [
+    81,
+    810,
+    394,
+    847
+   ],
+   [
+    80,
+    874,
+    393,
+    911
+   ],
+   [
+    81,
+    938,
+    370,
+    975
+   ],
+   [
+    81,
+    1002,
+    393,
+    1039
+   ],
+   [
+    81,
+    1066,
+    316,
+    1102
+   ],
+   [
+    82,
+    1129,
+    383,
+    1166
+   ]
+  ],
+  27,
+  9,
+  [
+   "ABILITY",
+   "Choose another player.",
+   "Each of you reveals one",
+   "card from your hand; if",
+   "your revealed card has",
+   "the higher COMPLEXITY,",
+   "add up to two cards",
+   "from Sheol to your hand."
+  ]
+ ],
+ [
+  "w023",
+  [
+   [
+    160,
+    652,
+    319,
+    681
+   ],
+   [
+    81,
+    699,
+    188,
+    728
+   ],
+   [
+    81,
+    743,
+    302,
+    779
+   ],
+   [
+    81,
+    806,
+    363,
+    842
+   ],
+   [
+    81,
+    858,
+    318,
+    887
+   ],
+   [
+    81,
+    902,
+    345,
+    939
+   ],
+   [
+    81,
+    954,
+    354,
+    988
+   ],
+   [
+    81,
+    1003,
+    352,
+    1031
+   ],
+   [
+    81,
+    1046,
+    317,
+    1074
+   ],
+   [
+    81,
+    1089,
+    377,
+    1124
+   ],
+   [
+    81,
+    1139,
+    338,
+    1168
+   ],
+   [
+    81,
+    1183,
+    367,
+    1219
+   ]
+  ],
+  15,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "another player.",
+   "That chosen player",
+   "reveals one card",
+   "from that player's",
+   "hand; then choose",
+   "two cards in Sheol",
+   "of that revealed",
+   "card's card type and",
+   "add those chosen",
+   "cards to your hand."
+  ]
+ ],
+ [
+  "w024",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    704,
+    275,
+    735
+   ],
+   [
+    81,
+    762,
+    312,
+    801
+   ],
+   [
+    81,
+    840,
+    341,
+    879
+   ],
+   [
+    81,
+    906,
+    309,
+    945
+   ],
+   [
+    82,
+    972,
+    343,
+    1011
+   ],
+   [
+    81,
+    1038,
+    396,
+    1077
+   ],
+   [
+    80,
+    1104,
+    367,
+    1135
+   ],
+   [
+    81,
+    1162,
+    361,
+    1201
+   ]
+  ],
+  21,
+  5,
+  [
+   "ABILITY",
+   "Put this card",
+   "in front of you.",
+   "When any player",
+   "records a Page,",
+   "you may activate",
+   "one card in that Page;",
+   "that activated card",
+   "stays in that Page."
+  ]
+ ],
+ [
+  "w025",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    702,
+    204,
+    736
+   ],
+   [
+    81,
+    763,
+    381,
+    805
+   ],
+   [
+    81,
+    844,
+    356,
+    878
+   ],
+   [
+    82,
+    905,
+    316,
+    945
+   ],
+   [
+    81,
+    972,
+    348,
+    1006
+   ],
+   [
+    81,
+    1033,
+    379,
+    1075
+   ],
+   [
+    81,
+    1102,
+    390,
+    1135
+   ],
+   [
+    81,
+    1162,
+    300,
+    1204
+   ]
+  ],
+  19,
+  10,
+  [
+   "ABILITY",
+   "Discard",
+   "one of your Pages.",
+   "Then choose five",
+   "cards in Sheol,",
+   "one card of each",
+   "card type, and add",
+   "those chosen cards",
+   "to your hand."
+  ]
+ ],
+ [
+  "w026",
+  [
+   [
+    159,
+    652,
+    318,
+    683
+   ],
+   [
+    80,
+    713,
+    179,
+    742
+   ],
+   [
+    80,
+    769,
+    327,
+    805
+   ],
+   [
+    81,
+    844,
+    394,
+    880
+   ],
+   [
+    80,
+    907,
+    372,
+    943
+   ],
+   [
+    81,
+    970,
+    390,
+    1007
+   ],
+   [
+    81,
+    1034,
+    373,
+    1071
+   ],
+   [
+    81,
+    1098,
+    371,
+    1133
+   ],
+   [
+    81,
+    1160,
+    360,
+    1190
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Discard",
+   "one of your Pages.",
+   "Name a card type; each",
+   "player puts every card",
+   "of the named type from",
+   "that player's hand into",
+   "Sheol, then draw three",
+   "cards from the Tower."
+  ]
+ ],
+ [
+  "w027",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    80,
+    734,
+    204,
+    768
+   ],
+   [
+    81,
+    795,
+    340,
+    837
+   ],
+   [
+    82,
+    864,
+    395,
+    906
+   ],
+   [
+    81,
+    933,
+    388,
+    975
+   ],
+   [
+    81,
+    1014,
+    263,
+    1047
+   ],
+   [
+    81,
+    1074,
+    242,
+    1107
+   ],
+   [
+    81,
+    1134,
+    348,
+    1167
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "another player;",
+   "that chosen player",
+   "spends one Letter.",
+   "Then draw",
+   "two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w028",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    700,
+    324,
+    729
+   ],
+   [
+    81,
+    736,
+    278,
+    772
+   ],
+   [
+    81,
+    780,
+    348,
+    809
+   ],
+   [
+    81,
+    816,
+    353,
+    845
+   ],
+   [
+    81,
+    852,
+    368,
+    889
+   ],
+   [
+    80,
+    906,
+    396,
+    942
+   ],
+   [
+    81,
+    950,
+    216,
+    978
+   ],
+   [
+    80,
+    985,
+    494,
+    1020
+   ],
+   [
+    81,
+    1046,
+    340,
+    1075
+   ],
+   [
+    81,
+    1101,
+    327,
+    1130
+   ]
+  ],
+  7,
+  10,
+  [
+   "ABILITY",
+   "Reveal one card",
+   "from the top",
+   "of the Tower and",
+   "add that revealed",
+   "card to your hand.",
+   "If one of your Pages",
+   "has total",
+   "LORE twenty-two or more,",
+   "draw three cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w029",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    716,
+    193,
+    747
+   ],
+   [
+    81,
+    774,
+    358,
+    813
+   ],
+   [
+    80,
+    852,
+    386,
+    890
+   ],
+   [
+    81,
+    917,
+    363,
+    948
+   ],
+   [
+    81,
+    975,
+    392,
+    1006
+   ],
+   [
+    82,
+    1033,
+    356,
+    1070
+   ],
+   [
+    80,
+    1097,
+    314,
+    1128
+   ],
+   [
+    81,
+    1155,
+    318,
+    1186
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Discard",
+   "one of your Pages.",
+   "Return every card in",
+   "Sheol to the Tower",
+   "and shuffle the cards",
+   "in the Tower, then",
+   "draw four cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w030",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    700,
+    193,
+    732
+   ],
+   [
+    81,
+    759,
+    379,
+    791
+   ],
+   [
+    81,
+    818,
+    342,
+    850
+   ],
+   [
+    81,
+    877,
+    372,
+    909
+   ],
+   [
+    81,
+    936,
+    269,
+    968
+   ],
+   [
+    82,
+    995,
+    348,
+    1027
+   ],
+   [
+    81,
+    1066,
+    247,
+    1098
+   ],
+   [
+    81,
+    1125,
+    254,
+    1157
+   ],
+   [
+    81,
+    1184,
+    326,
+    1216
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "one COMMON card",
+   "in Sheol that has",
+   "LORE four or more",
+   "and activate",
+   "that chosen card.",
+   "Then draw",
+   "three cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w031",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    712,
+    322,
+    744
+   ],
+   [
+    81,
+    771,
+    274,
+    810
+   ],
+   [
+    80,
+    837,
+    345,
+    869
+   ],
+   [
+    80,
+    896,
+    349,
+    928
+   ],
+   [
+    81,
+    955,
+    363,
+    995
+   ],
+   [
+    82,
+    1034,
+    343,
+    1066
+   ],
+   [
+    80,
+    1093,
+    349,
+    1132
+   ],
+   [
+    81,
+    1159,
+    282,
+    1191
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Reveal one card",
+   "from the top",
+   "of the Tower and",
+   "add that revealed",
+   "card to your hand.",
+   "Then look at one",
+   "card from the top",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w032",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    728,
+    395,
+    772
+   ],
+   [
+    81,
+    799,
+    389,
+    834
+   ],
+   [
+    81,
+    873,
+    357,
+    908
+   ],
+   [
+    81,
+    935,
+    384,
+    979
+   ],
+   [
+    81,
+    1006,
+    363,
+    1050
+   ],
+   [
+    81,
+    1077,
+    393,
+    1112
+   ],
+   [
+    81,
+    1139,
+    293,
+    1174
+   ]
+  ],
+  27,
+  9,
+  [
+   "ABILITY",
+   "Look at the top two",
+   "cards of the Tower.",
+   "Add one of those",
+   "cards to your hand",
+   "and put the other",
+   "card on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w033",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    337,
+    736
+   ],
+   [
+    81,
+    763,
+    274,
+    806
+   ],
+   [
+    81,
+    833,
+    282,
+    868
+   ],
+   [
+    81,
+    907,
+    350,
+    951
+   ],
+   [
+    80,
+    978,
+    375,
+    1013
+   ],
+   [
+    81,
+    1040,
+    363,
+    1082
+   ],
+   [
+    81,
+    1109,
+    296,
+    1144
+   ],
+   [
+    80,
+    1171,
+    322,
+    1206
+   ]
+  ],
+  23,
+  10,
+  [
+   "ABILITY",
+   "Look at one card",
+   "from the top",
+   "of the Tower.",
+   "You may put that",
+   "card on the bottom",
+   "of the Tower; then",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w034",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    706,
+    325,
+    739
+   ],
+   [
+    81,
+    766,
+    342,
+    810
+   ],
+   [
+    81,
+    837,
+    320,
+    872
+   ],
+   [
+    81,
+    899,
+    299,
+    934
+   ],
+   [
+    81,
+    973,
+    268,
+    1007
+   ],
+   [
+    81,
+    1034,
+    377,
+    1077
+   ],
+   [
+    80,
+    1104,
+    329,
+    1138
+   ],
+   [
+    81,
+    1165,
+    343,
+    1199
+   ]
+  ],
+  24,
+  10,
+  [
+   "ABILITY",
+   "Put one NOUN",
+   "from your hand",
+   "on the bottom",
+   "of the Tower.",
+   "At the start",
+   "of your next turn,",
+   "draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w035",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    714,
+    368,
+    746
+   ],
+   [
+    80,
+    773,
+    243,
+    805
+   ],
+   [
+    81,
+    832,
+    276,
+    864
+   ],
+   [
+    80,
+    903,
+    394,
+    944
+   ],
+   [
+    81,
+    971,
+    355,
+    1003
+   ],
+   [
+    82,
+    1030,
+    321,
+    1062
+   ],
+   [
+    81,
+    1089,
+    396,
+    1130
+   ],
+   [
+    80,
+    1157,
+    374,
+    1189
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "three cards",
+   "of the Tower.",
+   "Add up to two of those",
+   "cards that each have",
+   "LORE four or more",
+   "to your hand and put the",
+   "other cards into Sheol."
+  ]
+ ],
+ [
+  "w036",
+  [
+   [
+    160,
+    652,
+    318,
+    684
+   ],
+   [
+    81,
+    743,
+    385,
+    781
+   ],
+   [
+    81,
+    808,
+    351,
+    838
+   ],
+   [
+    81,
+    865,
+    362,
+    903
+   ],
+   [
+    80,
+    942,
+    395,
+    973
+   ],
+   [
+    81,
+    1000,
+    394,
+    1037
+   ],
+   [
+    80,
+    1064,
+    350,
+    1093
+   ],
+   [
+    81,
+    1120,
+    344,
+    1156
+   ]
+  ],
+  27,
+  5,
+  [
+   "ABILITY",
+   "Name a card type, then",
+   "reveal one card from",
+   "the top of the Tower.",
+   "Add that revealed card to",
+   "your hand; if that revealed",
+   "card is not the named",
+   "type, gain one Letter."
+  ]
+ ],
+ [
+  "w037",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    732,
+    396,
+    773
+   ],
+   [
+    81,
+    800,
+    364,
+    833
+   ],
+   [
+    81,
+    860,
+    380,
+    901
+   ],
+   [
+    81,
+    928,
+    362,
+    968
+   ],
+   [
+    81,
+    995,
+    377,
+    1036
+   ],
+   [
+    81,
+    1075,
+    384,
+    1108
+   ],
+   [
+    81,
+    1135,
+    321,
+    1167
+   ]
+  ],
+  27,
+  8,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower",
+   "and put those cards",
+   "back on top of the",
+   "Tower in any order.",
+   "Then draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w038",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    742,
+    370,
+    778
+   ],
+   [
+    80,
+    805,
+    396,
+    834
+   ],
+   [
+    81,
+    873,
+    371,
+    909
+   ],
+   [
+    82,
+    936,
+    379,
+    973
+   ],
+   [
+    81,
+    1000,
+    385,
+    1036
+   ],
+   [
+    81,
+    1063,
+    391,
+    1099
+   ],
+   [
+    81,
+    1126,
+    361,
+    1155
+   ]
+  ],
+  34,
+  7,
+  [
+   "ABILITY",
+   "Put the top five cards",
+   "of the Tower into Sheol.",
+   "Then add up to three",
+   "of those cards to your",
+   "hand and put one card",
+   "from your hand on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w039",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    735,
+    395,
+    775
+   ],
+   [
+    80,
+    802,
+    391,
+    842
+   ],
+   [
+    82,
+    869,
+    397,
+    901
+   ],
+   [
+    80,
+    940,
+    397,
+    980
+   ],
+   [
+    81,
+    1007,
+    393,
+    1039
+   ],
+   [
+    81,
+    1066,
+    353,
+    1098
+   ],
+   [
+    81,
+    1125,
+    276,
+    1165
+   ]
+  ],
+  27,
+  5,
+  [
+   "ABILITY",
+   "Each player exchanges",
+   "that player's Lot for a",
+   "new one from the Lots.",
+   "Then choose up to four",
+   "cards in Sheol and add",
+   "those chosen cards",
+   "to your hand."
+  ]
+ ],
+ [
+  "w040",
+  [
+   [
+    160,
+    652,
+    318,
+    684
+   ],
+   [
+    81,
+    730,
+    389,
+    765
+   ],
+   [
+    81,
+    792,
+    233,
+    827
+   ],
+   [
+    81,
+    854,
+    290,
+    889
+   ],
+   [
+    80,
+    928,
+    448,
+    963
+   ],
+   [
+    82,
+    990,
+    356,
+    1033
+   ],
+   [
+    81,
+    1060,
+    370,
+    1103
+   ],
+   [
+    80,
+    1130,
+    397,
+    1173
+   ]
+  ],
+  27,
+  8,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "two cards",
+   "of the Tower.",
+   "Add one of those cards",
+   "to your hand and",
+   "put the other card",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w041",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    395,
+    738
+   ],
+   [
+    81,
+    756,
+    378,
+    792
+   ],
+   [
+    81,
+    810,
+    370,
+    839
+   ],
+   [
+    81,
+    869,
+    297,
+    905
+   ],
+   [
+    81,
+    923,
+    297,
+    952
+   ],
+   [
+    80,
+    970,
+    362,
+    1006
+   ],
+   [
+    82,
+    1024,
+    394,
+    1062
+   ],
+   [
+    81,
+    1080,
+    380,
+    1109
+   ],
+   [
+    81,
+    1127,
+    356,
+    1164
+   ],
+   [
+    80,
+    1182,
+    373,
+    1219
+   ]
+  ],
+  18,
+  6,
+  [
+   "ABILITY",
+   "Name a card type and",
+   "reveal the top three",
+   "cards of the Tower.",
+   "Add up to two",
+   "revealed cards",
+   "of the named type",
+   "to your hand and put",
+   "each other revealed",
+   "card on top of the",
+   "Tower in any order."
+  ]
+ ],
+ [
+  "w042",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    705,
+    327,
+    747
+   ],
+   [
+    80,
+    774,
+    259,
+    808
+   ],
+   [
+    81,
+    835,
+    293,
+    869
+   ],
+   [
+    81,
+    908,
+    357,
+    942
+   ],
+   [
+    80,
+    969,
+    384,
+    1012
+   ],
+   [
+    81,
+    1039,
+    364,
+    1080
+   ],
+   [
+    82,
+    1107,
+    395,
+    1140
+   ],
+   [
+    81,
+    1167,
+    292,
+    1200
+   ]
+  ],
+  22,
+  6,
+  [
+   "ABILITY",
+   "Look at the top",
+   "three cards",
+   "of the Tower.",
+   "Add one of those",
+   "cards to your hand",
+   "and put the other",
+   "cards on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w043",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    745,
+    364,
+    775
+   ],
+   [
+    81,
+    802,
+    397,
+    839
+   ],
+   [
+    81,
+    866,
+    386,
+    903
+   ],
+   [
+    80,
+    930,
+    385,
+    960
+   ],
+   [
+    81,
+    987,
+    356,
+    1024
+   ],
+   [
+    81,
+    1063,
+    379,
+    1094
+   ],
+   [
+    81,
+    1121,
+    319,
+    1151
+   ]
+  ],
+  27,
+  5,
+  [
+   "ABILITY",
+   "Choose one card in",
+   "Sheol whose card type",
+   "is in the Chapter Lot",
+   "and add that chosen",
+   "card to your hand.",
+   "Then draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w044",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    710,
+    358,
+    743
+   ],
+   [
+    81,
+    770,
+    397,
+    811
+   ],
+   [
+    81,
+    838,
+    304,
+    871
+   ],
+   [
+    80,
+    898,
+    284,
+    931
+   ],
+   [
+    81,
+    970,
+    370,
+    1003
+   ],
+   [
+    81,
+    1030,
+    338,
+    1063
+   ],
+   [
+    81,
+    1090,
+    280,
+    1124
+   ],
+   [
+    81,
+    1151,
+    287,
+    1192
+   ]
+  ],
+  27,
+  9,
+  [
+   "ABILITY",
+   "Put one card from",
+   "the top of the Tower",
+   "on the bottom",
+   "of the Tower.",
+   "Then add one card",
+   "from the bottom",
+   "of the Tower",
+   "to your hand."
+  ]
+ ],
+ [
+  "w045",
+  [
+   [
+    161,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    736,
+    324,
+    771
+   ],
+   [
+    82,
+    798,
+    349,
+    833
+   ],
+   [
+    81,
+    872,
+    263,
+    907
+   ],
+   [
+    82,
+    934,
+    381,
+    969
+   ],
+   [
+    81,
+    996,
+    332,
+    1031
+   ],
+   [
+    81,
+    1058,
+    346,
+    1093
+   ],
+   [
+    81,
+    1120,
+    388,
+    1164
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Draw one card",
+   "from the Tower.",
+   "Then draw",
+   "one card from the",
+   "Tower for each",
+   "card fewer than",
+   "four in your hand."
+  ]
+ ],
+ [
+  "w046",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    80,
+    736,
+    342,
+    770
+   ],
+   [
+    81,
+    797,
+    383,
+    839
+   ],
+   [
+    81,
+    866,
+    388,
+    900
+   ],
+   [
+    81,
+    927,
+    344,
+    961
+   ],
+   [
+    81,
+    988,
+    287,
+    1022
+   ],
+   [
+    81,
+    1061,
+    351,
+    1095
+   ],
+   [
+    80,
+    1122,
+    383,
+    1165
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at one card",
+   "from the top of the",
+   "Tower and one card",
+   "from the bottom",
+   "of the Tower.",
+   "Add one of those",
+   "cards to your hand."
+  ]
+ ],
+ [
+  "w047",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    700,
+    322,
+    734
+   ],
+   [
+    81,
+    761,
+    381,
+    788
+   ],
+   [
+    81,
+    815,
+    336,
+    842
+   ],
+   [
+    80,
+    869,
+    262,
+    903
+   ],
+   [
+    80,
+    942,
+    329,
+    976
+   ],
+   [
+    81,
+    1003,
+    334,
+    1036
+   ],
+   [
+    81,
+    1063,
+    364,
+    1096
+   ],
+   [
+    81,
+    1123,
+    323,
+    1156
+   ],
+   [
+    81,
+    1183,
+    369,
+    1218
+   ]
+  ],
+  18,
+  10,
+  [
+   "ABILITY",
+   "Choose up to four",
+   "cards in Sheol and add",
+   "those chosen cards",
+   "to your hand.",
+   "Then put one card",
+   "from your hand on",
+   "top of the Tower and",
+   "put one card from",
+   "your hand into Sheol."
+  ]
+ ],
+ [
+  "w048",
+  [
+   [
+    160,
+    652,
+    318,
+    681
+   ],
+   [
+    81,
+    762,
+    350,
+    796
+   ],
+   [
+    81,
+    823,
+    359,
+    864
+   ],
+   [
+    81,
+    891,
+    233,
+    933
+   ],
+   [
+    81,
+    960,
+    363,
+    994
+   ],
+   [
+    81,
+    1021,
+    318,
+    1063
+   ],
+   [
+    81,
+    1090,
+    380,
+    1132
+   ]
+  ],
+  28,
+  10,
+  [
+   "ABILITY",
+   "Draw two cards",
+   "from the Tower,",
+   "then put",
+   "one NOUN from",
+   "your hand on",
+   "top of the Tower."
+  ]
+ ],
+ [
+  "w049",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    736,
+    328,
+    770
+   ],
+   [
+    81,
+    797,
+    280,
+    839
+   ],
+   [
+    81,
+    866,
+    353,
+    900
+   ],
+   [
+    80,
+    927,
+    355,
+    961
+   ],
+   [
+    80,
+    988,
+    370,
+    1030
+   ],
+   [
+    81,
+    1069,
+    340,
+    1102
+   ],
+   [
+    81,
+    1129,
+    379,
+    1162
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Reveal one card",
+   "from the top",
+   "of the Tower and",
+   "add that revealed",
+   "card to your hand.",
+   "Then shuffle the",
+   "cards in the Tower."
+  ]
+ ],
+ [
+  "w050",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    740,
+    395,
+    775
+   ],
+   [
+    82,
+    802,
+    393,
+    845
+   ],
+   [
+    80,
+    872,
+    357,
+    907
+   ],
+   [
+    81,
+    934,
+    320,
+    969
+   ],
+   [
+    81,
+    996,
+    388,
+    1037
+   ],
+   [
+    82,
+    1064,
+    332,
+    1098
+   ],
+   [
+    80,
+    1125,
+    344,
+    1159
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose one card in",
+   "your hand and put",
+   "that chosen card",
+   "on the bottom",
+   "of the Tower, then",
+   "draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w051",
+  [
+   [
+    160,
+    652,
+    318,
+    681
+   ],
+   [
+    81,
+    721,
+    267,
+    750
+   ],
+   [
+    81,
+    777,
+    317,
+    811
+   ],
+   [
+    81,
+    838,
+    313,
+    866
+   ],
+   [
+    81,
+    893,
+    397,
+    928
+   ],
+   [
+    82,
+    967,
+    245,
+    996
+   ],
+   [
+    81,
+    1023,
+    329,
+    1059
+   ],
+   [
+    82,
+    1086,
+    395,
+    1122
+   ],
+   [
+    80,
+    1149,
+    394,
+    1178
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Draw one card",
+   "from the Tower; if",
+   "that drawn card is",
+   "a NAME, gain one Letter.",
+   "Then choose",
+   "another player, and",
+   "that chosen player draws",
+   "one card from the Tower."
+  ]
+ ],
+ [
+  "w052",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    366,
+    737
+   ],
+   [
+    82,
+    756,
+    354,
+    785
+   ],
+   [
+    81,
+    804,
+    366,
+    840
+   ],
+   [
+    81,
+    860,
+    352,
+    896
+   ],
+   [
+    81,
+    915,
+    364,
+    951
+   ],
+   [
+    81,
+    982,
+    367,
+    1018
+   ],
+   [
+    81,
+    1038,
+    325,
+    1067
+   ],
+   [
+    81,
+    1086,
+    332,
+    1123
+   ],
+   [
+    81,
+    1142,
+    286,
+    1171
+   ],
+   [
+    81,
+    1190,
+    312,
+    1219
+   ]
+  ],
+  18,
+  10,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower",
+   "and put those cards",
+   "back on top of the",
+   "Tower in any order.",
+   "Then add up to two",
+   "cards from Sheol",
+   "to your hand and",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w053",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    712,
+    339,
+    743
+   ],
+   [
+    81,
+    770,
+    368,
+    808
+   ],
+   [
+    82,
+    835,
+    268,
+    873
+   ],
+   [
+    81,
+    912,
+    336,
+    950
+   ],
+   [
+    80,
+    977,
+    369,
+    1007
+   ],
+   [
+    80,
+    1034,
+    366,
+    1071
+   ],
+   [
+    81,
+    1098,
+    325,
+    1135
+   ],
+   [
+    81,
+    1162,
+    393,
+    1192
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Add one card from",
+   "the top of the Tower",
+   "to your hand.",
+   "Then you may put",
+   "one other card of that",
+   "added card's card type",
+   "from your hand on",
+   "the bottom of the Tower."
+  ]
+ ],
+ [
+  "w054",
+  [
+   [
+    160,
+    652,
+    317,
+    682
+   ],
+   [
+    81,
+    727,
+    376,
+    760
+   ],
+   [
+    81,
+    787,
+    382,
+    820
+   ],
+   [
+    81,
+    847,
+    333,
+    874
+   ],
+   [
+    81,
+    901,
+    397,
+    935
+   ],
+   [
+    81,
+    974,
+    348,
+    1001
+   ],
+   [
+    81,
+    1028,
+    391,
+    1055
+   ],
+   [
+    80,
+    1082,
+    340,
+    1109
+   ],
+   [
+    81,
+    1136,
+    254,
+    1171
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose another player;",
+   "that chosen player puts",
+   "two cards from that",
+   "player's hand into Sheol.",
+   "Then draw two cards",
+   "from the Tower and add",
+   "one card from Sheol",
+   "to your hand."
+  ]
+ ],
+ [
+  "w055",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    82,
+    728,
+    397,
+    768
+   ],
+   [
+    81,
+    795,
+    379,
+    828
+   ],
+   [
+    81,
+    867,
+    349,
+    900
+   ],
+   [
+    81,
+    927,
+    374,
+    968
+   ],
+   [
+    81,
+    995,
+    355,
+    1036
+   ],
+   [
+    81,
+    1063,
+    376,
+    1104
+   ],
+   [
+    81,
+    1131,
+    382,
+    1172
+   ]
+  ],
+  28,
+  6,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower.",
+   "Add one of those",
+   "cards to your hand",
+   "and put the other",
+   "cards on top of the",
+   "Tower in any order."
+  ]
+ ],
+ [
+  "w056",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    386,
+    736
+   ],
+   [
+    81,
+    756,
+    367,
+    785
+   ],
+   [
+    81,
+    817,
+    297,
+    852
+   ],
+   [
+    81,
+    872,
+    295,
+    900
+   ],
+   [
+    81,
+    920,
+    302,
+    948
+   ],
+   [
+    80,
+    968,
+    365,
+    996
+   ],
+   [
+    81,
+    1016,
+    343,
+    1051
+   ],
+   [
+    81,
+    1072,
+    367,
+    1107
+   ],
+   [
+    81,
+    1127,
+    383,
+    1163
+   ],
+   [
+    80,
+    1183,
+    270,
+    1219
+   ]
+  ],
+  18,
+  10,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower.",
+   "Add up to two",
+   "of those cards",
+   "that each have",
+   "LORE four or more",
+   "to your hand and",
+   "put the other cards",
+   "on top of the Tower",
+   "in any order."
+  ]
+ ],
+ [
+  "w057",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    701,
+    397,
+    741
+   ],
+   [
+    81,
+    768,
+    396,
+    808
+   ],
+   [
+    82,
+    835,
+    375,
+    875
+   ],
+   [
+    81,
+    914,
+    299,
+    954
+   ],
+   [
+    81,
+    981,
+    341,
+    1022
+   ],
+   [
+    81,
+    1049,
+    315,
+    1086
+   ],
+   [
+    81,
+    1113,
+    353,
+    1145
+   ],
+   [
+    81,
+    1172,
+    257,
+    1213
+   ]
+  ],
+  18,
+  9,
+  [
+   "ABILITY",
+   "Choose another player;",
+   "each of you reveals one",
+   "card from your hand.",
+   "If your revealed",
+   "card has the higher",
+   "COMPLEXITY, add",
+   "two cards from Sheol",
+   "to your hand."
+  ]
+ ],
+ [
+  "w058",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    737,
+    396,
+    778
+   ],
+   [
+    81,
+    805,
+    368,
+    838
+   ],
+   [
+    80,
+    877,
+    325,
+    918
+   ],
+   [
+    81,
+    945,
+    396,
+    978
+   ],
+   [
+    80,
+    1005,
+    396,
+    1044
+   ],
+   [
+    81,
+    1071,
+    373,
+    1103
+   ],
+   [
+    82,
+    1130,
+    321,
+    1162
+   ]
+  ],
+  27,
+  8,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower.",
+   "Put any number",
+   "of those cards on the",
+   "bottom of the Tower,",
+   "then draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w059",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    744,
+    386,
+    775
+   ],
+   [
+    81,
+    802,
+    381,
+    840
+   ],
+   [
+    81,
+    867,
+    396,
+    898
+   ],
+   [
+    81,
+    925,
+    348,
+    963
+   ],
+   [
+    82,
+    1002,
+    375,
+    1033
+   ],
+   [
+    81,
+    1060,
+    380,
+    1097
+   ],
+   [
+    81,
+    1124,
+    381,
+    1155
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Reveal one card from",
+   "the top of the Tower",
+   "and add that revealed",
+   "card to your hand.",
+   "If that revealed card",
+   "is a NAME, draw one",
+   "card from the Tower."
+  ]
+ ],
+ [
+  "w060",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    729,
+    320,
+    762
+   ],
+   [
+    81,
+    789,
+    312,
+    816
+   ],
+   [
+    81,
+    855,
+    377,
+    888
+   ],
+   [
+    80,
+    915,
+    366,
+    947
+   ],
+   [
+    81,
+    974,
+    352,
+    1001
+   ],
+   [
+    81,
+    1028,
+    313,
+    1061
+   ],
+   [
+    81,
+    1088,
+    309,
+    1115
+   ],
+   [
+    81,
+    1142,
+    386,
+    1169
+   ]
+  ],
+  28,
+  10,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower.",
+   "Add up to three of those",
+   "cards to your hand, put",
+   "one of the other cards",
+   "into Sheol, and put",
+   "each other card on",
+   "the bottom of the Tower."
+  ]
+ ],
+ [
+  "w061",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    706,
+    334,
+    739
+   ],
+   [
+    81,
+    766,
+    283,
+    807
+   ],
+   [
+    80,
+    834,
+    355,
+    867
+   ],
+   [
+    81,
+    894,
+    359,
+    935
+   ],
+   [
+    81,
+    962,
+    333,
+    995
+   ],
+   [
+    82,
+    1034,
+    331,
+    1067
+   ],
+   [
+    81,
+    1094,
+    322,
+    1133
+   ],
+   [
+    81,
+    1160,
+    334,
+    1200
+   ]
+  ],
+  23,
+  10,
+  [
+   "ABILITY",
+   "Reveal one card",
+   "from the top",
+   "of the Tower and",
+   "put that revealed",
+   "card into Sheol.",
+   "If that revealed",
+   "card is a VERB,",
+   "gain one Letter."
+  ]
+ ],
+ [
+  "w062",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    736,
+    396,
+    777
+   ],
+   [
+    81,
+    804,
+    384,
+    837
+   ],
+   [
+    81,
+    876,
+    354,
+    909
+   ],
+   [
+    81,
+    936,
+    384,
+    977
+   ],
+   [
+    81,
+    1004,
+    364,
+    1045
+   ],
+   [
+    82,
+    1072,
+    395,
+    1105
+   ],
+   [
+    81,
+    1132,
+    290,
+    1165
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower.",
+   "Add one of those",
+   "cards to your hand",
+   "and put the other",
+   "cards on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w063",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    731,
+    192,
+    765
+   ],
+   [
+    81,
+    792,
+    306,
+    836
+   ],
+   [
+    80,
+    863,
+    354,
+    907
+   ],
+   [
+    81,
+    934,
+    397,
+    967
+   ],
+   [
+    80,
+    994,
+    356,
+    1038
+   ],
+   [
+    81,
+    1077,
+    394,
+    1110
+   ],
+   [
+    81,
+    1137,
+    317,
+    1170
+   ]
+  ],
+  27,
+  8,
+  [
+   "ABILITY",
+   "Choose",
+   "another player;",
+   "that chosen player",
+   "reveals one card from",
+   "that player's hand.",
+   "Then draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w064",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    709,
+    339,
+    750
+   ],
+   [
+    81,
+    777,
+    352,
+    810
+   ],
+   [
+    80,
+    837,
+    314,
+    870
+   ],
+   [
+    81,
+    909,
+    352,
+    950
+   ],
+   [
+    81,
+    977,
+    397,
+    1009
+   ],
+   [
+    80,
+    1036,
+    386,
+    1077
+   ],
+   [
+    81,
+    1104,
+    291,
+    1136
+   ],
+   [
+    81,
+    1163,
+    276,
+    1195
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Name a card type",
+   "and draw one card",
+   "from the Tower.",
+   "Then you may put",
+   "one card of the named",
+   "type from your hand",
+   "on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w065",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    700,
+    341,
+    733
+   ],
+   [
+    81,
+    754,
+    337,
+    781
+   ],
+   [
+    81,
+    814,
+    397,
+    847
+   ],
+   [
+    81,
+    869,
+    378,
+    902
+   ],
+   [
+    81,
+    924,
+    358,
+    957
+   ],
+   [
+    81,
+    978,
+    317,
+    1011
+   ],
+   [
+    80,
+    1032,
+    344,
+    1058
+   ],
+   [
+    81,
+    1080,
+    394,
+    1112
+   ],
+   [
+    81,
+    1134,
+    397,
+    1166
+   ],
+   [
+    81,
+    1187,
+    354,
+    1219
+   ]
+  ],
+  18,
+  5,
+  [
+   "ABILITY",
+   "Reveal the top four",
+   "cards of the Tower.",
+   "Add up to three revealed",
+   "cards whose card type",
+   "is in the Chapter Lot",
+   "to your hand, put",
+   "each other revealed",
+   "card into Sheol, and put",
+   "one card from your hand",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w066",
+  [
+   [
+    159,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    710,
+    191,
+    742
+   ],
+   [
+    81,
+    769,
+    307,
+    809
+   ],
+   [
+    81,
+    848,
+    363,
+    888
+   ],
+   [
+    80,
+    915,
+    393,
+    955
+   ],
+   [
+    81,
+    982,
+    351,
+    1013
+   ],
+   [
+    81,
+    1040,
+    389,
+    1079
+   ],
+   [
+    81,
+    1106,
+    370,
+    1137
+   ],
+   [
+    81,
+    1164,
+    308,
+    1195
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "another player.",
+   "Exchange one card",
+   "from your hand with",
+   "one card from that",
+   "chosen player's hand,",
+   "then draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w067",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    740,
+    396,
+    781
+   ],
+   [
+    81,
+    808,
+    388,
+    841
+   ],
+   [
+    81,
+    880,
+    348,
+    913
+   ],
+   [
+    81,
+    940,
+    395,
+    973
+   ],
+   [
+    81,
+    1000,
+    376,
+    1039
+   ],
+   [
+    81,
+    1066,
+    308,
+    1099
+   ],
+   [
+    80,
+    1126,
+    334,
+    1159
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Look at the top two",
+   "cards of the Tower.",
+   "Put one of those",
+   "cards on the bottom",
+   "of the Tower, then",
+   "draw one card",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w068",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    710,
+    261,
+    741
+   ],
+   [
+    80,
+    768,
+    344,
+    806
+   ],
+   [
+    81,
+    833,
+    355,
+    871
+   ],
+   [
+    81,
+    910,
+    254,
+    941
+   ],
+   [
+    81,
+    968,
+    379,
+    1006
+   ],
+   [
+    81,
+    1033,
+    391,
+    1071
+   ],
+   [
+    81,
+    1098,
+    356,
+    1136
+   ],
+   [
+    80,
+    1163,
+    369,
+    1194
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Add one card",
+   "from the top of the",
+   "Tower to your hand.",
+   "Then look at",
+   "one card from the top",
+   "of the Tower; you may",
+   "put that card on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w069",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    710,
+    339,
+    740
+   ],
+   [
+    81,
+    767,
+    368,
+    804
+   ],
+   [
+    81,
+    831,
+    267,
+    868
+   ],
+   [
+    81,
+    907,
+    375,
+    944
+   ],
+   [
+    81,
+    971,
+    397,
+    1001
+   ],
+   [
+    81,
+    1028,
+    366,
+    1065
+   ],
+   [
+    81,
+    1092,
+    359,
+    1129
+   ],
+   [
+    82,
+    1156,
+    256,
+    1193
+   ]
+  ],
+  27,
+  9,
+  [
+   "ABILITY",
+   "Add one card from",
+   "the top of the Tower",
+   "to your hand.",
+   "Look at the top three",
+   "cards of the Tower and",
+   "put those cards back",
+   "on top of the Tower",
+   "in any order."
+  ]
+ ],
+ [
+  "w070",
+  [
+   [
+    159,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    745,
+    392,
+    777
+   ],
+   [
+    81,
+    804,
+    259,
+    836
+   ],
+   [
+    82,
+    863,
+    294,
+    895
+   ],
+   [
+    81,
+    934,
+    357,
+    967
+   ],
+   [
+    82,
+    994,
+    392,
+    1035
+   ],
+   [
+    80,
+    1062,
+    338,
+    1094
+   ],
+   [
+    82,
+    1121,
+    383,
+    1153
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "three cards",
+   "of the Tower.",
+   "Add one of those",
+   "cards to your hand,",
+   "then shuffle the",
+   "cards in the Tower."
+  ]
+ ],
+ [
+  "w071",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    735,
+    376,
+    768
+   ],
+   [
+    81,
+    795,
+    362,
+    828
+   ],
+   [
+    81,
+    855,
+    396,
+    896
+   ],
+   [
+    81,
+    935,
+    369,
+    977
+   ],
+   [
+    81,
+    1004,
+    384,
+    1045
+   ],
+   [
+    80,
+    1072,
+    396,
+    1105
+   ],
+   [
+    81,
+    1132,
+    289,
+    1165
+   ]
+  ],
+  27,
+  9,
+  [
+   "ABILITY",
+   "Add one card from",
+   "the bottom of the",
+   "Tower to your hand.",
+   "Then you may put",
+   "one card from your",
+   "hand on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w072",
+  [
+   [
+    160,
+    652,
+    317,
+    683
+   ],
+   [
+    81,
+    701,
+    383,
+    737
+   ],
+   [
+    81,
+    762,
+    367,
+    791
+   ],
+   [
+    81,
+    828,
+    295,
+    864
+   ],
+   [
+    81,
+    890,
+    293,
+    920
+   ],
+   [
+    81,
+    946,
+    396,
+    983
+   ],
+   [
+    81,
+    1008,
+    397,
+    1045
+   ],
+   [
+    81,
+    1071,
+    367,
+    1108
+   ],
+   [
+    81,
+    1134,
+    389,
+    1164
+   ],
+   [
+    81,
+    1189,
+    398,
+    1219
+   ]
+  ],
+  19,
+  5,
+  [
+   "ABILITY",
+   "Reveal the top three",
+   "cards of the Tower.",
+   "Add up to two",
+   "revealed cards",
+   "whose card type is in",
+   "your Lot to your hand",
+   "and put each other",
+   "revealed card on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w073",
+  [
+   [
+    159,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    709,
+    382,
+    748
+   ],
+   [
+    81,
+    775,
+    374,
+    807
+   ],
+   [
+    81,
+    846,
+    301,
+    885
+   ],
+   [
+    81,
+    912,
+    297,
+    944
+   ],
+   [
+    81,
+    971,
+    350,
+    1011
+   ],
+   [
+    81,
+    1038,
+    375,
+    1078
+   ],
+   [
+    81,
+    1105,
+    304,
+    1137
+   ],
+   [
+    81,
+    1164,
+    284,
+    1196
+   ]
+  ],
+  26,
+  10,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower.",
+   "Add up to two",
+   "of those cards",
+   "to your hand and",
+   "put the other cards",
+   "on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w074",
+  [
+   [
+    160,
+    652,
+    319,
+    683
+   ],
+   [
+    81,
+    739,
+    396,
+    780
+   ],
+   [
+    82,
+    807,
+    373,
+    840
+   ],
+   [
+    81,
+    867,
+    389,
+    908
+   ],
+   [
+    81,
+    935,
+    306,
+    968
+   ],
+   [
+    81,
+    995,
+    288,
+    1028
+   ],
+   [
+    81,
+    1067,
+    396,
+    1101
+   ],
+   [
+    82,
+    1128,
+    329,
+    1161
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Look at the top three",
+   "cards of the Tower",
+   "and put those cards",
+   "on the bottom",
+   "of the Tower.",
+   "Then draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w075",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    735,
+    396,
+    768
+   ],
+   [
+    81,
+    795,
+    344,
+    836
+   ],
+   [
+    81,
+    863,
+    258,
+    896
+   ],
+   [
+    82,
+    935,
+    320,
+    976
+   ],
+   [
+    81,
+    1003,
+    378,
+    1036
+   ],
+   [
+    81,
+    1063,
+    377,
+    1096
+   ],
+   [
+    80,
+    1123,
+    367,
+    1164
+   ]
+  ],
+  27,
+  6,
+  [
+   "ABILITY",
+   "Discard three cards",
+   "from your hand",
+   "into Sheol.",
+   "Then gain one",
+   "Letter and look at",
+   "one card from the",
+   "top of the Tower."
+  ]
+ ],
+ [
+  "w076",
+  [
+   [
+    161,
+    652,
+    318,
+    684
+   ],
+   [
+    80,
+    702,
+    334,
+    737
+   ],
+   [
+    81,
+    770,
+    356,
+    805
+   ],
+   [
+    81,
+    826,
+    348,
+    855
+   ],
+   [
+    81,
+    876,
+    356,
+    911
+   ],
+   [
+    81,
+    932,
+    297,
+    960
+   ],
+   [
+    81,
+    982,
+    302,
+    1010
+   ],
+   [
+    81,
+    1032,
+    341,
+    1061
+   ],
+   [
+    81,
+    1082,
+    352,
+    1111
+   ],
+   [
+    81,
+    1132,
+    346,
+    1161
+   ],
+   [
+    81,
+    1182,
+    353,
+    1219
+   ]
+  ],
+  19,
+  10,
+  [
+   "ABILITY",
+   "Name a card type.",
+   "Each player reveals",
+   "one card from that",
+   "player's hand; then",
+   "draw two cards",
+   "from the Tower",
+   "and draw one card",
+   "from the Tower for",
+   "each revealed card",
+   "of the named type."
+  ]
+ ],
+ [
+  "w077",
+  [
+   [
+    160,
+    652,
+    319,
+    682
+   ],
+   [
+    81,
+    713,
+    371,
+    754
+   ],
+   [
+    81,
+    781,
+    361,
+    814
+   ],
+   [
+    81,
+    853,
+    245,
+    886
+   ],
+   [
+    80,
+    913,
+    377,
+    946
+   ],
+   [
+    81,
+    973,
+    373,
+    1005
+   ],
+   [
+    81,
+    1032,
+    347,
+    1072
+   ],
+   [
+    81,
+    1099,
+    298,
+    1131
+   ],
+   [
+    80,
+    1158,
+    386,
+    1190
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the top two",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards that has",
+   "CONTEXT four or more",
+   "to your hand and put",
+   "the other card on",
+   "the bottom of the Tower."
+  ]
+ ],
+ [
+  "w078",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    738,
+    384,
+    770
+   ],
+   [
+    81,
+    797,
+    237,
+    829
+   ],
+   [
+    81,
+    856,
+    287,
+    888
+   ],
+   [
+    81,
+    927,
+    441,
+    959
+   ],
+   [
+    81,
+    986,
+    350,
+    1027
+   ],
+   [
+    81,
+    1054,
+    380,
+    1094
+   ],
+   [
+    81,
+    1121,
+    397,
+    1161
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "four cards",
+   "of the Tower.",
+   "Add one of those cards",
+   "to your hand and",
+   "put the other cards",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w079",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    710,
+    364,
+    750
+   ],
+   [
+    81,
+    777,
+    344,
+    809
+   ],
+   [
+    81,
+    848,
+    396,
+    880
+   ],
+   [
+    81,
+    907,
+    196,
+    939
+   ],
+   [
+    80,
+    966,
+    344,
+    997
+   ],
+   [
+    82,
+    1024,
+    324,
+    1063
+   ],
+   [
+    81,
+    1090,
+    349,
+    1128
+   ],
+   [
+    81,
+    1155,
+    368,
+    1193
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower.",
+   "Add one of those cards",
+   "that has",
+   "LORE four or more",
+   "to your hand and",
+   "put the other cards",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w080",
+  [
+   [
+    161,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    717,
+    298,
+    754
+   ],
+   [
+    81,
+    781,
+    396,
+    811
+   ],
+   [
+    80,
+    850,
+    395,
+    880
+   ],
+   [
+    81,
+    907,
+    196,
+    936
+   ],
+   [
+    81,
+    963,
+    395,
+    993
+   ],
+   [
+    82,
+    1020,
+    317,
+    1057
+   ],
+   [
+    80,
+    1084,
+    327,
+    1121
+   ],
+   [
+    81,
+    1148,
+    358,
+    1185
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Look at the top",
+   "two cards of the Tower.",
+   "Add one of those cards",
+   "that has",
+   "CONTEXT four or more",
+   "to your hand and",
+   "put the other card",
+   "on top of the Tower."
+  ]
+ ],
+ [
+  "w081",
+  [
+   [
+    159,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    717,
+    390,
+    748
+   ],
+   [
+    80,
+    775,
+    234,
+    806
+   ],
+   [
+    81,
+    833,
+    290,
+    864
+   ],
+   [
+    81,
+    903,
+    356,
+    934
+   ],
+   [
+    81,
+    961,
+    382,
+    1001
+   ],
+   [
+    81,
+    1028,
+    362,
+    1068
+   ],
+   [
+    80,
+    1095,
+    390,
+    1127
+   ],
+   [
+    81,
+    1154,
+    290,
+    1186
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Look at the bottom",
+   "two cards",
+   "of the Tower.",
+   "Add one of those",
+   "cards to your hand",
+   "and put the other",
+   "card on the bottom",
+   "of the Tower."
+  ]
+ ],
+ [
+  "w082",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    740,
+    388,
+    780
+   ],
+   [
+    80,
+    807,
+    369,
+    840
+   ],
+   [
+    81,
+    879,
+    342,
+    912
+   ],
+   [
+    80,
+    939,
+    383,
+    973
+   ],
+   [
+    81,
+    1000,
+    396,
+    1040
+   ],
+   [
+    81,
+    1067,
+    395,
+    1099
+   ],
+   [
+    81,
+    1126,
+    394,
+    1158
+   ]
+  ],
+  27,
+  7,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower.",
+   "Add one of those",
+   "cards that is a NAME",
+   "to your hand and put",
+   "the other cards on the",
+   "bottom of the Tower."
+  ]
+ ],
+ [
+  "w083",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    81,
+    724,
+    275,
+    754
+   ],
+   [
+    82,
+    781,
+    296,
+    811
+   ],
+   [
+    81,
+    850,
+    361,
+    887
+   ],
+   [
+    81,
+    914,
+    397,
+    944
+   ],
+   [
+    81,
+    971,
+    343,
+    1008
+   ],
+   [
+    80,
+    1035,
+    254,
+    1064
+   ],
+   [
+    81,
+    1091,
+    372,
+    1120
+   ],
+   [
+    81,
+    1147,
+    396,
+    1177
+   ]
+  ],
+  27,
+  5,
+  [
+   "ABILITY",
+   "Draw one card",
+   "from the Tower.",
+   "Then look at the top",
+   "three cards of the Tower",
+   "and put one of those",
+   "cards that has",
+   "LORE four or more on",
+   "the bottom of the Tower."
+  ]
+ ],
+ [
+  "w084",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    731,
+    392,
+    772
+   ],
+   [
+    81,
+    799,
+    392,
+    832
+   ],
+   [
+    81,
+    871,
+    364,
+    904
+   ],
+   [
+    81,
+    931,
+    265,
+    964
+   ],
+   [
+    81,
+    991,
+    309,
+    1033
+   ],
+   [
+    82,
+    1060,
+    340,
+    1101
+   ],
+   [
+    81,
+    1128,
+    302,
+    1170
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Reveal the top four",
+   "cards of the Tower.",
+   "Add one revealed",
+   "card whose",
+   "card type is in",
+   "the Chapter Lot",
+   "to your hand."
+  ]
+ ],
+ [
+  "w085",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    82,
+    729,
+    395,
+    771
+   ],
+   [
+    81,
+    798,
+    397,
+    832
+   ],
+   [
+    81,
+    871,
+    264,
+    905
+   ],
+   [
+    81,
+    932,
+    270,
+    966
+   ],
+   [
+    81,
+    993,
+    394,
+    1035
+   ],
+   [
+    81,
+    1062,
+    332,
+    1103
+   ],
+   [
+    82,
+    1130,
+    307,
+    1172
+   ]
+  ],
+  28,
+  6,
+  [
+   "ABILITY",
+   "Look at the top five",
+   "cards of the Tower.",
+   "Add one of",
+   "those cards",
+   "that has a card type",
+   "not in your Lot",
+   "to your hand."
+  ]
+ ],
+ [
+  "w086",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    80,
+    719,
+    316,
+    755
+   ],
+   [
+    81,
+    794,
+    382,
+    830
+   ],
+   [
+    81,
+    857,
+    388,
+    893
+   ],
+   [
+    80,
+    920,
+    375,
+    950
+   ],
+   [
+    81,
+    977,
+    373,
+    1012
+   ],
+   [
+    81,
+    1039,
+    289,
+    1073
+   ],
+   [
+    81,
+    1100,
+    342,
+    1128
+   ],
+   [
+    81,
+    1155,
+    286,
+    1183
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Name a card type.",
+   "Choose another player;",
+   "that chosen player puts",
+   "one card of the named",
+   "type from that player's",
+   "hand into Sheol,",
+   "then draw two cards",
+   "from the Tower."
+  ]
+ ],
+ [
+  "w087",
+  [
+   [
+    160,
+    652,
+    319,
+    682
+   ],
+   [
+    81,
+    700,
+    321,
+    729
+   ],
+   [
+    82,
+    756,
+    373,
+    792
+   ],
+   [
+    81,
+    818,
+    389,
+    854
+   ],
+   [
+    81,
+    880,
+    348,
+    917
+   ],
+   [
+    81,
+    944,
+    384,
+    972
+   ],
+   [
+    81,
+    998,
+    280,
+    1027
+   ],
+   [
+    81,
+    1066,
+    375,
+    1102
+   ],
+   [
+    81,
+    1128,
+    335,
+    1156
+   ],
+   [
+    80,
+    1183,
+    284,
+    1219
+   ]
+  ],
+  19,
+  10,
+  [
+   "ABILITY",
+   "Choose another",
+   "player; that chosen",
+   "player puts one card",
+   "from that player's",
+   "hand on the bottom",
+   "of the Tower.",
+   "Then add up to two",
+   "cards from Sheol",
+   "to your hand."
+  ]
+ ],
+ [
+  "w088",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    81,
+    700,
+    367,
+    734
+   ],
+   [
+    81,
+    742,
+    395,
+    770
+   ],
+   [
+    81,
+    777,
+    393,
+    811
+   ],
+   [
+    81,
+    818,
+    373,
+    847
+   ],
+   [
+    81,
+    854,
+    350,
+    882
+   ],
+   [
+    81,
+    889,
+    273,
+    926
+   ],
+   [
+    81,
+    943,
+    496,
+    978
+   ],
+   [
+    81,
+    985,
+    462,
+    1020
+   ],
+   [
+    81,
+    1046,
+    304,
+    1080
+   ]
+  ],
+  7,
+  7,
+  [
+   "ABILITY",
+   "Look at the top four",
+   "cards of the Tower and",
+   "add up to two of those",
+   "cards that each have",
+   "LORE four or more",
+   "to your hand.",
+   "If one of your Pages has total",
+   "LORE twenty-two or more,",
+   "gain one Letter."
+  ]
+ ],
+ [
+  "w089",
+  [
+   [
+    160,
+    652,
+    318,
+    682
+   ],
+   [
+    80,
+    700,
+    202,
+    733
+   ],
+   [
+    80,
+    760,
+    336,
+    801
+   ],
+   [
+    81,
+    828,
+    391,
+    869
+   ],
+   [
+    82,
+    896,
+    383,
+    937
+   ],
+   [
+    81,
+    976,
+    237,
+    1009
+   ],
+   [
+    81,
+    1036,
+    264,
+    1078
+   ],
+   [
+    81,
+    1105,
+    358,
+    1138
+   ],
+   [
+    81,
+    1165,
+    303,
+    1207
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Choose",
+   "another player;",
+   "that chosen player",
+   "spends one Letter.",
+   "Then add",
+   "up to three",
+   "cards from Sheol",
+   "to your hand."
+  ]
+ ],
+ [
+  "w090",
+  [
+   [
+    160,
+    652,
+    318,
+    683
+   ],
+   [
+    80,
+    716,
+    393,
+    753
+   ],
+   [
+    81,
+    780,
+    393,
+    818
+   ],
+   [
+    81,
+    845,
+    308,
+    875
+   ],
+   [
+    81,
+    914,
+    319,
+    952
+   ],
+   [
+    81,
+    979,
+    284,
+    1009
+   ],
+   [
+    81,
+    1036,
+    351,
+    1066
+   ],
+   [
+    81,
+    1093,
+    350,
+    1130
+   ],
+   [
+    80,
+    1157,
+    297,
+    1187
+   ]
+  ],
+  27,
+  10,
+  [
+   "ABILITY",
+   "Each player puts every",
+   "card from that player's",
+   "hand into Sheol.",
+   "Then each player",
+   "draws one card",
+   "from the Tower and",
+   "you draw four cards",
+   "from the Tower."
+  ]
+ ]
+]

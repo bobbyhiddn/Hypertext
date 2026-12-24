@@ -344,7 +344,7 @@ Procedure:
 2. Reveal the required cards from your hand.
 3. Declare any TITLE substitution.
 4. Verify the recipe matches exactly.
-6. If you Recorded the Chapter Lot, place the cards face-up in your Pages. Otherwise move them to Sheol and take the Letters.
+5. If you Recorded the Chapter Lot, place the cards face-up in your Pages. Otherwise move them to Sheol and take the Letters.
 
 The first player to Record the Chapter Lot takes the **Record Wreath**.
 
@@ -438,7 +438,7 @@ When a player makes their normal End discard, other players may **Redeem** it
 When the active player's hand is empty at the end of their turn:
 
 1. Award the **Empty Wreath** to that player.
-2. **Grace period:** each other player, in clockwise order, receives one final Record stage. They may Record any active Lot they have not already Recorded this Chapter. There is no Reveal, no activation, no Redeem, and no End discard during Grace. Pages and Letters earned during Grace count for scoring.
+2. **Grace period:** each other player, in clockwise order, receives one final Record stage. Use the usual Record limits. Each player may Record the shared Chapter Lot again for every complete match. Each Portion Lot still pays that player only once per Chapter. There is no Reveal, no activation, no Redeem, and no End discard during Grace. Pages and Letters earned during Grace count for scoring.
 3. A player who empties their hand during Grace receives no Empty Wreath, but suffers no hand penalty.
 4. Proceed to Chapter Scoring.
 
@@ -457,7 +457,7 @@ A player may earn both in the same Chapter.
 
 Each player's Chapter score is:
 
-> **Chapter Value of each Page created this Chapter**
+> **Chapter Value of each Page you still have**
 > **+ remaining Letters × 3**
 > **+ Wreath points**
 > **− the held cost of every card remaining in hand**
@@ -492,14 +492,14 @@ After scoring:
 
 1. Move the completed Chapter Lot to Used Chapters. It does not repeat this game.
 2. Return all Portion Lots to the Lot deck.
-3. Gather all 90 Word Cards from every hand, the Tower, Sheol, Resolve, and every player's Pages.
+3. Gather all 90 Word Cards from every hand, the Tower, Sheol, Resolve, every player's Pages, and any cards still waiting in front of players.
 4. Confirm all 90 cards are present.
 5. Shuffle them into a fresh Tower.
 6. Clear all Pages.
 7. Reset Letters, Wreaths, and Redeem markers.
 8. End all temporary effects.
 9. Rotate the starting player clockwise.
-10. Begin the next Chapter Setup: reveal the next unused Chapter Lot and deal new Portion Lot candidates.
+10. Begin the next Chapter Setup: reveal the next unused Chapter Lot and deal one new Portion Lot face-up to each player.
 
 Because Pages exist only within a Chapter, any Page-dependent ability
 accumulates during the current Chapter only and resets automatically.

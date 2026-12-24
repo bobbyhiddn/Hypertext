@@ -1,0 +1,2755 @@
+{
+  "base": "bdcf901f",
+  "cards": {
+    "l000": {
+      "label": "BACK",
+      "print": "series/2026-Q1/tgc_prep/lots/back/lot_back.png",
+      "print_sha256": "8adbed05bb7a23991bf47672c9bbaf8688e2e4c84aa71ca226a2942ebc699297",
+      "role": "back",
+      "source": "templates/lots/Lot_Back.png",
+      "source_sha256": "f22ee2ddb22eed471be380dde1390337f62df552b77e03d6148bd9e12d00839c"
+    },
+    "l001": {
+      "label": "REMNANT",
+      "observed": {
+        "context": "Amidst Babel's judgment, God preserves a remnant through Shem's line, ensuring human rebellion cannot thwart His redemptive plan. This faithful seed carries the covenant forward, proving His sovereignty even in universal apostasy.",
+        "flavor": "From the scattering of tongues, the chosen few endure.",
+        "verse": "So too at the present time there is a remnant, chosen by grace. - Romans 11:5"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_001.png",
+      "print_sha256": "ead8b3618d3b66483467081140a4c4e76c9b769612a884dd804fe24269da0f37",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "ANY"
+        ],
+        "composition_label": "SAME TYPE ×4 + ANY",
+        "display": "4 of one type + 1 any",
+        "id": 1,
+        "name": "REMNANT",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "groups": [
+            {
+              "caption": "SAME TYPE ×4",
+              "constraint": "same_type",
+              "count": 4
+            },
+            {
+              "caption": "ANY",
+              "constraint": "any",
+              "count": 1
+            }
+          ],
+          "kind": "groups"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/01-remnant.png",
+      "source_sha256": "ba1436c5b7503623e9d899e081dd8aefcc1b753d71b49c4697a00803d0fd51ab",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l002": {
+      "label": "PENTATEUCH",
+      "observed": {
+        "context": "The Pentateuch establishes the covenantal framework and primeval history, including Babel's judgment. These five books define the tension between human hubris and divine Law, setting the stage for Abraham's redemptive election.",
+        "flavor": "Five sacred scrolls to bind the scattered tongues.",
+        "verse": "The law of the LORD is perfect, reviving the soul. - Psalm 19:7"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_002.png",
+      "print_sha256": "ce06e7384dffcd13d59f666dc0230f85e6e8470be6d6b3b2253542ce5f55fa69",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NOUN",
+          "VERB",
+          "ADJECTIVE",
+          "NAME",
+          "TITLE"
+        ],
+        "composition_label": "NOUN + VERB + ADJECTIVE + NAME + TITLE",
+        "display": "NOUN + VERB + ADJ + NAME + TITLE",
+        "id": 2,
+        "name": "PENTATEUCH",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "VERB",
+            "ADJECTIVE",
+            "NAME",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/02-pentateuch.png",
+      "source_sha256": "b2c7449f40606621aacfd58e0ba441168960bf96ca48c58ceb559a39a18a5fd3",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l003": {
+      "label": "SCROLL",
+      "observed": {
+        "context": "The scroll symbolizes the preservation of divine revelation amidst Babel's linguistic fracture. It is a testament to God's immutable truth, ensuring His word transcends the confusion of tongues and carries redemptive history forward.",
+        "flavor": "The ink preserves what the confused tongue has lost.",
+        "verse": "Take a scroll and write on it all the words that I have spoken to you. - Jeremiah 36:2"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_003.png",
+      "print_sha256": "637056b70d299c17afdf6fe962be2262b123c77046c47c774f26636b087725a8",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "VERB",
+          "VERB",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "TITLE"
+        ],
+        "composition_label": "VERB + VERB + ADJECTIVE + ADJECTIVE + TITLE",
+        "display": "VERB ×2 + ADJ ×2 + TITLE",
+        "id": 3,
+        "name": "SCROLL",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "VERB",
+            "VERB",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 605 773",
+      "source": "series/2026-Q1/lots/faces/03-scroll.png",
+      "source_sha256": "23202c0fdeb2ff35a41259c368f5b163b17a9e9daa6b65da3b1d33085e26280f",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l004": {
+      "label": "WITNESS",
+      "observed": {
+        "context": "As the Lord descended to observe the city and the tower, Babel’s dispersion stands as an enduring witness that collective rebellion cannot thwart God’s command to fill the earth.",
+        "flavor": "Bear witness as one voice fractures into a thousand cries.",
+        "verse": "The LORD came down to see the city and the tower. - Genesis 11:5"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_004.png",
+      "print_sha256": "4108691be7bea6d4fcd785ca10c4b4e469e03b42563b910982c404c8789e3590",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NAME",
+          "NAME",
+          "VERB",
+          "VERB",
+          "ADJECTIVE"
+        ],
+        "composition_label": "NAME + NAME + VERB + VERB + ADJECTIVE",
+        "display": "NAME ×2 + VERB ×2 + ADJ",
+        "id": 4,
+        "name": "WITNESS",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "NAME",
+            "VERB",
+            "VERB",
+            "ADJECTIVE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/04-witness.png",
+      "source_sha256": "75301afe3db1af049930545fdc09739856902cbb715e65ac32baf9f14b4fe766",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l005": {
+      "label": "EPISTLE",
+      "observed": {
+        "context": "The Epistle counters Babel's fragmentation by uniting scattered believers under apostolic authority. These letters transcend cultural barriers, cultivating a singular mind and doctrine among the body of Christ.",
+        "flavor": "Through the ruin of speech, the written word endures.",
+        "verse": "I appeal to you... that there be no divisions among you. - 1 Corinthians 1:10"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_005.png",
+      "print_sha256": "357ac49ad069eac9c6d332f7f5bde6e030194835b3c5b5e69cd1db38687caf21",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NAME",
+          "VERB",
+          "VERB",
+          "NOUN",
+          "NOUN"
+        ],
+        "composition_label": "NAME + VERB + VERB + NOUN + NOUN",
+        "display": "NAME + VERB ×2 + NOUN ×2",
+        "id": 5,
+        "name": "EPISTLE",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "VERB",
+            "VERB",
+            "NOUN",
+            "NOUN"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/05-epistle.png",
+      "source_sha256": "c585f5145133d46efbbbbb5d355576b08870781c460a041e796d2cc5fbac7171",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l006": {
+      "label": "PSALM",
+      "observed": {
+        "context": "The Psalms redeem language from Babel’s confusion by reorienting speech toward God’s glory. This liturgical response signifies the shift from the hubris of self-exaltation to the humble confidence of worship.",
+        "flavor": "From the ruin of language, a new song ascends.",
+        "verse": "Sing to the LORD a new song, for he has done marvelous things! - Psalm 98:1"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_006.png",
+      "print_sha256": "c062bdcd62b0146091062d03e33fa947006ae9ff1a72647896a13a28beb9a067",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "VERB",
+          "NOUN"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + ADJECTIVE + VERB + NOUN",
+        "display": "ADJ ×3 + VERB + NOUN",
+        "id": 6,
+        "name": "PSALM",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "VERB",
+            "NOUN"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/06-psalm.png",
+      "source_sha256": "88ca0adc0a9c7ca097db70429b004d5fb32ef9d32d555e72808b80754f401da4",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l007": {
+      "label": "PARABLE",
+      "observed": {
+        "context": "Like the confusion of tongues, the parable veils truth from the proud while revealing it to the faithful. This narrative mode requires spiritual discernment over intellectual might, humbling those who would build their own way to heaven.",
+        "flavor": "He who builds to heaven learns the language of dust.",
+        "verse": "He did not speak to them without a parable. - Matthew 13:34"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_007.png",
+      "print_sha256": "97d5958ecdb92b763e9e9b960a6a72c2350e775fd966d0bb23e5e3a63ca23e12",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NOUN",
+          "NOUN",
+          "NOUN",
+          "VERB",
+          "ADJECTIVE"
+        ],
+        "composition_label": "NOUN + NOUN + NOUN + VERB + ADJECTIVE",
+        "display": "NOUN ×3 + VERB + ADJ",
+        "id": 7,
+        "name": "PARABLE",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "NOUN",
+            "NOUN",
+            "VERB",
+            "ADJECTIVE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/07-parable.png",
+      "source_sha256": "9a30a19a40bb2c5b75569e2d0ec4b0b7ac6dcd642deaa30fb8561ce61f81af51",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l008": {
+      "label": "ORACLE",
+      "observed": {
+        "context": "An oracle is a weighty prophetic utterance that confronts human hubris with divine judgment. Like the pronouncements against Babylon, it signifies the sovereign intrusion of God’s voice to dismantle earthly schemes built on pride.",
+        "flavor": "One language binds them; a divine word breaks them.",
+        "verse": "The oracle that Isaiah the son of Amoz saw concerning Babylon. - Isaiah 13:1"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_008.png",
+      "print_sha256": "117bb2fd5c7a2b74a4331ea9ec6b04e0994fc8f40208bbef3f9ebb0237899dfa",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "VERB",
+          "VERB",
+          "VERB",
+          "NAME",
+          "ADJECTIVE"
+        ],
+        "composition_label": "VERB + VERB + VERB + NAME + ADJECTIVE",
+        "display": "VERB ×3 + NAME + ADJ",
+        "id": 8,
+        "name": "ORACLE",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "VERB",
+            "VERB",
+            "VERB",
+            "NAME",
+            "ADJECTIVE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/08-oracle.png",
+      "source_sha256": "4b2cd23f631901026932d731d5e9328ebc9908286bdf0b24bcb960b8b618f6bc",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l009": {
+      "label": "COVENANT",
+      "observed": {
+        "context": "In contrast to Babel’s human autonomy, the covenant is God’s administration of grace. He unilaterally binds Himself to a people for redemption, pivoting from the judgment of dispersion to the election of a line to bless the earth.",
+        "flavor": "A divine promise to gather those the tower scattered.",
+        "verse": "I will establish my covenant between me and you. - Genesis 17:7"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_009.png",
+      "print_sha256": "de5e4f5159ba4ffc66c317e478858b2feed345a9f0dd860a26772a95e4e9730b",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NAME",
+          "NAME",
+          "NOUN",
+          "NOUN",
+          "TITLE"
+        ],
+        "composition_label": "NAME + NAME + NOUN + NOUN + TITLE",
+        "display": "NAME ×2 + NOUN ×2 + TITLE",
+        "id": 9,
+        "name": "COVENANT",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "NAME",
+            "NOUN",
+            "NOUN",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/09-covenant.png",
+      "source_sha256": "8c3a30fd10392a79ad02b681ead58364c22a08d528e3430e8920985e0ac82ace",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l010": {
+      "label": "BENEDICTION",
+      "observed": {
+        "context": "Contrasting Babel's chaos, the benediction is God's authoritative \"good word\" that places His name upon His people. This liturgical act seals the faithful in divine favor, transforming the uncertainty of dispersion into covenant peace.",
+        "flavor": "May mercy speak where human tongues have failed.",
+        "verse": "The LORD bless you and keep you. - Numbers 6:24"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_010.png",
+      "print_sha256": "97fc13c7dd0ba4741e6dc526bff0140bc3c15e277c7d1a73e014d92899fec495",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "TITLE",
+          "TITLE",
+          "ADJECTIVE",
+          "NOUN",
+          "NAME"
+        ],
+        "composition_label": "TITLE + TITLE + ADJECTIVE + NOUN + NAME",
+        "display": "TITLE ×2 + ADJ + NOUN + NAME",
+        "id": 10,
+        "name": "BENEDICTION",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "TITLE",
+            "TITLE",
+            "ADJECTIVE",
+            "NOUN",
+            "NAME"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/10-benediction.png",
+      "source_sha256": "fc17cf378e5e03d282570df8bceb64915bcc746fe6bfee1d3f3bb1cfd8a5d601",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l011": {
+      "label": "ALTAR",
+      "observed": {
+        "context": "In opposition to Babel's self-exalting tower, the altar is the authorized place for divine encounter through humility and sacrifice. It shows that access to heaven is not achieved by human engineering but granted by covenant grace.",
+        "flavor": "Where human pride ascends, true worship bows low.",
+        "verse": "Then Noah built an altar to the LORD. - Genesis 8:20"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_011.png",
+      "print_sha256": "c7401c41555f3575a5efd06eb9e0059f0b7908fadb3dc8e446d93c221b70601c",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NOUN",
+          "NOUN",
+          "NOUN",
+          "VERB",
+          "TITLE"
+        ],
+        "composition_label": "NOUN + NOUN + NOUN + VERB + TITLE",
+        "display": "NOUN ×3 + VERB + TITLE",
+        "id": 11,
+        "name": "ALTAR",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "NOUN",
+            "NOUN",
+            "VERB",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/11-altar.png",
+      "source_sha256": "f2fa421ac751aba22b2dfcf34327324f1b2c7bd36c7ccbc526a8b7a4d419f3f1",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l012": {
+      "label": "FOUNDATION",
+      "observed": {
+        "context": "Babel’s foundation epitomizes the shift from divine reliance to collective human autonomy. Theologically, it illustrates the futility of establishing a legacy upon the shifting sands of pride rather than the cornerstone of God’s will.",
+        "flavor": "One language binds the mortar; one purpose lays the stone.",
+        "verse": "Unless the LORD builds the house, those who build it labor in vain. - Psalm 127:1"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_012.png",
+      "print_sha256": "41abd7ab115f3edfe5ad08cb65aea16dcc58ffd9630a83acc1e017fba6772591",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "NAME",
+          "NAME",
+          "NAME",
+          "NOUN",
+          "VERB"
+        ],
+        "composition_label": "NAME + NAME + NAME + NOUN + VERB",
+        "display": "NAME ×3 + NOUN + VERB",
+        "id": 12,
+        "name": "FOUNDATION",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "NAME",
+            "NAME",
+            "NOUN",
+            "VERB"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/12-foundation.png",
+      "source_sha256": "b1ad8b92cbab77958c1fae9b54ec62dc0aadbd9b2b0a6ba9c08a28977234d93a",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l013": {
+      "label": "PROVERB",
+      "observed": {
+        "context": "The proverb is the antithesis of Babel’s confusion, grounding believers in the fear of the Lord rather than human hubris. It applies divine wisdom to dismantle the folly of self-exaltation and prideful autonomy.",
+        "flavor": "Better a silent heart than a tower of babbling tongues.",
+        "verse": "The fear of the LORD is the beginning of wisdom. - Proverbs 9:10"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_013.png",
+      "print_sha256": "8f4275e026ba0c71d2de0b3ae18078b96eb579a4cbc3d9e918320f7e3d1ef3d8",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "VERB",
+          "NOUN",
+          "TITLE"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + VERB + NOUN + TITLE",
+        "display": "ADJ ×2 + VERB + NOUN + TITLE",
+        "id": 13,
+        "name": "PROVERB",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "VERB",
+            "NOUN",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 426 608 768",
+      "source": "series/2026-Q1/lots/faces/13-proverb.png",
+      "source_sha256": "2c73b538632f0d7681cba5ee7ba565742e7b93ed80dcaca3778f2ffcf937fa48",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l014": {
+      "label": "LAMENT",
+      "observed": {
+        "context": "Lament is the theological corrective to Babel’s hubris, acknowledging that fractured human unity is a tragedy requiring divine intervention. It turns from the chaos of self-exaltation to a posture of humble dependence on God.",
+        "flavor": "Beneath the unfinished tower, we sat down and wept.",
+        "verse": "How lonely sits the city that was full of people! – Lamentations 1:1"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_014.png",
+      "print_sha256": "ef62db51301026a1f9010ce425e5866b776c0fb4b9fc41eaa687368011f2a851",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "5-CARD",
+        "cards": 5,
+        "chapter_value": 8,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "NOUN",
+          "NAME"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + ADJECTIVE + NOUN + NAME",
+        "display": "ADJ ×3 + NOUN + NAME",
+        "id": 14,
+        "name": "LAMENT",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 8,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "NOUN",
+            "NAME"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "267 425 608 768",
+      "source": "series/2026-Q1/lots/faces/14-lament.png",
+      "source_sha256": "c409527b3cd05af562da2579543a093a10776153e6af37f05695e49c851cfc81",
+      "template": "e6395b23a1f713aab82f2a932286c04533d04395aae27cca93e6ee2715e9a69b"
+    },
+    "l015": {
+      "label": "CONGREGATION",
+      "observed": {
+        "context": "The gathering at Shinar perverted the holy purpose of a congregation. Instead of gathering to worship God, they united in rebellion to make a name for themselves, turning a potential blessing into a source of judgment and scattering.",
+        "flavor": "United by one tongue, they gathered to touch the heavens.",
+        "verse": "Let us not neglect to meet together, as is the habit of some. – Hebrews 10:25"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_015.png",
+      "print_sha256": "ee89a5dd9a0abeb1a63e09de4b34810ec2cabc650e8d64833a703254536aaa26",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "ANY",
+          "ANY"
+        ],
+        "composition_label": "SAME TYPE ×4 + ANY ×2",
+        "display": "4 of one type + 2 any",
+        "id": 15,
+        "name": "CONGREGATION",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "groups": [
+            {
+              "caption": "SAME TYPE ×4",
+              "constraint": "same_type",
+              "count": 4
+            },
+            {
+              "caption": "ANY ×2",
+              "constraint": "any",
+              "count": 2
+            }
+          ],
+          "kind": "groups"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 630 776",
+      "source": "series/2026-Q1/lots/faces/15-congregation.png",
+      "source_sha256": "8ffdbaee8193c99be9432baf7d665dfbd3944ad0abae02efdc1cc0c4553f0ba1",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l016": {
+      "label": "ASSEMBLY",
+      "observed": {
+        "context": "Defying the mandate to fill the earth, the assembly at Shinar was a political act to consolidate power. This gathering illustrates the peril of unity founded on human pride and the ambition to build a monolithic, godless culture.",
+        "flavor": "Brick for stone, bitumen for mortar, rising as one.",
+        "verse": "Why do the nations rage and the peoples plot in vain? - Psalm 2:1"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_016.png",
+      "print_sha256": "75ce97b45bd6a5921310705435608497448ba664c0bb76d31087753b84919230",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "ONE_TYPE",
+          "ONE_TYPE",
+          "ONE_TYPE",
+          "ANOTHER_TYPE",
+          "ANOTHER_TYPE",
+          "ANOTHER_TYPE"
+        ],
+        "composition_label": "ONE TYPE ×3 + ANOTHER TYPE ×3",
+        "display": "3 of one type + 3 of another type",
+        "id": 16,
+        "name": "ASSEMBLY",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "groups": [
+            {
+              "caption": "ONE TYPE ×3",
+              "constraint": "one_type",
+              "count": 3
+            },
+            {
+              "caption": "ANOTHER TYPE ×3",
+              "constraint": "another_type",
+              "count": 3
+            }
+          ],
+          "kind": "groups"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "254 395 513 631 775",
+      "source": "series/2026-Q1/lots/faces/16-assembly.png",
+      "source_sha256": "3a91d2bdbfa635ee5c445e42a331ba35a2ae8195334e81f8e0a0614134e1e627",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l017": {
+      "label": "TRINITY",
+      "observed": {
+        "context": "The divine plural in Genesis 11:7, “Come, let us go down,” foreshadows the Triune Godhead acting in judgment. This passage contrasts the perfect, uncreated unity of the Godhead with mankind’s rebellious, manufactured unity.",
+        "flavor": "Three voices speak as one, descending to scatter the proud.",
+        "verse": "Let us make man in our image, after our likeness. - Genesis 1:26"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_017.png",
+      "print_sha256": "34c5068dc3dc9407c6c037e8893be95485db78ee7f366e8b93768681cb77e444",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "NAME",
+          "NAME",
+          "NOUN",
+          "NOUN",
+          "VERB",
+          "VERB"
+        ],
+        "composition_label": "NAME + NAME + NOUN + NOUN + VERB + VERB",
+        "display": "NAME ×2 + NOUN ×2 + VERB ×2",
+        "id": 17,
+        "name": "TRINITY",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "NAME",
+            "NOUN",
+            "NOUN",
+            "VERB",
+            "VERB"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 634 775",
+      "source": "series/2026-Q1/lots/faces/17-trinity.png",
+      "source_sha256": "51f20497e04019dbf3cb8be2458c535443ae3b807872272e64384731eec0fa9a",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l018": {
+      "label": "TABERNACLE",
+      "observed": {
+        "context": "In contrast to the ascending pride of Babel, the Tabernacle signifies God's gracious condescension to dwell among His people. This holy sanctuary establishes the true meeting place between heaven and earth, replacing human ambition with covenant order.",
+        "flavor": "Heaven descends to dwell where the tower could not reach.",
+        "verse": "And let them make me a sanctuary, that I may dwell in their midst. - Exodus 25:8"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_018.png",
+      "print_sha256": "fb4c3bebd48e45830a0b9c233ebc86dde13f45f748c2ac3f74429323d573749e",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "NOUN",
+          "NOUN",
+          "NOUN",
+          "NAME",
+          "NAME",
+          "TITLE"
+        ],
+        "composition_label": "NOUN + NOUN + NOUN + NAME + NAME + TITLE",
+        "display": "NOUN ×3 + NAME ×2 + TITLE",
+        "id": 18,
+        "name": "TABERNACLE",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "NOUN",
+            "NOUN",
+            "NAME",
+            "NAME",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 514 642 775",
+      "source": "series/2026-Q1/lots/faces/18-tabernacle.png",
+      "source_sha256": "fd058f9554f24bd54d6022137ecfde98893fa5fbc37392c3dcf73619c9d63952",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l019": {
+      "label": "CHORUS",
+      "observed": {
+        "context": "The monolingual unity at Shinar created a chorus of rebellion, with humanity declaring, \"let us make a name for ourselves.\" This collective voice illustrates how a single language and purpose can be marshaled for prideful, godless ambition.",
+        "flavor": "A symphony of pride, echoing against the gates of heaven.",
+        "verse": "Our tongue is our own; who is lord over us? - Psalm 12:4"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_019.png",
+      "print_sha256": "f78938330961503d669ef1db5c3ee55d11b5dd5656f0f083f0a0b00ad9d58b04",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "VERB",
+          "VERB",
+          "VERB",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "NOUN"
+        ],
+        "composition_label": "VERB + VERB + VERB + ADJECTIVE + ADJECTIVE + NOUN",
+        "display": "VERB ×3 + ADJ ×2 + NOUN",
+        "id": 19,
+        "name": "CHORUS",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "VERB",
+            "VERB",
+            "VERB",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "NOUN"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "254 395 513 MISSING 780",
+      "source": "series/2026-Q1/lots/faces/19-chorus.png",
+      "source_sha256": "81e6fb5704dcd895fbab27be8edb2638fdb4640b94870f43354084c16d40dad4",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l020": {
+      "label": "SANCTUARY",
+      "observed": {
+        "context": "The Sanctuary offers a divine refuge from the chaos and judgment exemplified by Babel's scattering. It is a place of holy communion, where God's presence brings order and peace, contrasting with the confusion of human ambition.",
+        "flavor": "Find rest within, far from the clamor of confused tongues.",
+        "verse": "You are a hiding place for me; you preserve me from trouble. - Psalm 32:7"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_020.png",
+      "print_sha256": "27f6cb5364eedbcfb78a6f03ee246ed0e4f66d4ac62a9c5cfb4dbed854b7d050",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "NOUN",
+          "NOUN",
+          "NOUN",
+          "NOUN",
+          "NAME",
+          "TITLE"
+        ],
+        "composition_label": "NOUN + NOUN + NOUN + NOUN + NAME + TITLE",
+        "display": "NOUN ×4 + NAME + TITLE",
+        "id": 20,
+        "name": "SANCTUARY",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "NOUN",
+            "NOUN",
+            "NOUN",
+            "NAME",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "253 384 515 646 780",
+      "source": "series/2026-Q1/lots/faces/20-sanctuary.png",
+      "source_sha256": "9e95756e78dedfd4edbacbaf1fb156b502e79fa5ef91298ab6ff8f49f092ed80",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l021": {
+      "label": "HYMNAL",
+      "observed": {
+        "context": "The builders of Babel used their one language to compose a hymn of human autonomy, seeking to make a name for themselves. This represents the perversion of praise, which is redeemed when scattered tongues are united to glorify God.",
+        "flavor": "A harmony of pride shattered into a chaos of tongues.",
+        "verse": "Let the word of Christ dwell in you richly... singing psalms and hymns. - Colossians 3:16"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_021.png",
+      "print_sha256": "4b52f7ad852d5d1cc1f513765084e608a95bb77be92249f532d5561bcb76818a",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "VERB",
+          "VERB",
+          "NOUN",
+          "NOUN"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + VERB + VERB + NOUN + NOUN",
+        "display": "ADJ ×2 + VERB ×2 + NOUN ×2",
+        "id": 21,
+        "name": "HYMNAL",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "VERB",
+            "VERB",
+            "NOUN",
+            "NOUN"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 632 776",
+      "source": "series/2026-Q1/lots/faces/21-hymnal.png",
+      "source_sha256": "86cf859e4322b5223664eb02195958c6d8249deacc01f54cd1a8bd7373648fa9",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l022": {
+      "label": "GOSPEL",
+      "observed": {
+        "context": "Against Babel’s futile ascent, the Gospel proclaims God’s gracious descent to redeem a scattered people, reversing the confusion of tongues under the Lordship of Christ.",
+        "flavor": "One voice gathers what the tower has driven apart.",
+        "verse": "Each one heard them speaking in his own language. - Acts 2:6"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_022.png",
+      "print_sha256": "9ce2c50944b0c01cc53e8052ee1bdecb129ae333c4a3e918de31f0b9918869aa",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "NAME",
+          "NAME",
+          "VERB",
+          "VERB",
+          "NOUN",
+          "TITLE"
+        ],
+        "composition_label": "NAME + NAME + VERB + VERB + NOUN + TITLE",
+        "display": "NAME ×2 + VERB ×2 + NOUN + TITLE",
+        "id": 22,
+        "name": "GOSPEL",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "NAME",
+            "NAME",
+            "VERB",
+            "VERB",
+            "NOUN",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 630 777",
+      "source": "series/2026-Q1/lots/faces/22-gospel.png",
+      "source_sha256": "9f7880105dae596a16f275140ce85b7d19d8a72f94b7189856f7e61ab9acf1ca",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l023": {
+      "label": "JUBILEE",
+      "observed": {
+        "context": "The Jubilee is a divine reset that dismantles systemic servitude, reminding Israel that all belongs to God. It opposes the imperial accumulation of Babel and foreshadows the ultimate restoration of freedom for the scattered.",
+        "flavor": "A holy blast gathers what the confusion has scattered.",
+        "verse": "and you shall consecrate the fiftieth year, and proclaim liberty. - Leviticus 25:10"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_023.png",
+      "print_sha256": "30bb698d1958b66389d3c855a873cedaf68c236fffb1fa29565f1b807f7036c0",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "VERB",
+          "VERB",
+          "VERB",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "NAME"
+        ],
+        "composition_label": "VERB + VERB + VERB + ADJECTIVE + ADJECTIVE + NAME",
+        "display": "VERB ×3 + ADJ ×2 + NAME",
+        "id": 23,
+        "name": "JUBILEE",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "VERB",
+            "VERB",
+            "VERB",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "NAME"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 641 781",
+      "source": "series/2026-Q1/lots/faces/23-jubilee.png",
+      "source_sha256": "0e94c1a50ffd9df83769b75f3a0a7fd5346075288e07c069a8626d65cf3eebd9",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l024": {
+      "label": "WISDOM",
+      "observed": {
+        "context": "The story of Babel illustrates the futility of human ingenuity when divorced from divine submission. It teaches that true wisdom begins not with technical mastery or grand ambition, but with the humble fear of the Lord.",
+        "flavor": "The wise build with humble hearts, not with towers of pride.",
+        "verse": "Pride goes before destruction, and a haughty spirit before a fall. - Proverbs 16:18"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_024.png",
+      "print_sha256": "13fe8fb7db8d3e8f3b3ef9c195792b22524c1684722d8cf4ddd7b7ce3c5f14e8",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "NOUN",
+          "NOUN",
+          "TITLE"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + ADJECTIVE + NOUN + NOUN + TITLE",
+        "display": "ADJ ×3 + NOUN ×2 + TITLE",
+        "id": 24,
+        "name": "WISDOM",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "NOUN",
+            "NOUN",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "254 395 525 650 777",
+      "source": "series/2026-Q1/lots/faces/24-wisdom.png",
+      "source_sha256": "e7a30d09d6cabde4aab21a243efdeb32963a3be988c464e6c81a4aab534fab43",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l025": {
+      "label": "PROPHECY",
+      "observed": {
+        "context": "Prophecy is the divine word that pierces human confusion, asserting God's sovereign will over the hubris of nations. It dismantles the builders' autonomy, proving the necessity of reliance on God's revelation, not human innovation.",
+        "flavor": "What is built in pride shall be scattered in confusion.",
+        "verse": "The grass withers, the flower fades, but the word of our God will stand forever. - Isaiah 40:8"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_01/lot_025.png",
+      "print_sha256": "1516fb163143d473fcdf21775a4a89571015073ebba33d87dd84bab50a830d31",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "ADJECTIVE",
+          "ADJECTIVE",
+          "NAME",
+          "NAME",
+          "VERB",
+          "VERB"
+        ],
+        "composition_label": "ADJECTIVE + ADJECTIVE + NAME + NAME + VERB + VERB",
+        "display": "ADJ ×2 + NAME ×2 + VERB ×2",
+        "id": 25,
+        "name": "PROPHECY",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "composition": [
+            "ADJECTIVE",
+            "ADJECTIVE",
+            "NAME",
+            "NAME",
+            "VERB",
+            "VERB"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "255 395 513 631 777",
+      "source": "series/2026-Q1/lots/faces/25-prophecy.png",
+      "source_sha256": "e035e0771d752de96949a8eb5e004a94b7b146f033e8598e73d5bdcfe66298d5",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l026": {
+      "label": "SELAH",
+      "observed": {
+        "context": "Selah is a liturgical pause, likely for musical interlude or solemn meditation. It invites the worshiper to weigh the gravity of divine revelation, contrasting the clamor of human ambition with the silence of holy reflection.",
+        "flavor": "A breath held between the rising stone and falling word.",
+        "verse": "Be still, and know that I am God. - Psalm 46:10"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_026.png",
+      "print_sha256": "4278a10b3839d6121a6c912c7ff6ed0e59d906215a8058b7fa9f6e0d54fad857",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "6-CARD",
+        "cards": 6,
+        "chapter_value": 10,
+        "composition": [
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "SAME_TYPE",
+          "ANY"
+        ],
+        "composition_label": "SAME TYPE ×5 + ANY",
+        "display": "5 of one type + 1 any",
+        "id": 26,
+        "name": "SELAH",
+        "opponent_letters": 2,
+        "owner_letters": 2,
+        "points": 10,
+        "recipe": {
+          "groups": [
+            {
+              "caption": "SAME TYPE ×5",
+              "constraint": "same_type",
+              "count": 5
+            },
+            {
+              "caption": "ANY",
+              "constraint": "any",
+              "count": 1
+            }
+          ],
+          "kind": "groups"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 1
+      },
+      "signs": "243 378 513 648 783",
+      "source": "series/2026-Q1/lots/faces/26-selah.png",
+      "source_sha256": "dbd99649b639dd3cf2d8c22fe10e16a06756cc895cdc86b242525deb7402438b",
+      "template": "7791a5e2efb6f91d2dc729294ead0e2b501322cc79019b2d6444bded913367bc"
+    },
+    "l027": {
+      "label": "CREATION",
+      "observed": {
+        "context": "God’s creation ex nihilo establishes the sovereign order of the cosmos and the mandate to fill the earth for His glory, the standard against which Shinar’s rebellion is measured.",
+        "flavor": "With brick for stone, they raised a monument to pride.",
+        "verse": "In the beginning, God created the heavens and the earth. - Genesis 1:1"
+      },
+      "old_manifest_matches": false,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_027.png",
+      "print_sha256": "262c3a7150bb32710b68f31ea91cf5a2d8947ee4f7c0605bc573d8d2e1c9a829",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "7-CARD",
+        "cards": 7,
+        "chapter_value": 14,
+        "composition": [
+          "NOUN",
+          "VERB",
+          "ADJECTIVE",
+          "NAME",
+          "TITLE",
+          "PAIR",
+          "PAIR"
+        ],
+        "composition_label": "ALL 5 TYPES + PAIR",
+        "display": "all 5 types + a pair",
+        "id": 27,
+        "name": "CREATION",
+        "opponent_letters": 3,
+        "owner_letters": 3,
+        "points": 14,
+        "recipe": {
+          "kind": "all_types_plus_pair"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 2
+      },
+      "signs": "233 342 458 570 680 795",
+      "source": "series/2026-Q1/lots/faces/27-creation.png",
+      "source_sha256": "e3799ac68c69f1cd2405e037bddd9f2f195a280b49b7e2f3297836bde5e1b4ce",
+      "template": "703dd2d0b9d5a37676ed33741e197fce53fb79646e4420e1d965538b59527ca0"
+    },
+    "l028": {
+      "label": "REVELATION",
+      "observed": {
+        "context": "At Babel, revelation was a judicial descent, where God intervened to dismantle human hubris. This shows that true knowledge of the divine is not achieved by human ascent but is granted solely through God's sovereign self-disclosure.",
+        "flavor": "Every tongue is silenced when the heavens finally speak.",
+        "verse": "The secret things belong to the LORD our God. - Deuteronomy 29:29"
+      },
+      "old_manifest_matches": false,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_028.png",
+      "print_sha256": "641b17755cc5b0d931fc670763524d96ce6829754f389c5c950c3115027f6724",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "7-CARD",
+        "cards": 7,
+        "chapter_value": 14,
+        "composition": [
+          "NOUN",
+          "VERB",
+          "ADJECTIVE",
+          "NAME",
+          "TITLE",
+          "TITLE",
+          "TITLE"
+        ],
+        "composition_label": "NOUN + VERB + ADJECTIVE + NAME + TITLE + TITLE + TITLE",
+        "display": "NOUN + VERB + ADJ + NAME + TITLE ×3",
+        "id": 28,
+        "name": "REVELATION",
+        "opponent_letters": 3,
+        "owner_letters": 3,
+        "points": 14,
+        "recipe": {
+          "composition": [
+            "NOUN",
+            "VERB",
+            "ADJECTIVE",
+            "NAME",
+            "TITLE",
+            "TITLE",
+            "TITLE"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 2
+      },
+      "signs": "232 338 454 563 676 788",
+      "source": "series/2026-Q1/lots/faces/28-revelation.png",
+      "source_sha256": "3e7910df48355ac0221cb9608ca48c597a4e4ab0d7bb9a4a67cbefb4e801d668",
+      "template": "703dd2d0b9d5a37676ed33741e197fce53fb79646e4420e1d965538b59527ca0"
+    },
+    "l029": {
+      "label": "EXODUS",
+      "observed": {
+        "context": "The Exodus is the archetype of salvation, forming God’s people through divine deliverance, not human achievement. In contrast to Babel’s imperial ambition, God redeems a people from bondage to be His own possession.",
+        "flavor": "A people called out from the shadow of the brick-pits.",
+        "verse": "I am the LORD your God, who brought you out of the land of Egypt. - Exodus 20:2"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_029.png",
+      "print_sha256": "e3df1c2ebd9ec2006b00f913c231357f87d84c53250b98cbde9048793ae7d24f",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "7-CARD",
+        "cards": 7,
+        "chapter_value": 14,
+        "composition": [
+          "VERB",
+          "VERB",
+          "VERB",
+          "NAME",
+          "NAME",
+          "NOUN",
+          "NOUN"
+        ],
+        "composition_label": "VERB + VERB + VERB + NAME + NAME + NOUN + NOUN",
+        "display": "VERB ×3 + NAME ×2 + NOUN ×2",
+        "id": 29,
+        "name": "EXODUS",
+        "opponent_letters": 3,
+        "owner_letters": 3,
+        "points": 14,
+        "recipe": {
+          "composition": [
+            "VERB",
+            "VERB",
+            "VERB",
+            "NAME",
+            "NAME",
+            "NOUN",
+            "NOUN"
+          ],
+          "kind": "fixed"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 2
+      },
+      "signs": "233 343 453 562 673 788",
+      "source": "series/2026-Q1/lots/faces/29-exodus.png",
+      "source_sha256": "a14c75f9cf028131dacbc431b3e6ad09690a97dfb27587402f284615fb546608",
+      "template": "703dd2d0b9d5a37676ed33741e197fce53fb79646e4420e1d965538b59527ca0"
+    },
+    "l030": {
+      "label": "APOCALYPSE",
+      "observed": {
+        "context": "Apocalypse, an \"unveiling,\" signifies the final judgment against the archetypal \"Mystery Babylon.\" It is the definitive collapse of human hubris, replacing the confusion of earthly empires with the revealed sovereignty of God.",
+        "flavor": "They reached for heaven, and heaven answered with fire.",
+        "verse": "Fallen, fallen is Babylon the great! - Revelation 18:2"
+      },
+      "old_manifest_matches": true,
+      "print": "series/2026-Q1/tgc_prep/lots/batch_02/lot_030.png",
+      "print_sha256": "4f1f2b79915df9ea1f67d4f21541b7a0ea3bb0aac2afbfd7791af3e186d881ff",
+      "role": "Lot",
+      "rules": {
+        "card_count_label": "7-CARD",
+        "cards": 7,
+        "chapter_value": 14,
+        "composition": [
+          "ONE_TYPE",
+          "ONE_TYPE",
+          "ONE_TYPE",
+          "ONE_TYPE",
+          "ANOTHER_TYPE",
+          "ANOTHER_TYPE",
+          "ANOTHER_TYPE"
+        ],
+        "composition_label": "ONE TYPE ×4 + ANOTHER TYPE ×3",
+        "display": "4 of one type + 3 of another type",
+        "id": 30,
+        "name": "APOCALYPSE",
+        "opponent_letters": 3,
+        "owner_letters": 3,
+        "points": 14,
+        "recipe": {
+          "groups": [
+            {
+              "caption": "ONE TYPE ×4",
+              "constraint": "one_type",
+              "count": 4
+            },
+            {
+              "caption": "ANOTHER TYPE ×3",
+              "constraint": "another_type",
+              "count": 3
+            }
+          ],
+          "kind": "groups"
+        },
+        "schema_revision": "lot-rules-v2",
+        "visitor_letters": 2
+      },
+      "signs": "224 340 456 572 688 804",
+      "source": "series/2026-Q1/lots/faces/30-apocalypse.png",
+      "source_sha256": "6b113368bb91718b5f8770b6f4681330843ce52f5c96899238bc4e885a6a6da6",
+      "template": "703dd2d0b9d5a37676ed33741e197fce53fb79646e4420e1d965538b59527ca0"
+    },
+    "w000": {
+      "label": "BACK",
+      "print": "series/2026-Q1/tgc_prep/cards/back/card_back.png",
+      "print_sha256": "f53191db6642f393b00d190ee9181db9efac2080f0f4a8afda5aeff4085cb260",
+      "role": "back",
+      "source": "templates/card_back.png",
+      "source_sha256": "adcaf5d8ecffa0ae61ed195d76d3baff7b6ed60146c7d06d75f881491726e12e"
+    },
+    "w001": {
+      "art_observation": null,
+      "label": "GRACE",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_001.png",
+      "print_sha256": "785e234260ce9c2eb7f3ed27c8c60af3894ab4b697408dedc1f90aac99d2d3db",
+      "recipe": "f0161b79e6fe842c62fb229da291b814bdd0c88c5cdf2aae4de10c8fe6e1c009",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/001-grace/outputs/card_1024x1536.png",
+      "source_sha256": "95ca9c12858e51657f72d49248a105e24f25b970404fc3fe611bd7419b54f0c6",
+      "stored_prompt": "0643776f95091c80e75711239305a68e2c64eaf4751d8df48e36348c5749735b",
+      "template": "6fa24f3e93f2065d3252d8065e3667bc603fa03202f31d5c753dacf4557a943d",
+      "title_warning": false
+    },
+    "w002": {
+      "art_observation": null,
+      "label": "BUILD",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_002.png",
+      "print_sha256": "10347740f1835599c20d0713d8ef3356fe55fd3bf64cc60943cc0bc167f6ff33",
+      "recipe": "0aa06f20ec5a9618f6a217af925391cb23ce149a66cf76d0424e5eece5dc4ab9",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/002-build/outputs/card_1024x1536.png",
+      "source_sha256": "898509ecaced388ad80b04f45f3595f73d679cff21880a3401976df8f4483b48",
+      "stored_prompt": "24d32c6e0f1e5a65a86b1df47505b31c0ff8a491ee4f153877fde5ac5d971e78",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w003": {
+      "art_observation": null,
+      "label": "MIGHTY",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_003.png",
+      "print_sha256": "d39d46fd7e3f5c123d63595d0581479355b931ca28b55361f3b344c80d261344",
+      "recipe": "de1f28136b617adce0d2e98c5fcf16036d27660e630e8cccdb6ade7eacd835c9",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/003-mighty/outputs/card_1024x1536.png",
+      "source_sha256": "a4d03df0b3b4b0a050d75098b0117c92613e318aa877fa37a1330934e9502a68",
+      "stored_prompt": "ab4f6f4b10fa4aa87c0e910351f0d73591ac9f2ef45f6ab172e6bf39d0c9b154",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w004": {
+      "art_observation": null,
+      "label": "SCATTER",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_004.png",
+      "print_sha256": "6dcb899f3a27e45ff4972f11472ea0b741eb2ac0584ff52b7476dfb652dc0f2b",
+      "recipe": "3b87d7cb7e695ffcc2f5fde8ea43158636d0249b89f3f3073c611dd6fff93e29",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/004-scatter/outputs/card_1024x1536.png",
+      "source_sha256": "e88ab0febfb01b641c12abac5685afb0b8562b081e6d52fcbcabcd3537d71223",
+      "stored_prompt": "5278bbae33eb58e001d54c3746c9b3f9e3d6f096d97e453f6a737f1e1cbfd487",
+      "template": "1c73f6ea5a1860045c00ed6319723c5953d197caa8e476681783e62df302d5a4",
+      "title_warning": false
+    },
+    "w005": {
+      "art_observation": null,
+      "label": "CREATE",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_005.png",
+      "print_sha256": "cc9235809ade71f860a59fe9607e7a53ceb7ac0302cebc9e4ad94cb3aad6a865",
+      "recipe": "65109ea1e319245f466fd7079d373887649c5e76849fd946580a24ae8aabe546",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/005-create/outputs/card_1024x1536.png",
+      "source_sha256": "e0c4e4c4b7cff93b4e044a027c182732a39b33ae9c90bc3f21f689ee8c69d3e1",
+      "stored_prompt": "4a04e7cdfc29387a91d3852d8a17f17dadfefc2a6c98963e415a863ca302f076",
+      "template": "fe95ed40ea2c5a7943d8a3de8706903fe059f2b62d2b4783b3f770b5aba9561b",
+      "title_warning": false
+    },
+    "w006": {
+      "art_observation": null,
+      "label": "CONFUSE",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_006.png",
+      "print_sha256": "b5cae9606312b5f4285457c399bfb2401d7063f95713203c11e24c4ab7643f24",
+      "recipe": "a2466690cb97c6160424cdd0aa0261840cd8bbeecd11bf6e0e1a3d96935cca3b",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/006-confuse/outputs/card_1024x1536.png",
+      "source_sha256": "88dd9c543dfbb7b121ea9b17c7895c7ac0d0924026e0a996ee58f942cce30823",
+      "stored_prompt": "792b598737989e98271ec9219970a23e3155ba88dda5a6be0ced40aec2c22b63",
+      "template": "1c73f6ea5a1860045c00ed6319723c5953d197caa8e476681783e62df302d5a4",
+      "title_warning": false
+    },
+    "w007": {
+      "art_observation": null,
+      "label": "EARTH",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_007.png",
+      "print_sha256": "bd83bcd2f07d9c5c195aabb5e17ffa2bb53efdb06ff0fd3bfa5fa510844d04f2",
+      "recipe": "9b94f2c386dc5188b7cf3bdbabd28377ce7e476e1d4950dcb7f5ad47c1b7c8d2",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/007-earth/outputs/card_1024x1536.png",
+      "source_sha256": "747cd51aaeb8d7b6b272aa2a573aa8bb655bab4e566207897fd7c64cef2f1848",
+      "stored_prompt": "8f146cde18fbb0a41febc23d8f6fcba54de9d1c4ba3e6013e0cf8fbff5abf2e3",
+      "template": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "title_warning": false
+    },
+    "w008": {
+      "art_observation": null,
+      "label": "STONE",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_008.png",
+      "print_sha256": "8d7c56297c5738dd91b51e23f0994fef9cd893630a351895ff893f51960ddce0",
+      "recipe": "c3806072f8348a917870cf959352ac68aee38c71e9fa4de570e0082940d366df",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/008-stone/outputs/card_1024x1536.png",
+      "source_sha256": "d2e5a4265d909f939a59f60f08db96f1df4839b8ff8d350ad294bd40725cb8a3",
+      "stored_prompt": "e293453c26740a62bd71504f89595262873950e1d053a771b5fded52d0214d8f",
+      "template": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "title_warning": false
+    },
+    "w009": {
+      "art_observation": null,
+      "label": "CITY",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_009.png",
+      "print_sha256": "197bc7ea3e94588f2d9f661cdee816d33ecd9db1ee1322e6d1be57ba21e9be69",
+      "recipe": "8f18841d6afeced8915b83df2173cdc38ea64dba78457b58054100f69368c8bd",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/009-city/outputs/card_1024x1536.png",
+      "source_sha256": "59a92bd100f4959ac5ac54bdab5ac5f7b51b979351e233353947560586f1a918",
+      "stored_prompt": "ce51bf28fd2f75473967ad6e21714260b5b80cec430d85fbfce7fa3e20ee9c85",
+      "template": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "title_warning": false
+    },
+    "w010": {
+      "art_observation": null,
+      "label": "NAME",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_010.png",
+      "print_sha256": "3c485d04ca42ad0856f0d964525cf24ff18c4806d9834b8df93f045ea74e6783",
+      "recipe": "fc56fbeef55c430f7eed246f08f141f0ef7e3c9e82f6d2e85e94caea3da3f020",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/010-name/outputs/card_1024x1536.png",
+      "source_sha256": "a429b4b5aa21cbb9851190103352ed3cc4a093b8be48ef6e6ae6311fac910261",
+      "stored_prompt": "719e24e03184839467f40b517e7af588503d6adeedd89b1ecab9159f459dc459",
+      "template": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "title_warning": false
+    },
+    "w011": {
+      "art_observation": null,
+      "label": "DESCEND",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_011.png",
+      "print_sha256": "3328f4ecc7dfc4a107f3aca5b1580f7c1da0e59ea4195a5d548ceb8ad47cb6e2",
+      "recipe": "c99a15d63510aa7d3e880f732135967a9fa3c51d623e759450de92d45b679784",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/011-descend/outputs/card_1024x1536.png",
+      "source_sha256": "1329251b11aad18dc42ba807ca7db6a7d88e48be94696fe4e8e898cef8bd6bf2",
+      "stored_prompt": "42966e5f8079eb59f22c7ef72f9e85ad8af170daacc86abf34660bbaf697131e",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w012": {
+      "art_observation": null,
+      "label": "FORM",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_012.png",
+      "print_sha256": "e3793b8a57a36431b425d2f56a536c9859a034093707a7f04ee70f2d6905a452",
+      "recipe": "24d02ca3600339e6db6b7870344163d9d5cd05b52c1abcc6b820e7bd0418dbd3",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/012-form/outputs/card_1024x1536.png",
+      "source_sha256": "cfcd93f01e5c2eadcd39ddbdd0276136247bd182c978bc53c669291f119f605e",
+      "stored_prompt": "88768ce31a9071433c6dec20f65567bce88ab681b2945bcefd93a2f0f6aac173",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w013": {
+      "art_observation": null,
+      "label": "REMEMBER",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_013.png",
+      "print_sha256": "2c28711419444c37a2f45dedf5d7940cddcd00c85b7a500c86550773642b1c34",
+      "recipe": "de18cc427cb69de70396542fbd4880101b5ab6dacf073b2bea3d150a33ffc114",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/013-remember/outputs/card_1024x1536.png",
+      "source_sha256": "e38af1a3b07bfdeb5a83d7f2378bd9c7f6858c8bbe7ae32af83ebc3b85dd2682",
+      "stored_prompt": "5d6d0c9dde2bf23d8cbed82bf0d721343968f4b23a75fb51300974ebd8414c3f",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w014": {
+      "art_observation": null,
+      "label": "MULTIPLY",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_014.png",
+      "print_sha256": "7b6fe9d5e378695706eea2842fc4f716d31a8715213f5ad8d6ccc7a19d0b28db",
+      "recipe": "9fc53427ee7a47ee055e51adfcfe102322a1f1df0fc54eb4a9a77d677368b196",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/014-multiply/outputs/card_1024x1536.png",
+      "source_sha256": "36d7e7d217e897aaa36b1a45b6fb0750df0c35d582a1293414e63e40f58285c2",
+      "stored_prompt": "0131dea07a333dd3263b9d898385e06da55bdc7570519dbe2788cac43a026132",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w015": {
+      "art_observation": null,
+      "label": "SPEAK",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_015.png",
+      "print_sha256": "141059d3114bad656ebca0fdc1062f0f376a6e33d0d7b34b54fe1e370dfdf188",
+      "recipe": "af16e34de3e6aac35c20093e19edf2c40329c0933c4d4f0f530ed7829b73b2a0",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/015-speak/outputs/card_1024x1536.png",
+      "source_sha256": "dd13fbed8c79344d219d56bd1f6328f086814a23308d586032da4ab0220a0817",
+      "stored_prompt": "d0fbe0031c1440daf5c2b0cfde160a6455f70505978d1f224b3697f58c5d978c",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w016": {
+      "art_observation": null,
+      "label": "GOOD",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_016.png",
+      "print_sha256": "e46c5c0426bf39636da87ca2bd8c1180298f84c00a78626b996db1480950bec4",
+      "recipe": "caae375c8e7221808fc98baba7ccd4688573e97186a55c7dd957109f69aaa8b5",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/016-good/outputs/card_1024x1536.png",
+      "source_sha256": "1e7bfe5362a53697e93f14d02b9215e1ce8a1c2dbc4351cde9d373f69062de71",
+      "stored_prompt": "2c4b721d450bcde144bb5b9aecde982487c94562cebe86ed00464ece1a57ed1d",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w017": {
+      "art_observation": null,
+      "label": "NATION",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_017.png",
+      "print_sha256": "591b118d97cb459a6a1c500caacd6469f23b1d80662973ba8dec0cd112fac9d4",
+      "recipe": "86519c3792af3579a4064ed710ecbbd6c32bc9899000477b4b5382130628bbee",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/017-nation/outputs/card_1024x1536.png",
+      "source_sha256": "19d819c8dce9015feac11f89c3ae251ad4c763a950858c1510b72dd20c7d4abb",
+      "stored_prompt": "e975b73b343fc51821924778b3f1af860a6ef5f42e8717c458ce266e6dd2825e",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w018": {
+      "art_observation": null,
+      "label": "SETH",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_018.png",
+      "print_sha256": "1c58cc59df626426a9201f067d41367b773ea5a57ba28e300d458d1fadd674b7",
+      "recipe": "328b607cae129e69c878e346f7717dde0e73a236dde61e7905fda1315b6f0728",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/018-seth/outputs/card_1024x1536.png",
+      "source_sha256": "c5bb428189e0d7a8cf50cf8a8f1becb173faae3e9215feeb834526c2bc7d3917",
+      "stored_prompt": "f30df953028d24d6a8ccaa09fce96849d6abbc9d74b3f98aad2f91aa3e4e5f1b",
+      "template": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "title_warning": false
+    },
+    "w019": {
+      "art_observation": null,
+      "label": "KEEPER",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_019.png",
+      "print_sha256": "d329e648df1a814de62bea72a62df567f68b334a295b9db85f2ccdf45169060c",
+      "recipe": "940ab90cb30a3627636966762886aa38f0a7c45560c0da9350db8cb059936496",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/019-keeper/outputs/card_1024x1536.png",
+      "source_sha256": "840a4b00da8996ac3a0bc505a67d07c4c20bba44696257e7f3c59eef06397fb4",
+      "stored_prompt": "bc53660cd7c82068bad9fcaa3dfc6c471c9346ab260ea6913dd5cb49461ef34c",
+      "template": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "title_warning": true
+    },
+    "w020": {
+      "art_observation": null,
+      "label": "ARK",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_020.png",
+      "print_sha256": "08fb77c7cfeb0cb650d1a9b5baa63b9334223bc0f434476c7f6214b4c87a6835",
+      "recipe": "ca596f312b6fc04dbdbff6ffdd75b784e5847b3ba6ad1dffaf619370853b47fa",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/020-ark/outputs/card_1024x1536.png",
+      "source_sha256": "206bb892f326d83966738ba02f671b9f4b176933c1bf0e3e4a2c3a591340fe62",
+      "stored_prompt": "a47f71fd3b095ee750051482a9a9ae003e6f82900fbe766051ea379580578036",
+      "template": "0a9ad85d862281583981f86b04ec4c90cbf2738500d930762632c4a3a5a5217b",
+      "title_warning": false
+    },
+    "w021": {
+      "art_observation": null,
+      "label": "BROTHER",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_021.png",
+      "print_sha256": "a3e473c1ace1d3e5b359f8bb29963ff5b601d28ee4eabed17a2f578f738111e3",
+      "recipe": "5865a0e6658777bc407681b4c25745df5038ee4731b7f3bf068dd422fc6f1afd",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/021-brother/outputs/card_1024x1536.png",
+      "source_sha256": "e6a32f8fbfa17dfaf202bbe722b5a7e394a30245448e9c96e1f7f53d02e079a0",
+      "stored_prompt": "82c89450242e6d44dad686f33e9c43ef205a2b23fd665966e72ee28dd5e1d399",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w022": {
+      "art_observation": null,
+      "label": "SHEM",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_022.png",
+      "print_sha256": "3e3c798a630bd9cdb94b7fec0c888245ea369fc47f344c7cb65f5e4d9ee06b70",
+      "recipe": "0716e9150259c21e207bd6215501188b082a36179bcb103bd30de12ca0e70e89",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/022-shem/outputs/card_1024x1536.png",
+      "source_sha256": "e04c98972b39107e218fdea6e1998dcfef36c2a53f78efeca4c1f92de68342c6",
+      "stored_prompt": "569f27bc8ab975b2a084aaf3c90cac2424091d92b05991f9194dde5ae826adbf",
+      "template": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "title_warning": false
+    },
+    "w023": {
+      "art_observation": null,
+      "label": "NAKED",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_023.png",
+      "print_sha256": "1475760ed6eafdc3cb051b3030322abc931f90c249af6965bbbba79fc5fbaab6",
+      "recipe": "7e89d772c7921bf2975ec29b704ab0dfc9b2150ee7eae5b43826ea66b6cfc27a",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/023-naked/outputs/card_1024x1536.png",
+      "source_sha256": "2cfa3db59b0828d917c534c152cb6831b3c6c214d1c4261affc0bd24f661bc06",
+      "stored_prompt": "d345e6e911a344e3415393b33c4a39007c1a63f18906f7c0a7f68ba2d7fab93b",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w024": {
+      "art_observation": null,
+      "label": "COVENANT",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_024.png",
+      "print_sha256": "ded7ca8f57bf05088982457a73d06c91b150a0a2a63f144c74d3e3be0867ae4d",
+      "recipe": "08b1734915afe96ed857790e6fd2d00729d6df5bd75fd74336267af6bd7c3a32",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/024-covenant/outputs/card_1024x1536.png",
+      "source_sha256": "24e23807372f940651bfe0c9659d0fd5c27ed8dc0182a5c0711efad0a471b47a",
+      "stored_prompt": "b352a2b1af8ad68f8bd938ebc4e236ebc75506ce57df41333b26f670f7dcdc5e",
+      "template": "6fa24f3e93f2065d3252d8065e3667bc603fa03202f31d5c753dacf4557a943d",
+      "title_warning": false
+    },
+    "w025": {
+      "art_observation": null,
+      "label": "NOAH",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_025.png",
+      "print_sha256": "ae0c8d05ce39b014fdcf643beb1811a60f662525455bc7e6ac24767406ead6d1",
+      "recipe": "93c01403f06d4a1905e53f74bc6bff863bfe21e433ec01f02229dd95d8376f43",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/025-noah/outputs/card_1024x1536.png",
+      "source_sha256": "58724e1a9fabe1c59d2d05a1de10dc9e2067d345549580a48aaea49d41e5e221",
+      "stored_prompt": "341c3f90018c025b8682af87114950251d9f6c3f5e3392e308fde5eb00272d3c",
+      "template": "717a18d2227f0730cb588773b31e6059d89b11656946219750def86693a917bb",
+      "title_warning": false
+    },
+    "w026": {
+      "art_observation": null,
+      "label": "CURSE",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_026.png",
+      "print_sha256": "9ae00d9c8b274f34f986de38a82195ff22e803e75e8228abd48c5ea3e0114907",
+      "recipe": "fe430fa0b21a332da9a6c7d5797ae82abed0b39eef18f2f510141ed59f8a9e1d",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/026-curse/outputs/card_1024x1536.png",
+      "source_sha256": "719c2fd6f9a516bae378b8db7b7a3a173e98cd666f03cdfd2a34b98adf0e700b",
+      "stored_prompt": "d0b5ef87e89b3841f626f61b8df46d2b3db2dd40bf5cff7eb439c388ba466de1",
+      "template": "fe95ed40ea2c5a7943d8a3de8706903fe059f2b62d2b4783b3f770b5aba9561b",
+      "title_warning": false
+    },
+    "w027": {
+      "art_observation": null,
+      "label": "HUNTER",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_027.png",
+      "print_sha256": "9fd4e6e74cdedf535db704ac766612578f229d0f75dfc76bec54612fa8aa01f0",
+      "recipe": "babf327f70e92cad60f8fee2a4a0980977de8025b797e6b686dc56c6c646669d",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/027-hunter/outputs/card_1024x1536.png",
+      "source_sha256": "047c08388d0eb02a1330946af827746810008edbf03b6cf6833431772d1c6781",
+      "stored_prompt": "16b1622befe0bb4bffecfe310116ff83c66a64a6791af01b91133f8023c0fe62",
+      "template": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "title_warning": true
+    },
+    "w028": {
+      "art_observation": null,
+      "label": "RIGHTEOUS",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_028.png",
+      "print_sha256": "c2a3639b6b90f266f22272dbad6ef4ed0842517b2eb57fcb876eb653161d8c07",
+      "recipe": "3e683f21fb27d2a1572e78984181aacfc4b8b371c559a50bda553bc5eefc4d95",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/028-righteous/outputs/card_1024x1536.png",
+      "source_sha256": "c74ff2e306e9a597abbdffdedc1353d9e2447119edc7ece8afac76329883ac1a",
+      "stored_prompt": "88bd6faec9c3646c71eaa09ab4b97c532d876f452c4676ff06cb8f28a49469d4",
+      "template": "f370ec2cd0ff6e963458fc7078139809524af6cbc87f9852b22189b42eac257e",
+      "title_warning": false
+    },
+    "w029": {
+      "art_observation": null,
+      "label": "ADAM",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_029.png",
+      "print_sha256": "ec88c335ac1b04792648df7371e617e656d1923ddb98de987e98e90a52e59bf9",
+      "recipe": "d31ba48baeba207639fbaae2b14c651a4f62b393127e6aff2510ce699597b8a2",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/029-adam/outputs/card_1024x1536.png",
+      "source_sha256": "bc4ed1811d3c15db02bd505e245adc93e9cfbad1c66910067a2aa7126f5adbac",
+      "stored_prompt": "71a91c05e6ca67c0e235851851102bdca414d0a072cdbd9f32e80d7412129a94",
+      "template": "717a18d2227f0730cb588773b31e6059d89b11656946219750def86693a917bb",
+      "title_warning": false
+    },
+    "w030": {
+      "art_observation": null,
+      "label": "SPIRIT",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_030.png",
+      "print_sha256": "9ad371b5703b464dc678b9be51ca524ceca6a6e7526835829f42a106a0058632",
+      "recipe": "ff018383625cd845ddc2da83282174c0b2fa0a98a1ee76f060bf7b183635a213",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/030-spirit/outputs/card_1024x1536.png",
+      "source_sha256": "98f4828f586b65963fe0cb4f1212c979716de854ce2fa91b67f75e187ef88547",
+      "stored_prompt": "c64f7b828b33bd7fa464d93d3f0f22e0928af36882a13534b8302ca232a910b5",
+      "template": "9871609e71da0f85f8846d0490cc9e0083c9fdf6c4aa9084613bdef85a48a260",
+      "title_warning": true
+    },
+    "w031": {
+      "art_observation": null,
+      "label": "HEAR",
+      "metadata_test": true,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_031.png",
+      "print_sha256": "9643203b3333cd90b11ad31162d24ab7479727a227fd5def44fb069052da8c96",
+      "recipe": "48bc1e4ec0ab957a59bd5404da7f4973ce7ea5b1cfd3e831b9f6fbd5b7e9d37f",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/031-hear/outputs/card_1024x1536.png",
+      "source_sha256": "7996b869b3c567982bac2a0700ddb44458e49937cc41d48fa199868297ea9d9a",
+      "stored_prompt": "0f4ba93bd28de84b0619bbeec555b8987fa4878778de65a4cedb882a54d9077e",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w032": {
+      "art_observation": null,
+      "label": "HIGH",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_032.png",
+      "print_sha256": "c760ff36d0d761343ea710422fa6ff009737f8b06db1fb28cd7148b7ced92672",
+      "recipe": "a84a6d181dd3b72853e39d45165f755f2779a6f37e2ae579725d6485e0d742d4",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/032-high/outputs/card_1024x1536.png",
+      "source_sha256": "a0c10822fceef71d8a8345d2b426a8a79c21f4b434e1dd5e27065dd7c621576c",
+      "stored_prompt": "9d5b20395ec3f9eb72b16f4db3d2d25c3b2e3866d3d84781b3efe7383f7a0300",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w033": {
+      "art_observation": null,
+      "label": "ELDER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_033.png",
+      "print_sha256": "891c3c382ca1714102d87df3ad79ae56f22605c32d82384cd96e59bfc29a2902",
+      "recipe": "2a18b74f85336e14bdbf04d30e2554dd10d7b88bd237b035c3df6daec0865d54",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/033-elder/outputs/card_1024x1536.png",
+      "source_sha256": "81f5e0f2edcbe4b717e72c6e7757bc595a683b5e23e337b432ad6dd3dc05ea33",
+      "stored_prompt": "5c35199db84a7a4e6ea3fc13139643eea3d8fe0ea9b2dc4c398e7df56d989726",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w034": {
+      "art_observation": null,
+      "label": "SEED",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_034.png",
+      "print_sha256": "b903674e7ef1109cc8d6c17d9a773bcce1744d1fc3748841f64bc4b494feb585",
+      "recipe": "a67fac72f983d981b98d912dba087cbd30ad495a79f5615488045d32245b425b",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/034-seed/outputs/card_1024x1536.png",
+      "source_sha256": "c28ed356e0ac0b855547c26767a3ca128dcef44abde9d0a141e783ef79d93f27",
+      "stored_prompt": "4781adc8a8cff7d48b77509147b6f59c5e459cadb296a381e2af0705deeef46c",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w035": {
+      "art_observation": null,
+      "label": "DEEP",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_035.png",
+      "print_sha256": "55dfd8a1d5c8b94f439cbce03911e6ab65753b53eab4f963734c7a8714cead31",
+      "recipe": "f6218df67a5f24f5fe0aca07b75ce840f254c4ae9c7cb90327c3a81859140ec8",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/035-deep/outputs/card_1024x1536.png",
+      "source_sha256": "63a173eccafd49b78fd158d895045d07279e61c023727066a8ae915fdeb1b338",
+      "stored_prompt": "a41e5cebc91977c1be58d19328d3846a90dbcfe826ce8a29bbcf0ec53853d1d9",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w036": {
+      "art_observation": "One backlit traveller at the lantern gate. Keep both banners, bundle and staff.",
+      "label": "FOREIGN",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_036.png",
+      "print_sha256": "355e0eaae51497139932ac9e73a056cb185f64897813f96f94d6e6414a79dfcd",
+      "recipe": "0ae6b9eb27e338e3fe941a98f28a65ac1a4022bdb603d0435001dff355d0587b",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/036-foreign/outputs/card_1024x1536.png",
+      "source_sha256": "ba14a55fd68d37c191a3d5a2489bd2f83cdadb569c6d82436829f2e30eb65c17",
+      "stored_prompt": "57fcf62f7dc95f09f2dbd922cf8125b193621840def7492cd39f25299d13f9a9",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w037": {
+      "art_observation": null,
+      "label": "GATHER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_037.png",
+      "print_sha256": "b46408d49b58847ed2d79e7bfffd5815866971bea7e5a285260863fe2f407371",
+      "recipe": "065d045784bbbac83e98cae7c93c24046a04891c828ec096cb370bca792d9155",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/037-gather/outputs/card_1024x1536.png",
+      "source_sha256": "06555f3373044c939653bf2ceca3fac5ec1908b6cabbe04073363120a2879813",
+      "stored_prompt": "fe2ee66adaf4c37a3222b1a78d1c95715409858968e99d0283e3c9f3754a880b",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w038": {
+      "art_observation": null,
+      "label": "SODOM",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_038.png",
+      "print_sha256": "77b2f69542c6a85b5337f2574abfd8fc1ce21ea6dbfb539b0a9355121e9028ce",
+      "recipe": "9175fb35cd402b74ea695701a4dbe95be80fd275bb3615fb743f27240ef7abc4",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/038-sodom/outputs/card_1024x1536.png",
+      "source_sha256": "9767becbea1e5697e0773065b1fba302dde161c758110f1272ea82c524e81799",
+      "stored_prompt": "1bd2a50c038350688ddb1176fd01a3fd818531aa1c32d2dee43501b99ef8f98a",
+      "template": "b0a5bf162c5d584ddce1cc8b89ad6c262fb4313582b16765fa0ff4fec8a582c1",
+      "title_warning": false
+    },
+    "w039": {
+      "art_observation": null,
+      "label": "KINGDOM",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_039.png",
+      "print_sha256": "89466b4b4a3c4ab69869c01ac38349a5c8f6c7705b9e970fca60038bdb06d61d",
+      "recipe": "46d3a7d65789a8d6488c5cf5c65b1d74c87ec5096ee67e38f8354411905f2b17",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/039-kingdom/outputs/card_1024x1536.png",
+      "source_sha256": "bd46d9ac52039e45cefc49b5413944301b25884a794889a90ac179bac6f4c673",
+      "stored_prompt": "acf2ca4062d4317a52ccc3e7452239af4aada6b9645db7815b0b2f8a2cca4f19",
+      "template": "6fa24f3e93f2065d3252d8065e3667bc603fa03202f31d5c753dacf4557a943d",
+      "title_warning": false
+    },
+    "w040": {
+      "art_observation": null,
+      "label": "SHINAR",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_040.png",
+      "print_sha256": "c7a12ec371e61f47b9aac69a888c62577a57b632ae11ab2e10479fc74dedcd7a",
+      "recipe": "214056b3113f05f2c2fc5925491f21173700e3097894fb4c1f327c9d59e9d836",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/040-shinar/outputs/card_1024x1536.png",
+      "source_sha256": "5f58badbf2c14ad9f370efab6d7fef9fc55549da60ba5c8977c865237097b9c4",
+      "stored_prompt": "0f645deabfae7d27f04432149096cbfb79cd34279612d18f3fb4a7e186d59be9",
+      "template": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "title_warning": false
+    },
+    "w041": {
+      "art_observation": null,
+      "label": "MESSENGER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_041.png",
+      "print_sha256": "45ba52cb3fb4b1dbbfbd88590c2bfc3c5532f721c295f15b90c82738b9d1692b",
+      "recipe": "358ab0d4d13d40c934407ddf34664b1ef6518023f42178f816266c82f6d03456",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/041-messenger/outputs/card_1024x1536.png",
+      "source_sha256": "6e2882206ad66503091d109ca955c9e5710a348682ff92ef2f56b95de5e45d2b",
+      "stored_prompt": "051286b0d873189a65097236901adfc88562aeecd7cd56198fb0395cadcde2b8",
+      "template": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "title_warning": true
+    },
+    "w042": {
+      "art_observation": null,
+      "label": "TONGUE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_042.png",
+      "print_sha256": "c0d79c8bb24aea492845724939cd4c0bdcc85ecb594d2e1fb753bf1901c3f98c",
+      "recipe": "ca24dff41f25b197fbdea55eb02e04d6b8a3c5a2977a6a9b17df74b651bdadb9",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/042-tongue/outputs/card_1024x1536.png",
+      "source_sha256": "5d89da68dbf3eae2384d9374b4229888044880f6ebcb14b70c3d4c114a1bb9f4",
+      "stored_prompt": "3d2d338c6ffe8818caacab35fba78c27752b308ec97ad28719ea452f25a12266",
+      "template": "d9dbc819cb1d963adb2574ba292cf13d2e64885a413567a83da87f5ed67a254c",
+      "title_warning": false
+    },
+    "w043": {
+      "art_observation": null,
+      "label": "CHOOSE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_043.png",
+      "print_sha256": "4138a7bf80404dad467b7b0bc9f1730064ab82aa4e6828b35c62dfdbf9a56310",
+      "recipe": "610e06e942f1fa892a667be37ddcf17df1827dd0757d2e75c95264d69370ab8e",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/043-choose/outputs/card_1024x1536.png",
+      "source_sha256": "9ef03211ac31f68fac475e04c21a45e3b2bdf6ba7827347e9103ddd4e1bf9975",
+      "stored_prompt": "47893bf23ed66d648f4a05d4e4dc17c6b917becf3687e9b6c0161bf0c0b151ab",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w044": {
+      "art_observation": null,
+      "label": "DARK",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_044.png",
+      "print_sha256": "2567a5df8da44c5fc701205c05b53f75e78992a16b7a76c9e35a812b7f0c6f34",
+      "recipe": "f99fa8e27ba9f9d001a4b3ff1981ed8741435cb48604d74361fc3ea8ace9a202",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/044-dark/outputs/card_1024x1536.png",
+      "source_sha256": "159c9fbba0f232f3308483493c4f23915481b5e0a33a7781aa5c7a084672dc4b",
+      "stored_prompt": "46100a98a1ede1c29d44624325b109ba1f074e343f982346ec3e334c60e43370",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w045": {
+      "art_observation": null,
+      "label": "FILLED",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_045.png",
+      "print_sha256": "158683e612bf84eb30d9a3e94f3663898b6a6db0d3574721c33f962e011ae924",
+      "recipe": "6d36993bc47e108f4794a15470a5f6b637b21aef219142cb8a9a658b16b8507e",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/045-filled/outputs/card_1024x1536.png",
+      "source_sha256": "9dc61de3100f6e435a4315232743ecb76171d4419c4a9950b379f43de14254f5",
+      "stored_prompt": "e1fd1cb98926b59618f61f0d3a91df0ed6dc2b90f3ac771007a3dfb833821fb7",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w046": {
+      "art_observation": null,
+      "label": "WATCHMAN",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_046.png",
+      "print_sha256": "03ff105bb1f8e829a6a1b976b48f6e8ca41a5731f51212357e548794853dea07",
+      "recipe": "b0c38db226432f3db7e943649320930145d495105b5353c4d299697533e0503f",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/046-watchman/outputs/card_1024x1536.png",
+      "source_sha256": "4b1f11d42e9f9093f4f7e8daa5789861bc83a79d808ac976f70c731be14e8d0b",
+      "stored_prompt": "02d3d01dc5ba8aa01ec67719dd30e35e9b82d57f3865ac9356657817870c33d3",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w047": {
+      "art_observation": null,
+      "label": "REDEEMER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_047.png",
+      "print_sha256": "bfe098c5560b8b50125fa313d26c71695dad9dbfa107ee7d11756fc177a2d5a8",
+      "recipe": "af90ba0ffba1cefbb88f74e6602dd7adc019751261b0aea482ee1463e0c9919f",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/047-redeemer/outputs/card_1024x1536.png",
+      "source_sha256": "ff5a7bef547d412ffedeaeac45b26a570d4b55d7bda2e23d3592783a2f28101a",
+      "stored_prompt": "8b0c9721bac3dc2418ac72a52a2bc71b60c4c40e9658209de4306761980d71cb",
+      "template": "b73757ef5a74c2ec4c80360341d355056b61225d8007bda9c13a5ded284c8064",
+      "title_warning": true
+    },
+    "w048": {
+      "art_observation": null,
+      "label": "BRICK",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_048.png",
+      "print_sha256": "1e10a7251379a2b3e369c6bcbf4a4f4fe88b318b52f5082cd4e6342bbd6a8c5e",
+      "recipe": "27a865308cc2c9d16cfb1aca5279a029bec9ac3ff86cc47efac670c24083e965",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/048-brick/outputs/card_1024x1536.png",
+      "source_sha256": "f7b1f57d41f33ae9c85e253c4bbd2e7dd717161fca4bc8c333678aeb2355f388",
+      "stored_prompt": "67c86dbcd41613791f146baa8920fbd323ef66b4e8c70b03fa6feea35fd5a020",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w049": {
+      "art_observation": "City rubble, tumbling fire and shafts of pale light over a smoking hollow.",
+      "label": "OVERTHROW",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_049.png",
+      "print_sha256": "36ce1d5891db54ede2eecf8973a9912a524763312218b451e3116bdcf9c541bc",
+      "recipe": "191660bb82484edf91e5a76d24847efb65f3fe1e3e40f575938d09f4213fc3de",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/049-overthrow/outputs/card_1024x1536.png",
+      "source_sha256": "386d77d9dc224a2792d3b8e036e8c480c2cf7f0b58cae666c7113645ddc1ecea",
+      "stored_prompt": "40e73b42790f63933f9ca8d89e55e79ae73481a34cf7c5dd55e3b4c77d35af66",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w050": {
+      "art_observation": null,
+      "label": "ENOCH",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_02/card_050.png",
+      "print_sha256": "dda7e7a51886514991da79c1b0d388dc7d839d13d486e62ac501e3240a41e037",
+      "recipe": "942f37252b869a51ca7152e8476c14e958bdef8fa31b5190912185c26656abc6",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/050-enoch/outputs/card_1024x1536.png",
+      "source_sha256": "f6d12488e18ec555ac661e433fe1c7b90eadc8a6df278a07246abdf8600c06a7",
+      "stored_prompt": "248458a1c3ac278217cb3ec6a7da9355b9cb16749740f6492e37c7a748874552",
+      "template": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "title_warning": false
+    },
+    "w051": {
+      "art_observation": null,
+      "label": "ABRAM",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_051.png",
+      "print_sha256": "192b9bdff41738dd03e78907210462aff1b5b2cca27e0fa0d7315f5603988eb4",
+      "recipe": "ab648715eaeec1348663fb5c3f7514955013c88d221b678c0050ad48b82860ee",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/051-abram/outputs/card_1024x1536.png",
+      "source_sha256": "fe43a2a56eaaa0edd96eecacdf3e8e2b088c2cc51c633fe51bf8bff6e3691aa9",
+      "stored_prompt": "8d2633cc390d1dff5198927621cde97376247b850f9fe304fbc7f86f23140891",
+      "template": "b0a5bf162c5d584ddce1cc8b89ad6c262fb4313582b16765fa0ff4fec8a582c1",
+      "title_warning": false
+    },
+    "w052": {
+      "art_observation": null,
+      "label": "HOVER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_052.png",
+      "print_sha256": "36cceff3d3576d09274d9658f2eda4898bb917486c5bc09a3948a8865d58a982",
+      "recipe": "5513c38d9d4728802a1ce21062e07d23704c67cebf7b1ac4244bd09bad672119",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/052-hover/outputs/card_1024x1536.png",
+      "source_sha256": "790891e2f8f2487b5e386b8b3a905f1aafb9a1f1739fff47431c7c3a426e3e97",
+      "stored_prompt": "6e7e408a8ced36cd08c8c7adf1e4c52c3d30d8ce534162778376d22527207400",
+      "template": "1c73f6ea5a1860045c00ed6319723c5953d197caa8e476681783e62df302d5a4",
+      "title_warning": false
+    },
+    "w053": {
+      "art_observation": null,
+      "label": "NEW",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_053.png",
+      "print_sha256": "27aae04eeed43fd52d5e32bc79eb855a4978797c7b3a2e42f48da927581cf558",
+      "recipe": "e5a28e3aa16a2fa169d65e95b077796e18a361b7b4fca97d654ab32ae1762c0d",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/053-new/outputs/card_1024x1536.png",
+      "source_sha256": "126b69b483685c24feba1473f63b0219f6f6322c572591983537146c168550ef",
+      "stored_prompt": "301038700dd53216f90b7a92fe44602ebb676fda72f4dec7bcf7dff28b16ffc9",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w054": {
+      "art_observation": null,
+      "label": "DESTROYER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_054.png",
+      "print_sha256": "ef3bceabec2a4787fc7e66fe9fc2dbdc5fd7831f4395732ccf51975140963512",
+      "recipe": "b7c6aef45bd4d0858dc5a75e2b9898eef765c3c99443acaf2ee239478ce62f81",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/054-destroyer/outputs/card_1024x1536.png",
+      "source_sha256": "1d4954b23eec937505707e8fddbbcd66cd73ed439f17c2ad681058120cc89094",
+      "stored_prompt": "fff53e1c470009e4f24fdebe94887841118db24ce2f958cb8e58286918418a47",
+      "template": "b73757ef5a74c2ec4c80360341d355056b61225d8007bda9c13a5ded284c8064",
+      "title_warning": true
+    },
+    "w055": {
+      "art_observation": null,
+      "label": "SHEPHERD",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_055.png",
+      "print_sha256": "b5132af1889d0c2fcc1cf751a0fb830a5dbc6d3b154b2fd344a207ebd0ddcfc1",
+      "recipe": "5ac9a20e07fa2aeedeaffc162021c61ad1245d02e38cd41b7275660476aa7bce",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/055-shepherd/outputs/card_1024x1536.png",
+      "source_sha256": "bb13c11c702d60cba7324a238c69d1c2f94c8054e0c3c860f7fa5edecd8cd215",
+      "stored_prompt": "0b3ad111323efd6ac3a0169851dd2f9e00430e87bd0a478ad990dc9ab1781d06",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w056": {
+      "art_observation": null,
+      "label": "ASCEND",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_056.png",
+      "print_sha256": "fd01bc9766894d973baba8a507af6376bedb92349ba818e46d8318203f54439c",
+      "recipe": "e5b2abfacbf48ea09b88ad96b75c283b3142101986a7693d1224bc189164d575",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/056-ascend/outputs/card_1024x1536.png",
+      "source_sha256": "cdba84b7d3b255338cb3454eb4f4fb5c09eb8599a1ac3e03a59e3673420f01cc",
+      "stored_prompt": "64ea86450d3e9593a22f57a103b02b8fae0a6fc8646c3b2e23a461f4f6327806",
+      "template": "1e6872702773b4628b2cd72712e83f00e2461d6af0e0d72b3c6244ff717832a7",
+      "title_warning": false
+    },
+    "w057": {
+      "art_observation": null,
+      "label": "DISCORD",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_057.png",
+      "print_sha256": "c7d5fd4cedeab787f0200a605f5ab785aa771918abfe723fdb25d0a29c8e39a1",
+      "recipe": "ddb83fabe04a7730ea608560f69d12fe75db6122ab0f2fcdb1860a83ee7d41a7",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/057-discord/outputs/card_1024x1536.png",
+      "source_sha256": "b3a9c46686cbaf0f8a32013b676dee733a2e75af0af207888266a3a9db715817",
+      "stored_prompt": "180e8d3ca2c8300351cb18a4a224ea2b7c15916c05487770730871cd9c998efe",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w058": {
+      "art_observation": "Retain the visible tents and stakes on the left, one cart on the track, sunrise and dust.",
+      "label": "DEPART",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_058.png",
+      "print_sha256": "6115702ab1274185d0455cc0dc5c1374f6e7543c075b17e485dbcf8a1a8c7464",
+      "recipe": "53c2ef2db20d3185ced7533f844bd1354d3b4ac5e35c84a2e880ce1150251b1a",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/058-depart/outputs/card_1024x1536.png",
+      "source_sha256": "6d0729575e2d6ccc33d61a23140d85b90921c2b2853fe4c159b332cfeb711d2b",
+      "stored_prompt": "1c815dc9969d2109be10755aee8f1ff70fd6745444eb1b17ae38d8f004e1af59",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w059": {
+      "art_observation": null,
+      "label": "FAITHFUL",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_059.png",
+      "print_sha256": "58ff9a056b4f49ba0ed1422863f5175aa9abd06fa6997f4c8cc36591daf2fe02",
+      "recipe": "4c1d12be0cc7032ddf258904072785db3cc1e017ea9b05cc922b13566c253384",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/059-faithful/outputs/card_1024x1536.png",
+      "source_sha256": "fb9a226f0e43f21a0fd35bc3d478ee235253bde4df860f7fca7167878a5f4262",
+      "stored_prompt": "555b313319a7dc9e12f8afdeb40b2d0267d7efa0a91536c53625222b54e6334b",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w060": {
+      "art_observation": null,
+      "label": "EDEN",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_060.png",
+      "print_sha256": "b71ba9f4875e1ba5356ad5f2dad0d285301f4a7cbb94c92138f2ffd82865996e",
+      "recipe": "1cc56a5c6231e803d1b82fd64feadb48de7cc643b8b2e1c21eb73639901d99e6",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/060-eden/outputs/card_1024x1536.png",
+      "source_sha256": "9e129e14e352cfd6587325a882d6ada1b5d56104ba37e73da7521344cef58bf6",
+      "stored_prompt": "106893b35bcb5452afd2970375701cae8705822c821d60d2ad98ff1267cd5d0b",
+      "template": "b0a5bf162c5d584ddce1cc8b89ad6c262fb4313582b16765fa0ff4fec8a582c1",
+      "title_warning": false
+    },
+    "w061": {
+      "art_observation": null,
+      "label": "FIRE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_061.png",
+      "print_sha256": "1a4a91ec99e1eb640b8b98834f17f2ff97f0a572a108b7dede864488f2ce1274",
+      "recipe": "39cd5ccd0bb170ad7bf286a985af3c8bccf221fa3a85577361cb285a6cdd10c9",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/061-fire/outputs/card_1024x1536.png",
+      "source_sha256": "653ee1db681fe147f325ca8c246ab8216953ce92a8e49689d587b9555d21eabf",
+      "stored_prompt": "a6c866d175f7ff31d90a0065f7572a52592af940be84cfab88f1ae39721029a3",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w062": {
+      "art_observation": null,
+      "label": "WICKED",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_062.png",
+      "print_sha256": "57c32c4b61406502cd4498199349d4cc5bd96d8f8aaf07e7b08d4f7c601cb46d",
+      "recipe": "e3ae5f8e07e9be6b0ffc6176503529ede626de422d2a18298420873c2712efce",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/062-wicked/outputs/card_1024x1536.png",
+      "source_sha256": "cdd35b401ad5d79762d3a77be5f2f4da9c4da10a8345bff895b5574d40b88f03",
+      "stored_prompt": "ef22cef70fda96571b8ff5f64d59b9fe8e337b55e8086feb66be6284791b47f1",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w063": {
+      "art_observation": null,
+      "label": "CANAAN",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_063.png",
+      "print_sha256": "78b69a935f29ea95dbf400ad7840c01c91b1ef270d1b98e5124d8020d681cac8",
+      "recipe": "2b8b1ab90dd8e613509cb45a7c5214d43a9761ea3431146045fb40405aa397da",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/063-canaan/outputs/card_1024x1536.png",
+      "source_sha256": "c96d1ec91a3875aceac14e22870f5f9d528d4d6ca19d3bad4211c773ce30d266",
+      "stored_prompt": "b8193480d680fb2f302d94c00e854b8bcc578e281df922ed1301aa828fa10896",
+      "template": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "title_warning": false
+    },
+    "w064": {
+      "art_observation": null,
+      "label": "MASTER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_064.png",
+      "print_sha256": "f8e0a9a479917cc1ecd0f964917237acf3e4a968708b4cce4d1c4edc0e8f6196",
+      "recipe": "56cd83b1ad51eb3d9ab4ed4cc059b1ef7746df4ab7cbc1b9a5a8eecceec54740",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/064-master/outputs/card_1024x1536.png",
+      "source_sha256": "5e5d94a12e17990ef9019325a9c3e344aab598271f86cdb44aad96885808812b",
+      "stored_prompt": "a4433ed073ba47a7d18135901326f0e65a4d93fb3d5dee260f0aaf06292001c1",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w065": {
+      "art_observation": null,
+      "label": "PELEG",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_065.png",
+      "print_sha256": "ea5789643c1033d4ed6176a1a8ba573277f2ac84fe49816fce5c2ae8bdbfa7a7",
+      "recipe": "316153edb03cc6488c0fe20930280891b848e4131213bb3be3f3f1ea3c4c137e",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/065-peleg/outputs/card_1024x1536.png",
+      "source_sha256": "a6d2a39ae6f796ea06b3b550b721134f8d111eb533c2771fcc3ed45ae1fbbf5e",
+      "stored_prompt": "40b276dbb6ae3cb7a1ac8fc1a991f6822d023326209d46e9dd5c3585ef95ceea",
+      "template": "b0a5bf162c5d584ddce1cc8b89ad6c262fb4313582b16765fa0ff4fec8a582c1",
+      "title_warning": false
+    },
+    "w066": {
+      "art_observation": null,
+      "label": "EXILE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_066.png",
+      "print_sha256": "e2b5f9685a03018cc5ff4bacc23ff203ee20696dea1e7fbae502fe5190c45944",
+      "recipe": "fa413b1a82a34a1a513ea1e16b18f12820a12aec13d5eaa22a436f4d831b36c0",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/066-exile/outputs/card_1024x1536.png",
+      "source_sha256": "9d304c971a4a5e92b120e61e8adba7dc7b156bf80d7d99de8a47f5febd80254b",
+      "stored_prompt": "f557c2875fc3cbb288b8010f84369c6e9137dfb2ac18b78d5ce2cfa0d502bd22",
+      "template": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "title_warning": true
+    },
+    "w067": {
+      "art_observation": null,
+      "label": "WALK",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_067.png",
+      "print_sha256": "00530441a1e5abc3b572997e61e9601f08433c56eef872e65db8ac41f5f170ed",
+      "recipe": "dda5d5441b2bc5124587437ac30c8953de84337f4752524a66b26ae981a5f722",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/067-walk/outputs/card_1024x1536.png",
+      "source_sha256": "b227305e354762f90b6d2c721023fe19580ef5adc09709d9776e8af44d270d4a",
+      "stored_prompt": "f8c33dca434f9c3fb1da33cc175e24e4c8244638f71250e94a3e14d163154aef",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w068": {
+      "art_observation": null,
+      "label": "TAKE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_068.png",
+      "print_sha256": "7038daf81ebdeaf7fbbbd4f9ed91c84128cc52f18ca2acc4f81ead0e069266ae",
+      "recipe": "b9ae2d24cdcc89e166abb0e1b7f204aa1a31e5b713723720568183ec7e37d814",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/068-take/outputs/card_1024x1536.png",
+      "source_sha256": "0ab33a35381647cbb4892a1ba628140f763257b6cbf65067b4f3e6229bfc7a9b",
+      "stored_prompt": "42c1acb51032845a9e08e2be3f4c1ad1e15036b14c41074f0c1e14cd1f3663a6",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w069": {
+      "art_observation": null,
+      "label": "BEAUTIFUL",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_069.png",
+      "print_sha256": "e16457325e26ce23ad70802fbbfb5edd8a3624b980c83c366275041992939a0b",
+      "recipe": "8d1ab95844c529d912544af586099311231a1fb282e7da45cea3963621689550",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/069-beautiful/outputs/card_1024x1536.png",
+      "source_sha256": "a1ced5d6614d6ca7b55df9c6f67d307662b965d8852d0c2777cd34e7fd9b67ec",
+      "stored_prompt": "9d4979c678a655c2def4dfeef07e4d09bf69439885a5931723e10dbb86e8c590",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w070": {
+      "art_observation": null,
+      "label": "METHUSELAH",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_070.png",
+      "print_sha256": "48fbde159674ef49fcdc319b5baca79632d5f3086cbf34c6564a438f70c55a76",
+      "recipe": "0b07f2dac2f67367ae56710df9f9c5541c0270876c5e8a4534d1e8acd8f3f86b",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/070-methuselah/outputs/card_1024x1536.png",
+      "source_sha256": "66ab26293dbe26deb6e4ea2a6412725f7618861d8dcd179777693231e6c357f2",
+      "stored_prompt": "1b7e19b9b5da12a54f1e08a2db327dc8ce4383a2fa9373969bc8bcff7602811f",
+      "template": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "title_warning": false
+    },
+    "w071": {
+      "art_observation": null,
+      "label": "TILLER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_071.png",
+      "print_sha256": "5ef4f4a22225b545a96343bb817bd8f6eb6e3cb6a984cf53b8fbb12499bd8b46",
+      "recipe": "c4484b7313cf2f9e127610e71272b7cb246218015e709a9b70d41853baeaa681",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/071-tiller/outputs/card_1024x1536.png",
+      "source_sha256": "4ab88e36cd9bd872c366513354502a1cdb156d063ad448f7118e99d6a02471af",
+      "stored_prompt": "158061a01a4d692ed08f935dce9aaf5b88a5775e8a60ed340e5abc7004a293ce",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w072": {
+      "art_observation": null,
+      "label": "DOVE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_072.png",
+      "print_sha256": "abf91e29d882e2dc7615a3b421e9a0a5511fbf45de07ac21e0cd94050fcc74e4",
+      "recipe": "71d8b6416ca767dd6d7427b659f100eaf504abf079198283cecfb59c1a19af1e",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/072-dove/outputs/card_1024x1536.png",
+      "source_sha256": "e6444e2dba0decfd92965f79027c8fea679e46b308c0ae5473f22f720fc99a5a",
+      "stored_prompt": "a42913f08a0b76f00c308bfa7aa1f3c2ea8e46a533748c07224d7b0f6b91d3d0",
+      "template": "68b5951a611abfed17d3814770723eb20914e5ef79bc2fb2aa0fb0106b0ced8b",
+      "title_warning": false
+    },
+    "w073": {
+      "art_observation": null,
+      "label": "GREAT",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_073.png",
+      "print_sha256": "7c81e9afbdd4d06a92e3399de12b5c8d3490ada6d6c09cdac53a1b0ece7ee1e8",
+      "recipe": "cdf14597636d9aac22bd3c6e8195a2731c6a725204e72eb91f7f81dff23a8281",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/073-great/outputs/card_1024x1536.png",
+      "source_sha256": "325766b350d053e1d0aeeee7fd393c1f65b8cedb1fca26ed3c73b048bed2b8c4",
+      "stored_prompt": "c4d0efb09cfe8ce4b342cd19172a78c2094d6c2d49d16d9a1b0459df656e9c3f",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w074": {
+      "art_observation": null,
+      "label": "EBER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_074.png",
+      "print_sha256": "d0bfcee8c8a1113d739f2398c6a6066be66ac547f67d6295922f55cd9985f33a",
+      "recipe": "2f7ca49d3d35fdb8b4f4ee7ee3bee4098e46bfa1bc44fe836bbe96eb383f8eb2",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/074-eber/outputs/card_1024x1536.png",
+      "source_sha256": "bec94647d8c0373e80e15202a2c3541d8a797a7fd153607f62a1fa5e46b1a3c7",
+      "stored_prompt": "a7ae13fd9821191def581c487a112e91910ba8ad420b5463f7df4a222298d038",
+      "template": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "title_warning": false
+    },
+    "w075": {
+      "art_observation": null,
+      "label": "HEIR",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_03/card_075.png",
+      "print_sha256": "86a3ca4819664d63ceced0600c498cf61283f44ecd7da5f5a9411b2bca3129d2",
+      "recipe": "2ac6f2b89e506e5a00d59a70e68a5fecaf125abbbcd9064225c5dc6ff4c2db9c",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/075-heir/outputs/card_1024x1536.png",
+      "source_sha256": "3f15ab03c20057269da8207f639e0881ff50c8864a1c0d5af329cb9b9d962c4c",
+      "stored_prompt": "13cd51781dbc8c111bb26c7bad6ebd1eafd04f58b4de06bdb3b7bee715d85e31",
+      "template": "20fea69f53f657a6b605613266439230a46b71959215323df79a25f8f038a59f",
+      "title_warning": true
+    },
+    "w076": {
+      "art_observation": "Bright stream flowing over dark rocks into a pool, with the smaller cascade on the right.",
+      "label": "ONE",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_076.png",
+      "print_sha256": "55ad93a5a472a5ca8c48f6e451635d3b3a92bf6408d8512736b8bf92ce48212b",
+      "recipe": "3969ab235ab68fb9be46e935edbd59804c1ed601b8cc8f99c0a34358cdd9c852",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/076-one/outputs/card_1024x1536.png",
+      "source_sha256": "02336dfa51e6df2a0ca0b06c1d9fe3a45713f9247eca67c77c3287114613d60b",
+      "stored_prompt": "515150bd50e4ad42ad6cca691494f43348d0465800f4382b22f7abdcf7c56864",
+      "template": "f370ec2cd0ff6e963458fc7078139809524af6cbc87f9852b22189b42eac257e",
+      "title_warning": false
+    },
+    "w077": {
+      "art_observation": null,
+      "label": "PLANT",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_077.png",
+      "print_sha256": "8ee48e3d8bb1d18aa75d5e59034ef37c1132e9a81528ffe580ab8780945128a1",
+      "recipe": "452cef9921bd5102cd68f4fda2dd3ade30277853c21092b97e12d11d95bb51f5",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/077-plant/outputs/card_1024x1536.png",
+      "source_sha256": "255014a583a2a86d52f4d4adb3635d23c91f750d3c773b5021c6f607ac5f4f84",
+      "stored_prompt": "ad6467280feca972c7eaeaed8615d85de8b413514520e6c6cf4775f2a7a22526",
+      "template": "48ca45941cf940576a7604c6c9ac86289335e9ba0062e802f571f0ac51f6aa1a",
+      "title_warning": false
+    },
+    "w078": {
+      "art_observation": null,
+      "label": "DRY",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_078.png",
+      "print_sha256": "32c6ca8bcdf706a76c35c265a4f898a858f241cc3446cf4d72228e0bc6934318",
+      "recipe": "379ea5578fccccd7c80e49a1efef75dcfd95d132f6fe2eeb712131663b96d484",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/078-dry/outputs/card_1024x1536.png",
+      "source_sha256": "c12504ab1a1e3c98a4da044c4b46aa024b5d3b3ef611c0435795f1f189df8f3e",
+      "stored_prompt": "106c0754ab6c50bac2728fc1a52f454021f46f636ba9c3dcc12c3dbaac3428c0",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w079": {
+      "art_observation": null,
+      "label": "AFRAID",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_079.png",
+      "print_sha256": "34d75573fbdb3ba035fa091ade56af3ea3f10d1415c8507ff9a2fcfa369c252f",
+      "recipe": "8f5d92cd6f6d2434290a305470c4403106d59b9631ecb6d4ce21dcf1dd364c6e",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/079-afraid/outputs/card_1024x1536.png",
+      "source_sha256": "615635f6a722c7e67f28292f8c1740ba1cd09c5185e30e7f3481c98d6afdf448",
+      "stored_prompt": "a423c8c5f7db505b9d4c3130c2e949b900ca5fb43acc7f3e7858c64571d8e6cb",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w080": {
+      "art_observation": null,
+      "label": "FRUITFUL",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_080.png",
+      "print_sha256": "acf475dddd29c930875d8ff6cee3ac9471d3d08196247a12f9e033e694ebd6ae",
+      "recipe": "ce3f939dcd1297b6ee1e391360d26b56c11557adc23d9af33a612599e310f959",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/080-fruitful/outputs/card_1024x1536.png",
+      "source_sha256": "b4b89fd859e089ffe1e4d39d2be71fbe2d1bc7294916f278cb3baa06a53a1ac8",
+      "stored_prompt": "28279f443895a881ee65aa60b4f58014befc2e5592db886ff4a9986d367b4a64",
+      "template": "93daa0a327ad2d788158a496ef8d4b94ecd72ce9d0c2ac20236c416df694628c",
+      "title_warning": false
+    },
+    "w081": {
+      "art_observation": null,
+      "label": "LAMECH",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_081.png",
+      "print_sha256": "4fd1efb5398753bbad8b5f716ed36792e59bfad470dbe156a53863b812303cd6",
+      "recipe": "752e2e37c3addd25a9cba5e2322afb894c05e943463446b1549acbd8ca8fcbf1",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/081-lamech/outputs/card_1024x1536.png",
+      "source_sha256": "98aa0c948f07170a464e1dae281ba073b4bef1ee6e4bce6b88662bc141ff66f5",
+      "stored_prompt": "d9243809d394873333b3ecbf117cdd525c107b3842438098159058c84c1773f2",
+      "template": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "title_warning": false
+    },
+    "w082": {
+      "art_observation": null,
+      "label": "TERAH",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_082.png",
+      "print_sha256": "4dcd0d7e76b7319047d09c44d363b342f0ebcb6853d4ef62f6656eae1edac40a",
+      "recipe": "78b4f319c6abf72caf98d00f3d35b104d6f77739e26539085304110fed05f4e7",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/082-terah/outputs/card_1024x1536.png",
+      "source_sha256": "33a3d98725738dab06607c3d9e610997c87658e9514a12b4926e0d3fed99249b",
+      "stored_prompt": "56f8f816f84ea9c2bd35b49e0083714f846bb07926fd313ca018aafc87a6fb30",
+      "template": "70a9ebbc633fc5d8b8ff5c6401cad953f9e65a0a7cb717ff2b578d8d93c30151",
+      "title_warning": false
+    },
+    "w083": {
+      "art_observation": null,
+      "label": "FATHER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_083.png",
+      "print_sha256": "ac8ff7a6316ad31326a75a113a8cfc2d022240c702234b55cf4d47d11a56bec0",
+      "recipe": "0e68f0922cd0d91e9308e4c9c71b080a3ac6175ff562b8028e52214e12494892",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/083-father/outputs/card_1024x1536.png",
+      "source_sha256": "0cf4e53042d23f2881547a8b4ae7814fbb00ce76b2b80744b6c7042ced285a4d",
+      "stored_prompt": "9eab3db8f1395ac64b32ee7b06e345d682130f3669b3a74ab7ba346a9b71be38",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w084": {
+      "art_observation": null,
+      "label": "MOTHER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_084.png",
+      "print_sha256": "e1b3a39a7e4588f799ea6b73fea94f6ba2500982818fcdb18338c7d48342f408",
+      "recipe": "256e98f84fa6fbf5608adfa0c1113bb7c08c0d9a4fc45e12e6e5698e4f4fae69",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/084-mother/outputs/card_1024x1536.png",
+      "source_sha256": "fd0ea0305ae7bca5eb782208dc188a3693c0709dd97f35fb4e19310203449066",
+      "stored_prompt": "92dac0c5eb57811f4c6a58633310d37a7eea626c64dd5aca06cd38d69ccfc549",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w085": {
+      "art_observation": null,
+      "label": "STRANGER",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_085.png",
+      "print_sha256": "2fe7ce445780a14ccce781382d05663c1e8c4e4a40b9fbab65ffd450caf03e66",
+      "recipe": "1c869e42ede28d7da1499bdafedb2af29b581959ee7cd1bf3e446d2a9c791a03",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/085-stranger/outputs/card_1024x1536.png",
+      "source_sha256": "f7f6eeb8e7d590260473afdea6336a61514e3c1c87af40ba634c2eb9396342a8",
+      "stored_prompt": "b73f5940b96a98c6d08cb5b60f048d626697f1a0a3818906734f09321e542c0d",
+      "template": "7a959dbbdc483bc0b27b1de85bda918607ffb260b448c3a4e0e4bf967f65a7ed",
+      "title_warning": true
+    },
+    "w086": {
+      "art_observation": null,
+      "label": "CLEAN",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_086.png",
+      "print_sha256": "3ac3dd801bae2b37f8eacb1f3a35313b704fc17a2ae9584895314c11f5604679",
+      "recipe": "406a126b02b5e68ef840d371e8894a65112f67be423d4b5f75d07eeff504cede",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/086-clean/outputs/card_1024x1536.png",
+      "source_sha256": "f5ff012aea5d6056962eabd73855dd6d82db8c6fbb09f40aec83dee84ca72165",
+      "stored_prompt": "0449c5533968b43534e6237c4c45d53c59948edf7bbf4a688f1f99ac1a403f3d",
+      "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+      "title_warning": false
+    },
+    "w087": {
+      "art_observation": null,
+      "label": "HAGAR",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_087.png",
+      "print_sha256": "ce188d9a2827f46dc883146caeb7dd6213561abc22a584229b263bf6352d9084",
+      "recipe": "6a4f1f21502dd5eebb702254f6dcb9e44e5ab421b454d80f1e1d82834b2f449f",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/087-hagar/outputs/card_1024x1536.png",
+      "source_sha256": "9d7ef9a641c9022e8c0397aff397e58aede8bb9d93abf8871f96ac3cb321818a",
+      "stored_prompt": "495957901aaa99f1387c5ab6c2f90e68209df985f59f0834dbbbe4648e1aeab8",
+      "template": "1cd1dd587117e4ede8f41bc9e0ca6d3a6bdf762cb75fccb4f3fd912b1ca74275",
+      "title_warning": false
+    },
+    "w088": {
+      "art_observation": null,
+      "label": "PERFECT",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_088.png",
+      "print_sha256": "f70c4eda77309964b5a9e4c3f0646da74f22bae06a6df258c57ecbe5f0246f24",
+      "recipe": "5689172786a885f136d9540e1bdb470ae863869859e8de32996364c395e89f87",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/088-perfect/outputs/card_1024x1536.png",
+      "source_sha256": "c41e1c79e00145d14884b4df4f8f3a001e553768747698d3c6593e10d8808a20",
+      "stored_prompt": "294de7f0abb2344f6ef07bd0733e79bff71c97c534024526da4d0da876f24fbb",
+      "template": "f370ec2cd0ff6e963458fc7078139809524af6cbc87f9852b22189b42eac257e",
+      "title_warning": false
+    },
+    "w089": {
+      "art_observation": null,
+      "label": "PRIEST",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_089.png",
+      "print_sha256": "df55878b86823ca38d27f2909af0d8694688ebf02e8da039e5e5f39e78529df7",
+      "recipe": "66c1ab2c32a87573bb19274c1e4580202e1ef143496b47add3a593b9953da9c8",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/089-priest/outputs/card_1024x1536.png",
+      "source_sha256": "9ccc38229a01d39f12a211891411cfa8d4ff1f01a318b21939f82042ea840ac7",
+      "stored_prompt": "7260318c90e7bd07edaf19ee469bc18844615468ddf7e8760e079053584a425c",
+      "template": "b73757ef5a74c2ec4c80360341d355056b61225d8007bda9c13a5ded284c8064",
+      "title_warning": true
+    },
+    "w090": {
+      "art_observation": null,
+      "label": "FLOOD",
+      "metadata_test": false,
+      "print": "series/2026-Q1/tgc_prep/cards/batch_04/card_090.png",
+      "print_sha256": "8ddbec8930aac9c572678b1276c627e2f4169aee3ff4edbc38cc59e987fab430",
+      "recipe": "d37129ef1a9f3458eaf28d74b7e5e93e52650e78e592192d109f00b40c24bcc2",
+      "role": "Word",
+      "source": "series/2026-Q1/cards/090-flood/outputs/card_1024x1536.png",
+      "source_sha256": "efde24659869b58b18f7b585e3fac7389068b4384e3dfdc125adae3152f48de8",
+      "stored_prompt": "bc8206e4b0afb4642bbf41d6903d67a9b9e7882f8e26e515074a6453164f2486",
+      "template": "6fa24f3e93f2065d3252d8065e3667bc603fa03202f31d5c753dacf4557a943d",
+      "title_warning": false
+    }
+  },
+  "edition": "Christmas 2026 / Babel Alpha",
+  "protected": {
+    "docs/rules.md": "47ff3f44cc6ab1a358d0f2b7fe5502123a633c5931af00d6d6a4b0d4c4631dc9",
+    "schema/hypertext_card.schema.json": "e417f6122fb4265ec3a72157bc62b8567e733b54405775dbd50488515d04ecf1",
+    "schema/hypertext_visual_descriptors.json": "229f8f31029a48dc5cae2398f71bc96970f2f8ea99b4e60baa2e20febd6c4d2c",
+    "schema/visual_descriptor.schema.json": "6faa2e9626178497122b02c3629662abe1b344c4740b70846af3e2bf93b2c613",
+    "scripts/pipeline/lot_gates.py": "e3f3c10d5a1a794dfa42b8dd33b5235e4aace744d69d7b468736b60910e9ae10",
+    "series/2026-Q1/lots/manifest.json": "7f6b660eccb09350ad20fd968108ee4aa73dc7989e79a44da2b424418c509013",
+    "templates/card/v001/composed/manifest.json": "bb0f6beabbff74f76789cfa73a81ce032f80b5cbfb36af907857497e2bf368d3",
+    "templates/card/v001/finished-card-references.json": "4047bec6c414d76dd2fd4ec45334f28d6b79a0143f2b285e7a78986b458f87f5",
+    "templates/lot/v002/manifest.json": "1ebcc25f07c7dc7d894f3f3bbea45e8dcd16708a7f67a44e4a1f092266822881",
+    "templates/phases.yml": "7bd84f30bc3a7984b91bb1b4cf8249c3f7a36fb2701f97564cb39a5049e22ad5"
+  }
+}

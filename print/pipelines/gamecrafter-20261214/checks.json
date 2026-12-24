@@ -1,0 +1,29 @@
+{
+ "backs": 2,
+ "counts": {
+  "checks": 8308,
+  "contrast": 3445,
+  "facts": 270,
+  "joins": 140,
+  "pips": 1350,
+  "refs": [
+   273,
+   248
+  ],
+  "slots": 170
+ },
+ "fronts": 120,
+ "groups": {
+  "Upload/Lots/001-025": 25,
+  "Upload/Lots/026-030": 5,
+  "Upload/Words/001-025": 25,
+  "Upload/Words/026-050": 25,
+  "Upload/Words/051-075": 25,
+  "Upload/Words/076-090": 15
+ },
+ "layout": "Parallel 01",
+ "order": null,
+ "paper": null,
+ "selected": null,
+ "upload": null
+}

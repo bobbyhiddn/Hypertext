@@ -13,6 +13,8 @@ from pathlib import Path
 from PIL import Image
 
 EXPECTED_DIMENSIONS = (1024, 1536)
+# Native 2K portrait output for Nano Banana 3 and earlier model overrides.
+NANO_BANANA_3_2K = (1664, 2496)
 GEMINI_2K_DIMENSIONS = (1696, 2528)
 ALLOWED_MIME_TYPES = {"image/png", "image/jpeg"}
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
@@ -49,9 +51,9 @@ def decode_and_validate(data: bytes | str, mime_type: str) -> tuple[bytes, tuple
     expected_format = {"image/png": "PNG", "image/jpeg": "JPEG"}[mime_type]
     if image_format != expected_format:
         raise ImageContractError(f"Image bytes do not match declared MIME type: {image_format}")
-    if dimensions not in {EXPECTED_DIMENSIONS, GEMINI_2K_DIMENSIONS}:
+    if dimensions not in {EXPECTED_DIMENSIONS, NANO_BANANA_3_2K, GEMINI_2K_DIMENSIONS}:
         raise ImageContractError(
-            f"Wrong image dimensions: {dimensions[0]}x{dimensions[1]}; expected 1024x1536"
+            f"Wrong image dimensions: {dimensions[0]}x{dimensions[1]}; expected 1024x1536, 1664x2496 or 1696x2528"
         )
     if image_format == "JPEG" or dimensions != EXPECTED_DIMENSIONS:
         converted = io.BytesIO()

@@ -170,6 +170,8 @@ def generate_image(
     image_b64 = None
     mime_type = ""
     for p in parts:
+        if p.get("thought"):
+            continue
         inline = p.get("inlineData")
         if inline:
             mime_type = inline.get("mimeType", "")

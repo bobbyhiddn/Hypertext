@@ -1,0 +1,2590 @@
+{
+ "ability": [
+  [
+   {
+    "index": null,
+    "mask": "72b7b2d5e4b256dc62dcad5cef30b62f230c0e5a11896e12cd32e7d9430ccee6",
+    "original": [
+     452,
+     657,
+     584,
+     683
+    ],
+    "placed": [
+     199,
+     653,
+     358,
+     684
+    ],
+    "scale": 1.2,
+    "word": "ABILITY",
+    "xy": [
+     199.3,
+     652.8
+    ]
+   }
+  ],
+  [
+   {
+    "index": 0,
+    "mask": "96f3898722c1c936ffd1acd2739c3c610a71f50e3f157cd69bfc02be970295f1",
+    "original": [
+     90,
+     689,
+     173,
+     712
+    ],
+    "placed": [
+     82,
+     746,
+     182,
+     774
+    ],
+    "scale": 1.2,
+    "word": "Choose",
+    "xy": [
+     82,
+     746.4
+    ]
+   },
+   {
+    "index": 1,
+    "mask": "836831554564bf811ece90bf63efd7fcc9b0ef806e6a0e17e5e5491efaf36b66",
+    "original": [
+     181,
+     689,
+     271,
+     712
+    ],
+    "placed": [
+     192,
+     746,
+     300,
+     774
+    ],
+    "scale": 1.2,
+    "word": "another",
+    "xy": [
+     191.6,
+     746.4
+    ]
+   },
+   {
+    "index": 2,
+    "mask": "5b55963aa809eb68022e23ef505c1bc286a2102181277da695c8fcddf43fb33c",
+    "original": [
+     278,
+     689,
+     356,
+     718
+    ],
+    "placed": [
+     310,
+     746,
+     403,
+     781
+    ],
+    "scale": 1.2,
+    "word": "player;",
+    "xy": [
+     309.6,
+     746.4
+    ]
+   },
+   {
+    "index": 3,
+    "mask": "53ed621efdb1c0a1798048536168733db74b375268f15ca154f5c940f3d9de5c",
+    "original": [
+     363,
+     689,
+     411,
+     712
+    ],
+    "placed": [
+     414,
+     747,
+     471,
+     774
+    ],
+    "scale": 1.2,
+    "word": "that",
+    "xy": [
+     413.2,
+     746.4
+    ]
+   }
+  ],
+  [
+   {
+    "index": 4,
+    "mask": "9977e259f91412e166f00f3f319bb1e14db1a939b0fed1159ee270466f4278c7",
+    "original": [
+     418,
+     689,
+     498,
+     712
+    ],
+    "placed": [
+     82,
+     804,
+     179,
+     832
+    ],
+    "scale": 1.2,
+    "word": "chosen",
+    "xy": [
+     82,
+     804.4
+    ]
+   },
+   {
+    "index": 5,
+    "mask": "cbad5a9a27d3036c1dc80da100855ea6b2012683c11fa303b2e77134aefefc69",
+    "original": [
+     505,
+     689,
+     577,
+     718
+    ],
+    "placed": [
+     188,
+     804,
+     274,
+     839
+    ],
+    "scale": 1.2,
+    "word": "player",
+    "xy": [
+     188.0,
+     804.4
+    ]
+   },
+   {
+    "index": 6,
+    "mask": "9cad1180f7505f4e6001fac07227ff108bc82c9a1b23b666b0798917ecff109b",
+    "original": [
+     583,
+     692,
+     632,
+     718
+    ],
+    "placed": [
+     284,
+     809,
+     343,
+     839
+    ],
+    "scale": 1.2,
+    "word": "puts",
+    "xy": [
+     284.4,
+     808.0
+    ]
+   },
+   {
+    "index": 7,
+    "mask": "ca9d79ff5a1492fddc180a61bacaa25c8624c587e8ecd7aa9d1b1e1728e6bcc6",
+    "original": [
+     640,
+     696,
+     681,
+     712
+    ],
+    "placed": [
+     353,
+     813,
+     402,
+     832
+    ],
+    "scale": 1.2,
+    "word": "one",
+    "xy": [
+     353.2,
+     812.8
+    ]
+   },
+   {
+    "index": 8,
+    "mask": "31527e4d73e6680bf12a9c30fe374d8eccec70703930882815d5af59b4286729",
+    "original": [
+     689,
+     689,
+     738,
+     712
+    ],
+    "placed": [
+     412,
+     805,
+     471,
+     832
+    ],
+    "scale": 1.2,
+    "word": "card",
+    "xy": [
+     412.4,
+     804.4
+    ]
+   }
+  ],
+  [
+   {
+    "index": 9,
+    "mask": "5baa6f7b00d531106073d2c00fe5a630d9f4abf37ecbb5454130cd7bcb9237aa",
+    "original": [
+     744,
+     689,
+     799,
+     712
+    ],
+    "placed": [
+     82,
+     862,
+     148,
+     890
+    ],
+    "scale": 1.2,
+    "word": "from",
+    "xy": [
+     82,
+     862.4
+    ]
+   },
+   {
+    "index": 10,
+    "mask": "4f9b836f8b404e5165a8149d77779a471fb9347f2420b18962cdf8a9fed3481e",
+    "original": [
+     806,
+     689,
+     853,
+     712
+    ],
+    "placed": [
+     158,
+     862,
+     215,
+     890
+    ],
+    "scale": 1.2,
+    "word": "that",
+    "xy": [
+     158.0,
+     862.4
+    ]
+   },
+   {
+    "index": 11,
+    "mask": "348e6942a7e71f2fee9bef8ce5e2e9c5a9a8c54f7af5bd7a481869e95fd153f8",
+    "original": [
+     860,
+     689,
+     948,
+     718
+    ],
+    "placed": [
+     224,
+     862,
+     330,
+     897
+    ],
+    "scale": 1.2,
+    "word": "player's",
+    "xy": [
+     224.4,
+     862.4
+    ]
+   },
+   {
+    "index": 12,
+    "mask": "162596cd2773c24c2794f09f655b987675bda0c447c98bf6e151d8806e0cf11e",
+    "original": [
+     101,
+     716,
+     159,
+     738
+    ],
+    "placed": [
+     340,
+     863,
+     410,
+     890
+    ],
+    "scale": 1.2,
+    "word": "hand",
+    "xy": [
+     340.0,
+     863.6
+    ]
+   }
+  ],
+  [
+   {
+    "index": 13,
+    "mask": "d560ad692f01e147e46802b4d4779b6471dc8321700ed358ae34bfc8d0083f23",
+    "original": [
+     166,
+     716,
+     212,
+     738
+    ],
+    "placed": [
+     82,
+     921,
+     137,
+     947
+    ],
+    "scale": 1.2,
+    "word": "into",
+    "xy": [
+     82,
+     920.6
+    ]
+   },
+   {
+    "index": 14,
+    "mask": "b0bb14cc41d2eeea98386bc47d97253f74e54adddeb66ff9fff4bb3b30227e85",
+    "original": [
+     220,
+     716,
+     289,
+     738
+    ],
+    "placed": [
+     147,
+     920,
+     230,
+     947
+    ],
+    "scale": 1.2,
+    "word": "Sheol.",
+    "xy": [
+     147.2,
+     920.6
+    ]
+   },
+   {
+    "index": 15,
+    "mask": "bdef84e1e4a6a166d7da2ffc1468d560ad0e3be4859b49c6e0c6b3daa129ddbd",
+    "original": [
+     296,
+     716,
+     355,
+     738
+    ],
+    "placed": [
+     240,
+     920,
+     311,
+     947
+    ],
+    "scale": 1.2,
+    "word": "Then",
+    "xy": [
+     240.0,
+     920.6
+    ]
+   },
+   {
+    "index": 16,
+    "mask": "ee0c89922667a7f61b13f668a8bd2f530bc59387e949b1d51d7426594be901b6",
+    "original": [
+     363,
+     716,
+     441,
+     738
+    ],
+    "placed": [
+     320,
+     920,
+     415,
+     947
+    ],
+    "scale": 1.2,
+    "word": "choose",
+    "xy": [
+     320.8,
+     920.6
+    ]
+   }
+  ],
+  [
+   {
+    "index": 17,
+    "mask": "62972e612c84e271971b51f71a0afd8368cabd0ac750354bd1a999a718f073d3",
+    "original": [
+     449,
+     723,
+     478,
+     744
+    ],
+    "placed": [
+     82,
+     980,
+     117,
+     1006
+    ],
+    "scale": 1.2,
+    "word": "up",
+    "xy": [
+     82,
+     981.0
+    ]
+   },
+   {
+    "index": 18,
+    "mask": "d3e2a2e85c118aafe476cbc8e699c37d335113b90d95b7faadc00f341679563b",
+    "original": [
+     485,
+     719,
+     508,
+     738
+    ],
+    "placed": [
+     126,
+     976,
+     154,
+     999
+    ],
+    "scale": 1.2,
+    "word": "to",
+    "xy": [
+     126.8,
+     976.2
+    ]
+   },
+   {
+    "index": 19,
+    "mask": "5eb5ecd19c232db0cf9d8b92a9020018aea0a4f414387fce98cae017a809e5db",
+    "original": [
+     515,
+     719,
+     557,
+     738
+    ],
+    "placed": [
+     164,
+     976,
+     214,
+     999
+    ],
+    "scale": 1.2,
+    "word": "two",
+    "xy": [
+     164.4,
+     976.2
+    ]
+   },
+   {
+    "index": 20,
+    "mask": "d8340cccd8aad1ad79d119fe7ac209bb1b00ed14b5be9aa1b41126224d17ff97",
+    "original": [
+     564,
+     716,
+     624,
+     738
+    ],
+    "placed": [
+     225,
+     972,
+     296,
+     999
+    ],
+    "scale": 1.2,
+    "word": "cards",
+    "xy": [
+     224.8,
+     972.6
+    ]
+   },
+   {
+    "index": 21,
+    "mask": "6d0fdde2200d5a4ca19c5ccd7db136fb95846a204a50fd627fa8ca75d2b97544",
+    "original": [
+     631,
+     716,
+     654,
+     738
+    ],
+    "placed": [
+     307,
+     973,
+     334,
+     999
+    ],
+    "scale": 1.2,
+    "word": "in",
+    "xy": [
+     306.8,
+     972.6
+    ]
+   },
+   {
+    "index": 22,
+    "mask": "c295954fc8278c14a5f42d8a1d8fe738bf81cedc3bbc5d80451ca6bcd42d543b",
+    "original": [
+     661,
+     716,
+     724,
+     738
+    ],
+    "placed": [
+     345,
+     972,
+     420,
+     999
+    ],
+    "scale": 1.2,
+    "word": "Sheol",
+    "xy": [
+     344.4,
+     972.6
+    ]
+   }
+  ],
+  [
+   {
+    "index": 23,
+    "mask": "ec65391fbc33b639eef1d0d8b7040b72e2bcf5ac6f1a9985f23413e3e10bb3fd",
+    "original": [
+     730,
+     716,
+     781,
+     738
+    ],
+    "placed": [
+     82,
+     1030,
+     144,
+     1057
+    ],
+    "scale": 1.2,
+    "word": "with",
+    "xy": [
+     82,
+     1030.6
+    ]
+   },
+   {
+    "index": 24,
+    "mask": "05ca73443a919453bc49e9e465babb628f5feffd45eda7a0829d8d64f498eb4f",
+    "original": [
+     788,
+     717,
+     852,
+     738
+    ],
+    "placed": [
+     154,
+     1031,
+     230,
+     1058
+    ],
+    "scale": 1.2,
+    "word": "LORE",
+    "xy": [
+     153.2,
+     1031.8
+    ]
+   },
+   {
+    "index": 25,
+    "mask": "4670b3e05a0682c8ac3b02b49f5e4de730d455092a7afc7a6952383a5135389e",
+    "original": [
+     859,
+     715,
+     907,
+     738
+    ],
+    "placed": [
+     240,
+     1029,
+     298,
+     1057
+    ],
+    "scale": 1.2,
+    "word": "four",
+    "xy": [
+     240.0,
+     1029.4
+    ]
+   },
+   {
+    "index": 26,
+    "mask": "df8e0986be07f290d2236607c4fc874a2716168200a5a8f203461dd35a010940",
+    "original": [
+     914,
+     722,
+     937,
+     738
+    ],
+    "placed": [
+     307,
+     1038,
+     336,
+     1057
+    ],
+    "scale": 1.2,
+    "word": "or",
+    "xy": [
+     307.6,
+     1037.8
+    ]
+   },
+   {
+    "index": 27,
+    "mask": "1b6c00183962542819bd93ad652cc4ebb0cb75e49d1622933858a7c80085ff09",
+    "original": [
+     248,
+     749,
+     307,
+     764
+    ],
+    "placed": [
+     346,
+     1038,
+     416,
+     1057
+    ],
+    "scale": 1.2,
+    "word": "more",
+    "xy": [
+     345.2,
+     1039.0
+    ]
+   }
+  ],
+  [
+   {
+    "index": 28,
+    "mask": "1311c2b28fa780bc6429607ed5eddfeeefe6a6b06033ba479c64a22a49a182c6",
+    "original": [
+     315,
+     742,
+     357,
+     765
+    ],
+    "placed": [
+     82,
+     1083,
+     132,
+     1111
+    ],
+    "scale": 1.2,
+    "word": "and",
+    "xy": [
+     82,
+     1083.6
+    ]
+   },
+   {
+    "index": 29,
+    "mask": "280c5c48f38518f9f877dfab18774dec83e16ee3c9a04f84e81761a1428a2fbf",
+    "original": [
+     364,
+     742,
+     405,
+     765
+    ],
+    "placed": [
+     142,
+     1083,
+     192,
+     1111
+    ],
+    "scale": 1.2,
+    "word": "add",
+    "xy": [
+     142.4,
+     1083.6
+    ]
+   },
+   {
+    "index": 30,
+    "mask": "733d6a8e084342d1d411555b40f8b9ac969db9f8b62c8e2117cb7950b83c6951",
+    "original": [
+     412,
+     742,
+     474,
+     764
+    ],
+    "placed": [
+     201,
+     1083,
+     276,
+     1111
+    ],
+    "scale": 1.2,
+    "word": "those",
+    "xy": [
+     201.6,
+     1083.6
+    ]
+   },
+   {
+    "index": 31,
+    "mask": "6960765c753fca8509d7fc478ef5be56112ed42fe10c44d3b057651524e187eb",
+    "original": [
+     482,
+     742,
+     563,
+     764
+    ],
+    "placed": [
+     286,
+     1083,
+     383,
+     1111
+    ],
+    "scale": 1.2,
+    "word": "chosen",
+    "xy": [
+     286.0,
+     1083.6
+    ]
+   },
+   {
+    "index": 32,
+    "mask": "5cb969c34e25a35e3645c1b6a037f077cd5b56de48aa19567466c94632beb7f7",
+    "original": [
+     570,
+     742,
+     629,
+     764
+    ],
+    "placed": [
+     393,
+     1083,
+     464,
+     1111
+    ],
+    "scale": 1.2,
+    "word": "cards",
+    "xy": [
+     393.2,
+     1083.6
+    ]
+   }
+  ],
+  [
+   {
+    "index": 33,
+    "mask": "79ebfe980e9da344ad287377c9dc821da5b42e3d183e686c15782e37f8ac5b8a",
+    "original": [
+     636,
+     745,
+     660,
+     764
+    ],
+    "placed": [
+     82,
+     1139,
+     110,
+     1163
+    ],
+    "scale": 1.2,
+    "word": "to",
+    "xy": [
+     82,
+     1139.2
+    ]
+   },
+   {
+    "index": 34,
+    "mask": "02a4ae8068a2fa162f058f8232e5d757e3f821b38e0a9d711026e1986b973829",
+    "original": [
+     666,
+     749,
+     719,
+     770
+    ],
+    "placed": [
+     121,
+     1143,
+     184,
+     1169
+    ],
+    "scale": 1.2,
+    "word": "your",
+    "xy": [
+     120.8,
+     1144.0
+    ]
+   },
+   {
+    "index": 35,
+    "mask": "386c27a93b511b34a619c3358dc6e844b093de7af9fc63272f858a51f22cab7f",
+    "original": [
+     725,
+     742,
+     789,
+     765
+    ],
+    "placed": [
+     194,
+     1135,
+     271,
+     1163
+    ],
+    "scale": 1.2,
+    "word": "hand.",
+    "xy": [
+     194.4,
+     1135.6
+    ]
+   }
+  ]
+ ],
+ "approved": false,
+ "card": {
+  "ABILITY_TEXT": "Choose another player; that chosen player puts one card from that player's hand into Sheol. Then choose up to two cards in Sheol with LORE four or more and add those chosen cards to your hand.",
+  "ART_PROMPT": "An enormous bronze-scaled war belt and a spear shaft thicker than a roof beam propped against a lone standing stone on a high moor, the turf beaten bare in a ring around its foot, no people, luminous cinematic oil painting with impressionistic brushwork, saturated full colour, a strong symbolic subject, no engraving or line art, deep shadowed background lit by one radiant golden light source, rich saturated blues and golds",
+  "CARD_TYPE": "ADJECTIVE",
+  "GLOSS": "Strong enough to overpower",
+  "GREEK": "δυνατός",
+  "GREEK_TRANSLIT": "dunatos",
+  "HEBREW": "גִּבּוֹר",
+  "HEBREW_TRANSLIT": "gibbor",
+  "NT_REFS": "Luke 1:49 • Rom 4:21 • Acts 18:24",
+  "NT_VERSE_LINE": "Luke 1:49 — “For he that is mighty hath done to me great things”",
+  "NT_VERSE_REF": "Luke 1:49",
+  "NT_VERSE_SNIPPET": "For he that is mighty hath done to me great things",
+  "NUMBER": "003",
+  "OT_REFS": "Gen 6:4 • Gen 10:8 • Gen 10:9",
+  "OT_VERSE_LINE": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”",
+  "OT_VERSE_REF": "Genesis 6:4",
+  "OT_VERSE_SNIPPET": "the same became mighty men which were of old, men of renown",
+  "RARITY_ICON": "UNCOMMON",
+  "RARITY_TEXT": "UNCOMMON",
+  "SERIES": "2026-Q1 Babel",
+  "STAT_COMPLEXITY": 4,
+  "STAT_CONTEXT": 4,
+  "STAT_LORE": 3,
+  "TRIVIA_BULLETS": [
+   "Genesis 6:4 calls the mighty men anshei hashem, men of the name - two chapters before Babel's builders set out to make themselves a name.",
+   "Nimrod is the first man in Scripture called gibbor, and the text says he began to be one, as though might were something a man works up to.",
+   "The same adjective stands in Isaiah's El Gibbor, the Mighty God, so Hebrew praise and Hebrew menace share one word."
+  ],
+  "WORD": "MIGHTY"
+ },
+ "checks": [
+  {
+   "missed": 0,
+   "native": [
+    241,
+    251
+   ],
+   "print": [
+    239,
+    251
+   ],
+   "role": "v1.0.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    216,
+    220
+   ],
+   "print": [
+    222,
+    228
+   ],
+   "role": "v1.0.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    220
+   ],
+   "print": [
+    221,
+    226
+   ],
+   "role": "v1.1.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    224,
+    231
+   ],
+   "print": [
+    226,
+    240
+   ],
+   "role": "v1.1.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    218,
+    222
+   ],
+   "print": [
+    222,
+    231
+   ],
+   "role": "v1.1.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    225
+   ],
+   "print": [
+    224,
+    230
+   ],
+   "role": "v1.1.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    223,
+    233
+   ],
+   "print": [
+    229,
+    243
+   ],
+   "role": "v1.1.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    224
+   ],
+   "print": [
+    223,
+    233
+   ],
+   "role": "v1.2.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    230
+   ],
+   "print": [
+    225,
+    239
+   ],
+   "role": "v1.2.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    212,
+    216
+   ],
+   "print": [
+    216,
+    228
+   ],
+   "role": "v1.2.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    211,
+    213
+   ],
+   "print": [
+    218,
+    221
+   ],
+   "role": "v1.2.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    228
+   ],
+   "print": [
+    227,
+    237
+   ],
+   "role": "v1.2.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    217,
+    222
+   ],
+   "print": [
+    221,
+    228
+   ],
+   "role": "v1.2.5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    229
+   ],
+   "print": [
+    221,
+    235
+   ],
+   "role": "v3.0.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    212,
+    214
+   ],
+   "print": [
+    215,
+    217
+   ],
+   "role": "v3.0.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    223
+   ],
+   "print": [
+    216,
+    220
+   ],
+   "role": "v3.1.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    219,
+    227
+   ],
+   "print": [
+    220,
+    237
+   ],
+   "role": "v3.1.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    226,
+    236
+   ],
+   "print": [
+    226,
+    243
+   ],
+   "role": "v3.1.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    221,
+    226
+   ],
+   "print": [
+    221,
+    235
+   ],
+   "role": "v3.1.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    231
+   ],
+   "print": [
+    227,
+    237
+   ],
+   "role": "v3.1.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    227
+   ],
+   "print": [
+    227,
+    232
+   ],
+   "role": "v3.1.5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    220,
+    224
+   ],
+   "print": [
+    222,
+    229
+   ],
+   "role": "v3.2.0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    229
+   ],
+   "print": [
+    226,
+    237
+   ],
+   "role": "v3.2.1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    227,
+    237
+   ],
+   "print": [
+    224,
+    244
+   ],
+   "role": "v3.2.2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    222,
+    229
+   ],
+   "print": [
+    223,
+    235
+   ],
+   "role": "v3.2.3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    216,
+    218
+   ],
+   "print": [
+    219,
+    225
+   ],
+   "role": "v3.2.4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    228,
+    235
+   ],
+   "print": [
+    228,
+    240
+   ],
+   "role": "heading01"
+  },
+  {
+   "missed": 0,
+   "native": [
+    225,
+    234
+   ],
+   "print": [
+    227,
+    240
+   ],
+   "role": "heading2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    218,
+    221
+   ],
+   "print": [
+    220,
+    225
+   ],
+   "role": "HEBREW"
+  },
+  {
+   "missed": 0,
+   "native": [
+    215,
+    215
+   ],
+   "print": [
+    218,
+    218
+   ],
+   "role": "GREEK"
+  },
+  {
+   "missed": 0,
+   "native": [
+    216,
+    221
+   ],
+   "print": [
+    220,
+    229
+   ],
+   "role": "HEBREW_TRANSLIT"
+  },
+  {
+   "missed": 0,
+   "native": [
+    218,
+    221
+   ],
+   "print": [
+    222,
+    229
+   ],
+   "role": "GREEK_TRANSLIT"
+  },
+  {
+   "missed": 0,
+   "native": [
+    212,
+    217
+   ],
+   "print": [
+    212,
+    222
+   ],
+   "role": "OT0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    212,
+    216
+   ],
+   "print": [
+    216,
+    223
+   ],
+   "role": "NT0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    219
+   ],
+   "print": [
+    217,
+    223
+   ],
+   "role": "OT1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    216,
+    221
+   ],
+   "print": [
+    218,
+    225
+   ],
+   "role": "NT1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    221
+   ],
+   "print": [
+    215,
+    224
+   ],
+   "role": "OT2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    209,
+    213
+   ],
+   "print": [
+    213,
+    217
+   ],
+   "role": "NT2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    231,
+    238
+   ],
+   "print": [
+    232,
+    241
+   ],
+   "role": "p0"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    220
+   ],
+   "role": "p1"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    220
+   ],
+   "role": "p2"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    221
+   ],
+   "role": "p3"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    221
+   ],
+   "role": "p4"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    220
+   ],
+   "role": "p5"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    221
+   ],
+   "role": "p6"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    216
+   ],
+   "print": [
+    217,
+    221
+   ],
+   "role": "p7"
+  },
+  {
+   "missed": 0,
+   "native": [
+    213,
+    213
+   ],
+   "print": [
+    217,
+    218
+   ],
+   "role": "p8"
+  }
+ ],
+ "contacts": [
+  {
+   "contact": [
+    276,
+    696,
+    292,
+    738
+   ],
+   "coverage": 0.9119,
+   "matches": [
+    {
+     "area": 146,
+     "fraction": 0.9452,
+     "from": "player",
+     "glyph": "p",
+     "offset": [
+      -227,
+      0
+     ],
+     "source": [
+      505,
+      696,
+      519,
+      718
+     ],
+     "to": "player;",
+     "token": 2
+    },
+    {
+     "area": 75,
+     "fraction": 1.0,
+     "from": "Sheol",
+     "glyph": "l",
+     "offset": [
+      -441,
+      0
+     ],
+     "source": [
+      717,
+      716,
+      724,
+      738
+     ],
+     "to": "Sheol.",
+     "token": 14
+    }
+   ],
+   "overlap": 0.9367
+  },
+  {
+   "contact": [
+    312,
+    696,
+    327,
+    738
+   ],
+   "coverage": 0.9121,
+   "matches": [
+    {
+     "area": 111,
+     "fraction": 0.8559,
+     "from": "player",
+     "glyph": "y",
+     "offset": [
+      -228,
+      0
+     ],
+     "source": [
+      540,
+      696,
+      554,
+      718
+     ],
+     "to": "player;",
+     "token": 2
+    },
+    {
+     "area": 140,
+     "fraction": 0.9071,
+     "from": "hand",
+     "glyph": "h",
+     "offset": [
+      211,
+      0
+     ],
+     "source": [
+      101,
+      716,
+      116,
+      738
+     ],
+     "to": "Then",
+     "token": 15
+    }
+   ],
+   "overlap": 0.8971
+  },
+  {
+   "contact": [
+    860,
+    696,
+    874,
+    738
+   ],
+   "coverage": 0.9339,
+   "matches": [
+    {
+     "area": 146,
+     "fraction": 0.9726,
+     "from": "player",
+     "glyph": "p",
+     "offset": [
+      355,
+      0
+     ],
+     "source": [
+      505,
+      696,
+      519,
+      718
+     ],
+     "to": "player's",
+     "token": 11
+    },
+    {
+     "area": 111,
+     "fraction": 0.8288,
+     "from": "from",
+     "glyph": "f",
+     "offset": [
+      115,
+      26
+     ],
+     "source": [
+      744,
+      689,
+      755,
+      712
+     ],
+     "to": "four",
+     "token": 25
+    }
+   ],
+   "overlap": 0.9206
+  }
+ ],
+ "fields": [
+  {
+   "count": 1750,
+   "dst": [
+    582,
+    650,
+    736,
+    676
+   ],
+   "group": 0,
+   "mask": "7bdc5820958ffc7f6a3b3ec451905c76400b309f04e664676aa8f2f86da6021c",
+   "role": "v1.0.0",
+   "scale": 1,
+   "src": [
+    442,
+    791,
+    596,
+    817
+   ],
+   "text": "OT VERSE"
+  },
+  {
+   "count": 1078,
+   "dst": [
+    757,
+    651,
+    896,
+    674
+   ],
+   "group": 1,
+   "mask": "430378396e6565815373799ecf582ec5fb78d31fd5d75a96588564bd06fddeb7",
+   "role": "v1.0.1",
+   "scale": 1,
+   "src": [
+    132,
+    832,
+    271,
+    855
+   ],
+   "text": "Genesis 6:4"
+  },
+  {
+   "count": 464,
+   "dst": [
+    538,
+    696,
+    617,
+    722
+   ],
+   "group": 1,
+   "mask": "f88e517cf3adb1e7544ba8639dd961199a536f5ecc55d4b61782e42dea185b59",
+   "role": "v1.1.0",
+   "scale": 1,
+   "src": [
+    278,
+    829,
+    357,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 538,
+   "dst": [
+    626,
+    705,
+    688,
+    722
+   ],
+   "group": 1,
+   "mask": "a270a06e2525c972f268172590db078b20bdf5d0ba9ce0d26072a2ec2aee47b6",
+   "role": "v1.1.1",
+   "scale": 1,
+   "src": [
+    366,
+    838,
+    428,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 759,
+   "dst": [
+    695,
+    698,
+    787,
+    722
+   ],
+   "group": 1,
+   "mask": "60e5f074e3fc52043240099f52d5ff5df4f955bc331e315cbac5cbc09183c3a1",
+   "role": "v1.1.2",
+   "scale": 1,
+   "src": [
+    435,
+    831,
+    527,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 784,
+   "dst": [
+    795,
+    698,
+    881,
+    728
+   ],
+   "group": 1,
+   "mask": "bed7d8696f6b52e74f9d8d704dcf0cdd8a46336fbcdb08a9510ee84c450e1170",
+   "role": "v1.1.3",
+   "scale": 1,
+   "src": [
+    535,
+    831,
+    621,
+    861
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 448,
+   "dst": [
+    888,
+    705,
+    940,
+    722
+   ],
+   "group": 1,
+   "mask": "d58aad53ac3dda3014d529507853d25e54963fed7a4280a69a518ae1d043f606",
+   "role": "v1.1.4",
+   "scale": 1,
+   "src": [
+    628,
+    838,
+    680,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 627,
+   "dst": [
+    528,
+    738,
+    602,
+    762
+   ],
+   "group": 1,
+   "mask": "76841d5bd8fbe229e38dccced7db5bd431c59472432336044e9ee591f9442526",
+   "role": "v1.2.0",
+   "scale": 1,
+   "src": [
+    686,
+    831,
+    760,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 457,
+   "dst": [
+    608,
+    746,
+    666,
+    762
+   ],
+   "group": 1,
+   "mask": "3fc2c7fc89360998459eb7db7fa751a4f8de3dfe0ec0991f4fa21aa016b5505d",
+   "role": "v1.2.1",
+   "scale": 1,
+   "src": [
+    766,
+    839,
+    824,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 217,
+   "dst": [
+    674,
+    738,
+    699,
+    762
+   ],
+   "group": 1,
+   "mask": "d0c463a2a70fc6a39c0c4b799457f27fc6bc042a782605311169cbd3bf57f485",
+   "role": "v1.2.2",
+   "scale": 1,
+   "src": [
+    832,
+    831,
+    857,
+    855
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 378,
+   "dst": [
+    705,
+    738,
+    749,
+    767
+   ],
+   "group": 1,
+   "mask": "7abc8ccb9903048455293a068b6096d53904a8aca3c612c6ef4035843c94083e",
+   "role": "v1.2.3",
+   "scale": 1,
+   "src": [
+    863,
+    831,
+    907,
+    860
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 430,
+   "dst": [
+    756,
+    745,
+    809,
+    762
+   ],
+   "group": 1,
+   "mask": "96ed64c099cc25d2ceafbf06306fd291672f0cea91ac5794c2551bbd50ed1dd6",
+   "role": "v1.2.4",
+   "scale": 1,
+   "src": [
+    422,
+    868,
+    475,
+    885
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 1035,
+   "dst": [
+    817,
+    738,
+    950,
+    762
+   ],
+   "group": 1,
+   "mask": "4930a4ef046b2031a9a0265d0f519634fe813834e028e0a08d1996ed9d2dd4e9",
+   "role": "v1.2.5",
+   "scale": 1,
+   "src": [
+    483,
+    861,
+    616,
+    885
+   ],
+   "text": "Genesis 6:4 — “the same became mighty men which were of old, men of renown”"
+  },
+  {
+   "count": 1719,
+   "dst": [
+    593,
+    807,
+    746,
+    832
+   ],
+   "group": 2,
+   "mask": "5a73566e7478d364f0ce6a1be10e0d50ff511ba1457ef727d2f2958d9b72d411",
+   "role": "v3.0.0",
+   "scale": 1,
+   "src": [
+    442,
+    923,
+    595,
+    948
+   ],
+   "text": "NT VERSE"
+  },
+  {
+   "count": 878,
+   "dst": [
+    769,
+    807,
+    885,
+    831
+   ],
+   "group": 3,
+   "mask": "d85949cd35581a419436365df4277296268a5bc6dee6bc61d92469b151c91393",
+   "role": "v3.0.1",
+   "scale": 1,
+   "src": [
+    126,
+    970,
+    242,
+    994
+   ],
+   "text": "Luke 1:49"
+  },
+  {
+   "count": 446,
+   "dst": [
+    561,
+    860,
+    642,
+    886
+   ],
+   "group": 3,
+   "mask": "613695a9477392ac55164940231a15ef9ad594ba563afdc77d4d390cc95a4de2",
+   "role": "v3.1.0",
+   "scale": 1,
+   "src": [
+    251,
+    968,
+    332,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 259,
+   "dst": [
+    648,
+    862,
+    677,
+    886
+   ],
+   "group": 3,
+   "mask": "d0f486f622932141d4ae23474aa82ba13058c91acad543957a7b85b267ee8f1f",
+   "role": "v3.1.1",
+   "scale": 1,
+   "src": [
+    338,
+    970,
+    367,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 458,
+   "dst": [
+    684,
+    862,
+    734,
+    886
+   ],
+   "group": 3,
+   "mask": "ec9cfe96b1cfdee88f85b49d43e576179b48148089fb763aded0516ba61f35ef",
+   "role": "v3.1.2",
+   "scale": 1,
+   "src": [
+    374,
+    970,
+    424,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 176,
+   "dst": [
+    742,
+    863,
+    760,
+    886
+   ],
+   "group": 3,
+   "mask": "60f25120053f3895f58b66e3fb930ea060bce186eb4fc45050f64a6b051aae47",
+   "role": "v3.1.3",
+   "scale": 1,
+   "src": [
+    432,
+    971,
+    450,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 792,
+   "dst": [
+    768,
+    862,
+    854,
+    892
+   ],
+   "group": 3,
+   "mask": "4a5117f7fce3ac6a5167f6ecf26423e02dba3badcdb6999e4e55e3aab226d346",
+   "role": "v3.1.4",
+   "scale": 1,
+   "src": [
+    458,
+    970,
+    544,
+    1000
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 495,
+   "dst": [
+    860,
+    862,
+    916,
+    886
+   ],
+   "group": 3,
+   "mask": "e4dca29ad202bc905889b1fd676790ccc1f93e64cfa6a67ba428abb5f32852a9",
+   "role": "v3.1.5",
+   "scale": 1,
+   "src": [
+    550,
+    970,
+    606,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 516,
+   "dst": [
+    589,
+    902,
+    648,
+    926
+   ],
+   "group": 3,
+   "mask": "71f3e3db4f5c8eb8322633dff5dcdb09b1bf2a43f282457412ddce5406a0771d",
+   "role": "v3.2.0",
+   "scale": 1,
+   "src": [
+    613,
+    970,
+    672,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 207,
+   "dst": [
+    655,
+    905,
+    680,
+    926
+   ],
+   "group": 3,
+   "mask": "7971e8145951f8f9d9e4c97833e26f020aa7759a1e3146dc850f2572030769fd",
+   "role": "v3.2.1",
+   "scale": 1,
+   "src": [
+    679,
+    973,
+    704,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 319,
+   "dst": [
+    688,
+    909,
+    724,
+    926
+   ],
+   "group": 3,
+   "mask": "644b12d8fff9d0a7cb314efb214c2145afe18fe395e43b1e74b3751e613f1002",
+   "role": "v3.2.2",
+   "scale": 1,
+   "src": [
+    712,
+    977,
+    748,
+    994
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 557,
+   "dst": [
+    731,
+    905,
+    793,
+    932
+   ],
+   "group": 3,
+   "mask": "016858d95a387764506b504ce4e7663da367a7613eb2815c6b1a2f1bc59cf3a8",
+   "role": "v3.2.3",
+   "scale": 1,
+   "src": [
+    755,
+    973,
+    817,
+    1000
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 752,
+   "dst": [
+    800,
+    902,
+    888,
+    932
+   ],
+   "group": 3,
+   "mask": "f08cb338bb62e6e10accb1f601c94eb4a7627488987542ebb6a222caf30570fd",
+   "role": "v3.2.4",
+   "scale": 1,
+   "src": [
+    824,
+    970,
+    912,
+    1000
+   ],
+   "text": "Luke 1:49 — “For he that is mighty hath done to me great things”"
+  },
+  {
+   "count": 3697,
+   "dst": [
+    518,
+    986,
+    827,
+    1019
+   ],
+   "group": 4,
+   "mask": "957449548ee1be10032082667e996f0199a65549e6b61e2e37af23a93dea2d0e",
+   "role": "heading01",
+   "scale": 1,
+   "src": [
+    135,
+    1051,
+    444,
+    1084
+   ],
+   "text": "HEBREW/ARAMAIC"
+  },
+  {
+   "count": 1415,
+   "dst": [
+    842,
+    989,
+    950,
+    1015
+   ],
+   "group": 5,
+   "mask": "fa46725b20267752fded6ea2efead99983909898b14ce71e380b79b49dccd9ef",
+   "role": "heading2",
+   "scale": 1,
+   "src": [
+    695,
+    1054,
+    803,
+    1080
+   ],
+   "text": "GREEK"
+  },
+  {
+   "count": 1584,
+   "dst": [
+    574,
+    1033,
+    682,
+    1092
+   ],
+   "group": 4,
+   "mask": "4ded3d55d5909c13bb6e9a8ba44f5510d5cb3c5d332e47f153e98661adaafe1f",
+   "role": "HEBREW",
+   "scale": 1,
+   "src": [
+    235,
+    1091,
+    343,
+    1150
+   ],
+   "text": "גִּבּוֹר"
+  },
+  {
+   "count": 3104,
+   "dst": [
+    740,
+    1032,
+    959,
+    1093
+   ],
+   "group": 5,
+   "mask": "0abdf9870a367c5a5c2691ee99559401d37806c85c6767f9c493825d199aa272",
+   "role": "GREEK",
+   "scale": 1,
+   "src": [
+    639,
+    1090,
+    858,
+    1151
+   ],
+   "text": "δυνατός"
+  },
+  {
+   "count": 645,
+   "dst": [
+    588,
+    1101,
+    668,
+    1131
+   ],
+   "group": 4,
+   "mask": "c64a6b6402ac63cfabd518cd5b0c8fa9489bee6e9570daabe09c431d546fbadf",
+   "role": "HEBREW_TRANSLIT",
+   "scale": 1,
+   "src": [
+    249,
+    1155,
+    329,
+    1185
+   ],
+   "text": "gibbor"
+  },
+  {
+   "count": 722,
+   "dst": [
+    802,
+    1104,
+    898,
+    1128
+   ],
+   "group": 5,
+   "mask": "6c1426dcea84a041bb9e9df4bb5a71773a0f8e72e6b043b829c29e75de90eeac",
+   "role": "GREEK_TRANSLIT",
+   "scale": 1,
+   "src": [
+    700,
+    1155,
+    796,
+    1179
+   ],
+   "text": "dunatos"
+  },
+  {
+   "count": 908,
+   "dst": [
+    547,
+    1152,
+    709,
+    1172
+   ],
+   "group": 4,
+   "mask": "69a0f9c179fcc6d31a13f97c9d4cbc5565de7c38fbd774b8b76018397f8c1cc9",
+   "role": "OT0",
+   "scale": 1,
+   "src": [
+    102,
+    1197,
+    264,
+    1217
+   ],
+   "text": "OT Refs: Gen 6:4"
+  },
+  {
+   "count": 1057,
+   "dst": [
+    759,
+    1152,
+    941,
+    1172
+   ],
+   "group": 5,
+   "mask": "4994170491d97e0ba94c2fab6f0df8e0fa2f0fe0075c1b918cd6110b47ba3c09",
+   "role": "NT0",
+   "scale": 1,
+   "src": [
+    540,
+    1197,
+    722,
+    1217
+   ],
+   "text": "NT Refs: Luke 1:49"
+  },
+  {
+   "count": 550,
+   "dst": [
+    579,
+    1178,
+    678,
+    1197
+   ],
+   "group": 4,
+   "mask": "99676f1f169e4ac6a8da8c3825c8a26c018ce65b72bfad5f5312c0eedb71098c",
+   "role": "OT1",
+   "scale": 1,
+   "src": [
+    271,
+    1198,
+    370,
+    1217
+   ],
+   "text": "• Gen 10:8"
+  },
+  {
+   "count": 543,
+   "dst": [
+    798,
+    1178,
+    902,
+    1196
+   ],
+   "group": 5,
+   "mask": "bf728ef958d8dcc2155deff31561de11a5ffc4fed6804a00df0ff0afa5fee2b4",
+   "role": "NT1",
+   "scale": 1,
+   "src": [
+    729,
+    1198,
+    833,
+    1216
+   ],
+   "text": "• Rom 4:21"
+  },
+  {
+   "count": 526,
+   "dst": [
+    578,
+    1203,
+    678,
+    1222
+   ],
+   "group": 4,
+   "mask": "14cb7a70d3ed44fb87aa2c03b9a87da5a5cd6945272931e401d03a35b315e1d9",
+   "role": "OT2",
+   "scale": 1,
+   "src": [
+    377,
+    1198,
+    477,
+    1217
+   ],
+   "text": "• Gen 10:9"
+  },
+  {
+   "count": 593,
+   "dst": [
+    792,
+    1203,
+    907,
+    1221
+   ],
+   "group": 5,
+   "mask": "8f2353c2b486e3e3302c12cee515b936af8e39bba1ed80ac4e0a67a3068d3140",
+   "role": "NT2",
+   "scale": 1,
+   "src": [
+    842,
+    1198,
+    957,
+    1216
+   ],
+   "text": "• Acts 18:24"
+  }
+ ],
+ "gain": 20,
+ "geometry": {
+  "axis": 497,
+  "bottom": 1222,
+  "breaks": [
+   4,
+   9,
+   13,
+   17,
+   23,
+   28,
+   33,
+   36
+  ],
+  "compact_refs": false,
+  "cross": 959,
+  "fixed": null,
+  "full_heading": true,
+  "gaps": [
+   63,
+   30,
+   27,
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "lines": [
+   {
+    "intro": 1,
+    "rows": [
+     [
+      582,
+      650,
+      896,
+      676
+     ],
+     [
+      538,
+      696,
+      940,
+      728
+     ],
+     [
+      528,
+      738,
+      950,
+      767
+     ]
+    ],
+    "verse": 1
+   },
+   {
+    "intro": 1,
+    "rows": [
+     [
+      593,
+      807,
+      885,
+      832
+     ],
+     [
+      561,
+      860,
+      916,
+      892
+     ],
+     [
+      589,
+      902,
+      888,
+      932
+     ]
+    ],
+    "verse": 3
+   }
+  ],
+  "marks": [
+   [
+    199,
+    653,
+    358,
+    684
+   ],
+   [
+    82,
+    746,
+    471,
+    781
+   ],
+   [
+    82,
+    804,
+    471,
+    839
+   ],
+   [
+    82,
+    862,
+    410,
+    897
+   ],
+   [
+    82,
+    920,
+    415,
+    947
+   ],
+   [
+    82,
+    972,
+    420,
+    1006
+   ],
+   [
+    82,
+    1029,
+    416,
+    1058
+   ],
+   [
+    82,
+    1083,
+    464,
+    1111
+   ],
+   [
+    82,
+    1135,
+    271,
+    1169
+   ]
+  ],
+  "sep": 54,
+  "space": 10,
+  "spare": 29,
+  "split": 0,
+  "top": 650,
+  "vg": 40
+ },
+ "id": "w003",
+ "levels": {
+  "GREEK": 36,
+  "GREEK_TRANSLIT": 42,
+  "HEBREW": 45,
+  "HEBREW_TRANSLIT": 50,
+  "NT0": 36,
+  "NT1": 45,
+  "NT2": 31,
+  "OT0": 39,
+  "OT1": 45,
+  "OT2": 53,
+  "heading01": 70,
+  "heading2": 70,
+  "p0": 84,
+  "p1": 48,
+  "p2": 42,
+  "p3": 45,
+  "p4": 45,
+  "p5": 45,
+  "p6": 45,
+  "p7": 42,
+  "p8": 42,
+  "v1.0.0": 100,
+  "v1.0.1": 42,
+  "v1.1.0": 45,
+  "v1.1.1": 62,
+  "v1.1.2": 48,
+  "v1.1.3": 53,
+  "v1.1.4": 76,
+  "v1.2.0": 50,
+  "v1.2.1": 67,
+  "v1.2.2": 39,
+  "v1.2.3": 34,
+  "v1.2.4": 67,
+  "v1.2.5": 50,
+  "v3.0.0": 64,
+  "v3.0.1": 28,
+  "v3.1.0": 53,
+  "v3.1.1": 59,
+  "v3.1.2": 76,
+  "v3.1.3": 50,
+  "v3.1.4": 70,
+  "v3.1.5": 53,
+  "v3.2.0": 45,
+  "v3.2.1": 62,
+  "v3.2.2": 73,
+  "v3.2.3": 62,
+  "v3.2.4": 36
+ },
+ "physical": null,
+ "source": {
+  "art_observation": null,
+  "label": "MIGHTY",
+  "metadata_test": true,
+  "print": "series/2026-Q1/tgc_prep/cards/batch_01/card_003.png",
+  "print_sha256": "d39d46fd7e3f5c123d63595d0581479355b931ca28b55361f3b344c80d261344",
+  "recipe": "de1f28136b617adce0d2e98c5fcf16036d27660e630e8cccdb6ade7eacd835c9",
+  "role": "Word",
+  "source": "series/2026-Q1/cards/003-mighty/outputs/card_1024x1536.png",
+  "source_sha256": "a4d03df0b3b4b0a050d75098b0117c92613e318aa877fa37a1330934e9502a68",
+  "stored_prompt": "ab4f6f4b10fa4aa87c0e910351f0d73591ac9f2ef45f6ab172e6bf39d0c9b154",
+  "template": "2a38564a595114783d989319870cc6b12f5196a60f172f7add3c059cc24e26f9",
+  "title_warning": false
+ },
+ "strokes": [
+  9538,
+  [
+   1201,
+   341,
+   338,
+   313,
+   192,
+   343,
+   306,
+   239,
+   171,
+   210,
+   216,
+   178,
+   402,
+   257,
+   177,
+   269,
+   223,
+   281,
+   116,
+   102,
+   161,
+   254,
+   104,
+   287,
+   218,
+   337,
+   171,
+   99,
+   233,
+   184,
+   227,
+   262,
+   324,
+   233,
+   80,
+   214,
+   275
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "virtual Wayland",
+  "time": "2026-12-19T13:18:10.190Z",
+  "playwright": "1.63.0",
+  "tests": [
+    {
+      "kind": "installed",
+      "browser": "150.0.7871.181",
+      "verified": 222,
+      "batches": 15,
+      "offPageRequests": 0
+    },
+    {
+      "kind": "playwright",
+      "browser": "153.0.8010.12",
+      "verified": 222,
+      "batches": 15,
+      "offPageRequests": 0
+    }
+  ]
+}
